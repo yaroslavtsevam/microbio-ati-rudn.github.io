@@ -246,6 +246,7 @@ const App = {
       seminar3: document.getElementById('view-seminar3'),
       seminar4: document.getElementById('view-seminar4'),
       seminar5: document.getElementById('view-seminar5'),
+      seminar6: document.getElementById('view-seminar6'),
       colloquium1: document.getElementById('view-colloquium1'),
       test: document.getElementById('view-test')
     };
