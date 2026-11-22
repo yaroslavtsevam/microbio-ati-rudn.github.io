@@ -146,7 +146,7 @@ const App = {
 
   handleRouteHash() {
     const rawHash = window.location.hash.replace('#', '');
-    const validViews = ['catalog', 'lectures', 'seminar0', 'seminar1', 'seminar2', 'seminar3', 'seminar4', 'seminar5', 'colloquium1', 'test'];
+    const validViews = ['catalog', 'lectures', 'seminar0', 'seminar1', 'seminar2', 'seminar3', 'seminar4', 'seminar5', 'seminar6', 'colloquium1', 'test'];
 
     if (!rawHash) {
       this.switchView('catalog');
@@ -158,9 +158,9 @@ const App = {
       return;
     }
 
-    // Если хеш является внутристраничным якорем для Семинара 4 или 5
-    if (rawHash.startsWith('sem4-') || rawHash.startsWith('sem5-')) {
-      const targetView = rawHash.startsWith('sem5-') ? 'seminar5' : 'seminar4';
+    // Если хеш является внутристраничным якорем для Семинара 4, 5 или 6
+    if (rawHash.startsWith('sem4-') || rawHash.startsWith('sem5-') || rawHash.startsWith('sem6-')) {
+      const targetView = rawHash.startsWith('sem6-') ? 'seminar6' : (rawHash.startsWith('sem5-') ? 'seminar5' : 'seminar4');
       if (this.currentView !== targetView) {
         this.switchView(targetView);
       }
@@ -225,7 +225,7 @@ const App = {
     });
 
     // 3. Подсветка родительского триггера подменю при активном дочернем роуте
-    const resourcesViews = ['lectures', 'seminar0', 'seminar1', 'seminar2', 'seminar3', 'seminar4', 'seminar5', 'colloquium1', 'test'];
+    const resourcesViews = ['lectures', 'seminar0', 'seminar1', 'seminar2', 'seminar3', 'seminar4', 'seminar5', 'seminar6', 'colloquium1', 'test'];
     const resourcesTrigger = document.querySelector('[data-submenu-trigger="resources"]');
 
     if (resourcesTrigger) {

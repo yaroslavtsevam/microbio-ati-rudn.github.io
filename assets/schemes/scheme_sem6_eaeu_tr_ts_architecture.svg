@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="100%" height="auto" style="background:transparent; font-family:'IBM Plex Sans', -apple-system, sans-serif;">
+  <!-- Top: Umbrella TR TS 021/2011 and 3 Sectoral Regulations -->
+  <rect x="20" y="15" width="920" height="64" rx="6" fill="#262626" stroke="#0f62fe" stroke-width="2"/>
+  <text x="480" y="40" text-anchor="middle" fill="#78a9ff" font-size="13.5" font-weight="700">
+    ГОРИЗОНТАЛЬНЫЙ («ЗОНТИЧНЫЙ») РЕГЛАМЕНТ: ТР ТС 021/2011 «О БЕЗОПАСНОСТИ ПИЩЕВОЙ ПРОДУКЦИИ»
+  </text>
+  <text x="480" y="61" text-anchor="middle" fill="#f4f4f4" font-size="11.5">
+    Приложение 1: Патогенные МО (в 25 / 50 / 100 / 125 / 300 г) • Приложение 2: Гигиенические нормы (Табл. 1) и Консервы (Табл. 2)
+  </text>
+
+  <!-- 3 Vertical Columns -->
+  <g transform="translate(20, 95)">
+    <rect x="0" y="0" width="294" height="118" rx="5" fill="#262626" stroke="#42be65" stroke-width="1.6"/>
+    <text x="14" y="24" fill="#42be65" font-size="12" font-weight="700">ТР ТС 033/2013 (МОЛОКО)</text>
+    <text x="14" y="45" fill="#c6c6c6" font-size="10.8">• Сырое молоко: в/с ≤ 10⁵, предел ≤ 5×10⁵</text>
+    <text x="14" y="63" fill="#c6c6c6" font-size="10.8">• Пастериз.: КМАФАнМ ≤ 10⁵, БГКП в 0,01 г</text>
+    <text x="14" y="81" fill="#c6c6c6" font-size="10.8">• Сметана/Йогурт: МКБ ≥ 10⁷, дрожжи ≤ 50</text>
+    <text x="14" y="99" fill="#f1c21b" font-size="10.8" font-weight="600">• Кефир: МКБ ≥ 10⁷ и дрожжи ≥ 10⁴ КОЕ/г!</text>
+  </g>
+
+  <g transform="translate(333, 95)">
+    <rect x="0" y="0" width="294" height="118" rx="5" fill="#262626" stroke="#ff8389" stroke-width="1.6"/>
+    <text x="14" y="24" fill="#ff8389" font-size="12" font-weight="700">ТР ТС 034/2013 (МЯСО)</text>
+    <text x="14" y="45" fill="#c6c6c6" font-size="10.8">• Парное: ≤ 10¹ • Охл. туши: ≤ 10³ (Proteus)</text>
+    <text x="14" y="63" fill="#c6c6c6" font-size="10.8">• Фарш сырой: КМАФАнМ ≤ 5×10⁶, БГКП 0,0001</text>
+    <text x="14" y="81" fill="#c6c6c6" font-size="10.8">• Колбаса вареная (RTE): ≤ 10³, БГКП в 1,0 г</text>
+    <text x="14" y="99" fill="#f1c21b" font-size="10.8" font-weight="600">• Сырокопченая: КМАФАнМ не нормируется</text>
+  </g>
+
+  <g transform="translate(646, 95)">
+    <rect x="0" y="0" width="294" height="118" rx="5" fill="#262626" stroke="#3ddbd9" stroke-width="1.6"/>
+    <text x="14" y="24" fill="#3ddbd9" font-size="12" font-weight="700">ТР ЕАЭС 040/2016 (РЫБА)</text>
+    <text x="14" y="45" fill="#c6c6c6" font-size="10">• Морская охл.: ≤ 10⁵, V. parahaemolyticus ≤ 100</text>
+    <text x="14" y="63" fill="#c6c6c6" font-size="10.5">• Рыба под вакуумом: сульфитред. клостр. 0,01</text>
+    <text x="14" y="81" fill="#c6c6c6" font-size="10.5">• Пресервы: дрожжи ≤ 100, плесени ≤ 10 КОЕ/г</text>
+    <text x="14" y="99" fill="#f1c21b" font-size="10" font-weight="600">• Икра пастериз.: плесени и дрожжи 0 в 0,1 г</text>
+  </g>
+
+  <!-- Bottom: 5 Groups of Canned Foods by pH (Table 2 Annex 2 TR TS 021/2011) -->
+  <rect x="20" y="230" width="920" height="135" rx="6" fill="#262626" stroke="#be95ff" stroke-width="1.8"/>
+  <text x="480" y="253" text-anchor="middle" fill="#be95ff" font-size="12.5" font-weight="700">
+    ШКАЛА ГРУПП КОНСЕРВОВ А, Б, В, Г И ПОЛУКОНСЕРВОВ Д ПО АКТИВНОЙ КИСЛОТНОСТИ pH (ТАБЛ. 2 ПРИЛ. 2 ТР ТС 021/2011):
+  </text>
+
+  <!-- 4 Sub-boxes for Canned Groups -->
+  <g transform="translate(34, 266)">
+    <rect x="0" y="0" width="240" height="84" rx="4" fill="#161616" stroke="#ff8389"/>
+    <text x="120" y="20" text-anchor="middle" fill="#ff8389" font-size="11" font-weight="700">ГРУППЫ «А» и «Б» (pH ≥ 4,2)</text>
+    <text x="120" y="37" text-anchor="middle" fill="#c6c6c6" font-size="10">Мясо, рыба, овощи ≥ 4,2, персики ≥ 3,8</text>
+    <text x="120" y="53" text-anchor="middle" fill="#f4f4f4" font-size="9.5">B. subtilis ≤ 11 кл/г • Клостридии: 0 в 1 г</text>
+    <text x="120" y="69" text-anchor="middle" fill="#f1c21b" font-size="10" font-weight="600">Детские консервы: клостридии 0 в 10 г!</text>
+  </g>
+
+  <g transform="translate(284, 266)">
+    <rect x="0" y="0" width="205" height="84" rx="4" fill="#161616" stroke="#f1c21b"/>
+    <text x="102" y="20" text-anchor="middle" fill="#f1c21b" font-size="11" font-weight="700">ГРУППА «В» (pH 3,7–4,2)</text>
+    <text x="102" y="37" text-anchor="middle" fill="#c6c6c6" font-size="10">Овощные и грибные маринады</text>
+    <text x="102" y="53" text-anchor="middle" fill="#f4f4f4" font-size="10">Негазообр. споры ≤ 90 КОЕ/г</text>
+    <text x="102" y="69" text-anchor="middle" fill="#f4f4f4" font-size="10">B. polymyxa и плесени: 0 в 1 г</text>
+  </g>
+
+  <g transform="translate(499, 266)">
+    <rect x="0" y="0" width="205" height="84" rx="4" fill="#161616" stroke="#42be65"/>
+    <text x="102" y="20" text-anchor="middle" fill="#42be65" font-size="11" font-weight="700">ГРУППА «Г» (pH &lt; 3,7 / 3,8)</text>
+    <text x="102" y="37" text-anchor="middle" fill="#c6c6c6" font-size="10">Фрукты, соки, джемы, повидло</text>
+    <text x="102" y="53" text-anchor="middle" fill="#f4f4f4" font-size="10">Споры блокированы кислотой!</text>
+    <text x="102" y="69" text-anchor="middle" fill="#f4f4f4" font-size="10">Плесени/дрожжи/неспор.: 0 в 1 г</text>
+  </g>
+
+  <g transform="translate(714, 266)">
+    <rect x="0" y="0" width="212" height="84" rx="4" fill="#161616" stroke="#3ddbd9"/>
+    <text x="106" y="20" text-anchor="middle" fill="#3ddbd9" font-size="11" font-weight="700">ПОЛУКОНСЕРВЫ «Д»</text>
+    <text x="106" y="37" text-anchor="middle" fill="#c6c6c6" font-size="10">Пастериз. ветчина и рыба (+2..+6 °C)</text>
+    <text x="106" y="53" text-anchor="middle" fill="#f4f4f4" font-size="10">КМАФАнМ ≤ 2×10² КОЕ/г</text>
+    <text x="106" y="69" text-anchor="middle" fill="#f4f4f4" font-size="9">БГКП и B. cereus: 0 в 1 г • Клостр. 0,1 г</text>
+  </g>
+</svg>

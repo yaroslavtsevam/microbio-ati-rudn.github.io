@@ -87,6 +87,11 @@
                   Семинар 5: Патогены пищевых цепей: Salmonella и Campylobacter
                 </a>
               </li>
+              <li role="none">
+                <a href="#seminar6" class="cds--header__menu-item-link" role="menuitem" data-nav="seminar6">
+                  Семинар 6: Микробиология порчи и требования ТР ТС
+                </a>
+              </li>
               <li class="cds--header__menu-divider" role="separator"></li>
               <li role="none">
                 <a href="#colloquium1" class="cds--header__menu-item-link" role="menuitem" data-nav="colloquium1">
@@ -374,19 +379,22 @@
       </div>
 
       <!-- Семинар 6 -->
-      <div class="cds--col-4 seminar-catalog-card" data-type="seminar" data-category="type-seminar reg">
-        <div class="cds--tile">
+      <div class="cds--col-4 seminar-catalog-card" data-type="seminar" data-category="type-seminar reg intro">
+        <div class="cds--tile cds--tile--active" style="border-top: 4px solid var(--cds-interactive-01);">
           <div style="display: flex; justify-content: space-between; align-items: flex-start;">
-            <span class="cds--tag cds--tag--gray">Семинар 6 • Неделя 6</span>
-            <span class="cds--tag cds--tag--blue">Нормативный аудит</span>
+            <span class="cds--tag cds--tag--blue">Семинар 6 • Неделя 6</span>
+            <span class="cds--tag cds--tag--green">АКТИВЕН</span>
           </div>
-          <h3 class="cds--tile__title">Семинар: Требования безопасности к сырью и продукции</h3>
-          <div class="cds--tile__subtitle">Сравнительный аудит приложений ТР ТС 021, 033, 034, ТР ЕАЭС 040</div>
+          <h3 class="cds--tile__title">Семинар 6: Микробиология порчи и требования ТР ТС ЕАЭС</h3>
+          <div class="cds--tile__subtitle">Биохимия дефектов продукции, группы консервов А–Д и аудит ТР ТС 021, 033, 034, 040</div>
           <div class="cds--tile__content">
-            Кросс-отраслевой сравнительный аудит критериев промышленной стерильности, нормирования КМАФАнМ, патогенов и сальмонелл для молока, мяса и рыбы.
+            Концепция SSO и пороги порчи, ослизнение и позеленение мяса, ТМА в рыбе, парадокс ферментов в УВТ-молоке, картофельная болезнь хлеба, бомбаж и плоскокислая порча консервов, 4 кейса и 27 вопросов.
           </div>
           <div style="margin-top: 1.25rem;">
-            <span class="cds--tag cds--tag--gray" style="width: 100%; text-align: center; display: block;">По расписанию (Неделя 6)</span>
+            <button class="cds--btn cds--btn--sm cds--btn--primary" style="width: 100%;" data-go-to="seminar6">
+              <span>Изучить Семинар 6 (Теория, ТР ТС, 27 вопросов)</span>
+              <span>🔬 →</span>
+            </button>
           </div>
         </div>
       </div>
@@ -500,16 +508,16 @@
       </div>
 
       <!-- Семинар 13 -->
-      <div class="cds--col-4 seminar-catalog-card" data-type="seminar" data-category="type-seminar intro">
+      <div class="cds--col-4 seminar-catalog-card" data-type="seminar" data-category="type-seminar reg">
         <div class="cds--tile">
           <div style="display: flex; justify-content: space-between; align-items: flex-start;">
             <span class="cds--tag cds--tag--gray">Семинар 13 • Неделя 13</span>
-            <span class="cds--tag cds--tag--blue">Диагностика дефектов</span>
+            <span class="cds--tag cds--tag--blue">Токсикология и аудит</span>
           </div>
-          <h3 class="cds--tile__title">Семинар: Микробиология порчи пищевой продукции</h3>
-          <div class="cds--tile__subtitle">Плесневение, ослизнение, гниение, прокисание, бомбаж</div>
+          <h3 class="cds--tile__title">Семинар: Микотоксикологический и санитарно-химический аудит сырья</h3>
+          <div class="cds--tile__subtitle">Контроль афлатоксинов B₁/M₁, патулина, охратоксина А, гистамина и окисления жиров</div>
           <div class="cds--tile__content">
-            Классификационный альбом дефектов: болезни хлеба (тягучая болезнь B. subtilis), бомбаж консервов vs плоскокислая порча G. stearothermophilus.
+            Нормирование и термостабильность вторичных метаболитов плесневых грибов (Aspergillus, Penicillium, Fusarium), биогенных аминов и пероксидных чисел по ТР ТС 021/2011.
           </div>
           <div style="margin-top: 1.25rem;">
             <span class="cds--tag cds--tag--gray" style="width: 100%; text-align: center; display: block;">По расписанию (Неделя 13)</span>
@@ -7789,6 +7797,439 @@
       </section>
 
   </main>
+  <main id="view-seminar6" class="cds--grid" style="display: none;">
+
+      <!-- Hero Banner Семинара 6 -->
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 2rem; flex-wrap: wrap; gap: 1rem;">
+        <div>
+          <div class="cds--header__name-prefix">Семинар 6 • Неделя 6 • Микробиология порчи и стандарты ЕАЭС</div>
+          <h1 class="hero-banner__title" style="margin-bottom: 0.5rem;">
+            Микробиология порчи пищевой продукции и требования ТР ТС ЕАЭС
+          </h1>
+          <div class="cds--tile__subtitle" style="margin-bottom: 0; line-height: 1.5;">
+            Почему еда портится по строгим биохимическим законам, как распознать виновника дефекта по запаху, цвету и текстуре и как инженер по качеству переводит эти законы на язык цифр в технических регламентах ЕАЭС
+          </div>
+        </div>
+        <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+          <button class="cds--btn cds--btn--secondary" data-tab-switch="sem6-tab-standards">
+            <span>Альбом дефектов и ТР ТС</span>
+            <span>📊</span>
+          </button>
+          <button class="cds--btn cds--btn--secondary" data-tab-switch="sem6-tab-cases">
+            <span>Практические кейсы (4)</span>
+            <span>🧪</span>
+          </button>
+          <button class="cds--btn cds--btn--primary" data-tab-switch="sem6-tab-questions">
+            <span>Вопросы к экзамену (27 тем)</span>
+            <span>❓</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Вкладки Семинара 6 -->
+      <div class="cds--tabs" role="tablist" style="margin-bottom: 2rem;">
+        <button class="cds--tab cds--tab--selected" data-tab-target="sem6-tab-theory" role="tab">
+          1. Теория: биохимия порчи и стандарты ЕАЭС
+        </button>
+        <button class="cds--tab" data-tab-target="sem6-tab-standards" role="tab">
+          2. Альбом дефектов и матрицы ТР ТС
+        </button>
+        <button class="cds--tab" data-tab-target="sem6-tab-cases" role="tab">
+          3. Практические кейсы (4 задачи)
+        </button>
+        <button class="cds--tab" data-tab-target="sem6-tab-questions" role="tab">
+          4. Экзаменационные вопросы (27 тем)
+        </button>
+      </div>
+
+      <!-- ===================================================================
+           ТАБ 1: ТЕОРИЯ (БИОХИМИЯ ПОРЧИ И СТАНДАРТЫ ЕАЭС)
+           =================================================================== -->
+      <section id="sem6-tab-theory" class="cds--tab-panel cds--tab-panel--active" role="tabpanel">
+
+        <!-- Глава 1 -->
+        <div class="example-box" style="margin-bottom: 2rem;">
+          <div class="example-box__badge">Глава 1 • Введение</div>
+          <h2 class="example-box__title">Великая гонка за ресурс: чем «испорченный продукт» отличается от «опасного»</h2>
+          <div style="line-height: 1.6;">
+            <p style="margin-bottom: 1rem;">
+              Представьте четыре привычных продукта, которые задержались на складе: лоток с охлажденной говядиной покрылся липкой слизью с резким запахом; пакет пастеризованного молока превратился в кислый сгусток; свежая буханка пшеничного хлеба через сутки после пекарни внутри стала липкой и при разломе потянулась серебристыми нитями с запахом перезревшей дыни; жестяная банка зеленого горошка внешне выглядит совершенно целой и плоской, но при открытии горошек оказывается резко кислым. По данным ФАО, из-за микробной порчи и плесневения человечество ежегодно теряет от <strong>10% до 25%</strong> производимого продовольствия (Позняковский, с. 132).
+            </p>
+            <p style="margin-bottom: 1rem;">
+              Между скрытыми патогенами (Семинар 5) и микроорганизмами порчи есть фундаментальная разница: <strong>патогены</strong> делают продукт опасным, но не меняют его вкус, цвет или запах, тогда как <strong>сапрофитные микроорганизмы порчи</strong> расщепляют белки, жиры, углеводы и пектины, делая продукт непригодным в пищу (дефектным). Хотя изначально на сырье попадают десятки родов микробов, сочетание внутренних факторов продукта ($\text{pH}$, активность воды $a_w$, редокс-потенциал $E_h$, запас сахаров) и внешних условий хранения (температура $T$, атмосфера $\text{O}_2/\text{CO}_2$) отбирает одного-двух «чемпионов гонки» — <strong>специфических микроорганизмов порчи (SSO — <em>Specific Spoilage Organisms</em>)</strong> (Нетрусов и Котова, с. 303–304; Adams &amp; Moss, с. 119).
+            </p>
+            <p style="margin-bottom: 1rem;">
+              Почему же технические регламенты ЕАЭС (<strong>ТР ТС 021/2011</strong>, <strong>033/2013</strong>, <strong>034/2013</strong>, <strong>ТР ЕАЭС 040/2016</strong>) ограничивают показатель <strong>КМАФАнМ</strong> на уровне $10^3\text{--}5\times 10^6\text{ КОЕ/г}$, если человек замечает первые признаки порчи только при <strong>$10^7\text{--}10^8\text{ КОЕ/г (см}^2\text{)}$</strong>? Потому что норматив в законе — это метрологический <strong>«буфер запаса срока годности»</strong> (в $10\text{--}10\,000$ раз ниже порога запаха и слизи!), гарантирующий, что продукт доедет до стола покупателя свежим.
+            </p>
+          </div>
+
+          <figure style="margin: 1.5rem 0;">
+            <img src="assets/schemes/scheme_sem6_sso_thresholds.svg" alt="Шкала концентрации микроорганизмов порчи и буфер безопасности ТР ТС" style="width: 100%; max-width: 960px; display: block;">
+            <figcaption style="margin-top: 0.5rem; font-size: 0.875rem; color: var(--cds-text-secondary);">
+              Рис. 1. Универсальная шкала микробной порчи (Jay &amp; Loessner, с. 81–87): от буфера безопасности КМАФАнМ по ТР ТС ($10^3\text{--}5\times 10^6\text{ КОЕ/г}$) до порога запаха ($10^7$), ослизнения ($10^8$) и распада мышечных белков ($\ge 3{,}2\times 10^9\text{ КОЕ/см}^2$).
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Глава 2 -->
+        <div class="example-box" style="margin-bottom: 2rem;">
+          <div class="example-box__badge">Глава 2 • Мясо, птица и рыба</div>
+          <h2 class="example-box__title">Битва за глюкозу, ослизнение, два вида позеленения и «рыбный» триметиламин</h2>
+          <div style="line-height: 1.6;">
+            <p style="margin-bottom: 1rem;">
+              Мышечная ткань на $75\%$ состоит из воды ($a_w \ge 0{,}99$), содержит $18\text{--}19\%$ белка, $\sim 1{,}2\%$ углеводов и $1{,}6\%$ растворимых небелковых азотистых веществ (Jay &amp; Loessner, Табл. 4–9, с. 78). После убоя подача $\text{O}_2$ прекращается ($E_h$ падает с $+250\text{ мВ}$ до $-30\dots-250\text{ мВ}$), и мышечный гликоген ($\sim 1\%$) в ходе анаэробного гликолиза превращается в молочную кислоту ($0{,}9\text{--}1{,}0\%$), снижая $\text{pH}$ с $7{,}2$ до нормального конечного <strong>$\text{pH } 5{,}4\text{--}5{,}6$</strong>. Но если животное перед убоем испытало длительный стресс, гликоген сгорает еще при жизни — возникает дефект <strong>темного, плотного и сухого мяса DFD (<em>Dry, Firm, Dark</em>)</strong> с высоким конечным <strong>$\text{pH} &gt; 6{,}0$</strong> и отсутствием глюкозы.
+            </p>
+            <div class="cds--tile" style="border-left: 4px solid #f1c21b; margin: 1.25rem 0; padding: 1rem 1.25rem;">
+              <p style="margin-bottom: 0; line-height: 1.6;">
+                <strong>Ключевой закон микробиологии мяса (Dainty et al.):</strong> На ранних стадиях порчи бактерии <strong>не разрушают первичные мышечные белки</strong> (актин и миозин распадаются только при $&gt;3{,}2\times 10^9\text{ КОЕ/см}^2$!). Сначала микробы съедают растворенную в мясном соке <strong>глюкозу</strong> (без запаха), и лишь когда глюкоза заканчивается — переключаются на <strong>свободные аминокислоты</strong>. В нормальном мясе ($\text{pH } 5{,}5$) запаса глюкозы хватает до $10^7\text{ КОЕ/см}^2$, а в лишенном глюкозы мясе <strong>DFD ($\text{pH} &gt; 6{,}0$)</strong> бактерии с первого же часа атакуют аминокислоты, вызывая гнилостный запах уже при <strong>$10^6\text{ КОЕ/см}^2$</strong>!
+              </p>
+            </div>
+            <p style="margin-bottom: 1rem;">
+              При <strong>аэробном хранении</strong> охлажденного мяса и птицы побеждают грамотрицательные психротрофы рода <strong><em>Pseudomonas</em></strong> (<em>P. fragi</em>, <em>P. lundensis</em> и светящийся в УФ-лучах <em>P. fluorescens</em>), у которых коэффициент $Q_{10} = 4{,}3$ (подъем температуры витрины с $0^\circ\text{C}$ до $+5^\circ\text{C}$ ускоряет порчу вдвое!). Сначала <em>P. fragi</em> образует сложные эфиры со сладковато-фруктовым оттенком, при $10^7\text{ КОЕ/см}^2$ переходит к дезаминированию аминокислот ($\text{NH}_3$, $\text{H}_2\text{S}$, метилмеркаптан, диметилсульфид, сдвиг $\text{pH}$ до $6{,}5\text{--}8{,}5$), а при $10^8\text{ КОЕ/см}^2$ формирует сплошную слизистую биопленку (при этом падает объем высвобождаемого экстракта <strong>ERV</strong>). Одновременно декарбоксилазы превращают орнитин в диамин <strong>путресцин</strong> (маркер аэробных <em>Pseudomonas</em>), а лизин — в <strong>кадаверин</strong> (маркер <em>Enterobacteriaceae</em>).
+            </p>
+            <p style="margin-bottom: 1rem;">
+              Упаковка <strong>под вакуумом или в МГС ($20\text{--}30\%\ \text{CO}_2$)</strong> подавляет чувствительных к $\text{CO}_2$ псевдомонад (ряд Г. Молина), удлиняя срок хранения в 3–5 раз. Власть переходит к психротрофным молочнокислым бактериям (<em>Carnobacterium</em>, <em>Lactobacillus sakei</em>, <em>Leuconostoc</em> — дают лишь мягкий кисловатый запах даже при $10^8\text{ КОЕ/см}^2$), палочке <strong><em>Brochothrix thermosphacta</em></strong> (образует <strong>ацетоин, диацетил и изовалериановую кислоту</strong> с резким кисло-сырным запахом) и психрофильным анаэробам <em>Clostridium estertheticum</em> (вздутие вакуум-пакетов <em>blown pack</em>). При этом инженер должен различать <strong>два механизма позеленения мясных продуктов</strong>: в сыром вакуумном мясе DFD ($\text{pH} &gt; 6{,}0$) бактерия <strong><em>Shewanella putrefaciens</em></strong> выделяет сероводород ($\text{H}_2\text{S}$), превращающий миоглобин в зеленый <strong>сульфмиоглобин</strong>, тогда как на срезе вареной колбасы на воздухе гетероферментативная МКБ <strong><em>Weissella viridescens</em></strong> выделяет перекись водорода ($\text{H}_2\text{O}_2$), окисляющую розовый нитрозомиоглобин в зеленый <strong>холеглобин</strong>.
+            </p>
+            <p style="margin-bottom: 1rem;">
+              <strong>Морская рыба</strong> портится еще быстрее мяса по трем причинам: в ней почти нет гликогена ($&lt;1\%$), ее конечный $\text{pH } 6{,}2\text{--}6{,}5$ остается высоким, а в мышцах содержится осморегулятор <strong>N-оксид триметиламина ($\text{ТМАО}$)</strong>. Бактерии <strong><em>Shewanella putrefaciens</em></strong> и крупные устойчивые к $\text{CO}_2$ морские вибрионы <strong><em>Photobacterium phosphoreum</em></strong> (которые в присутствии $\text{O}_2$ светятся в темноте сине-зеленым светом $472\text{--}505\text{ нм}$ за счет фермента люциферазы!) используют $\text{ТМАО}$ для анаэробного дыхания и восстанавливают его в летучий <strong>триметиламин ($\text{ТМА}$)</strong> — главное вещество резкого «рыбного» запаха (порог брака по азоту летучих оснований $\text{TVN} &gt; 30\text{--}45\text{ мг/100 г}$). Напротив, в теле <strong>двустворчатых моллюсков (устриц, мидий)</strong> содержится $3{,}4\text{--}5{,}6\%$ гликогена, поэтому при порче они не подщелачиваются, а <strong>скисают</strong> со снижением $\text{pH}$ с $6{,}1$ до $\le 5{,}2$!
+            </p>
+          </div>
+
+          <figure style="margin: 1.5rem 0;">
+            <img src="assets/schemes/scheme_sem6_meat_fish_spoilage.svg" alt="Сравнительная биохимия порчи мяса, колбас, морской рыбы и моллюсков" style="width: 100%; max-width: 960px; display: block;">
+            <figcaption style="margin-top: 0.5rem; font-size: 0.875rem; color: var(--cds-text-secondary);">
+              Рис. 2. Маршруты микробной порчи охлажденного мяса на воздухе, в вакууме/МГС (сульфмиоглобин vs холеглобин) и морской рыбы ($\text{ТМАО} \to \text{ТМА}$).
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Глава 3 -->
+        <div class="example-box" style="margin-bottom: 2rem;">
+          <div class="example-box__badge">Глава 3 • Молоко, УВТ и сыры</div>
+          <h2 class="example-box__title">От классического скисания до парадокса «горького УВТ-молока» и разрыва головок сыра</h2>
+          <div style="line-height: 1.6;">
+            <p style="margin-bottom: 1rem;">
+              В свежем молоке ($87\%$ воды, $\text{pH } 6{,}4\text{--}6{,}6$, лактоза $4{,}8\%$) главный белок <strong>казеин</strong> ($80\text{--}85\%$ всех белков молока) собран в мицеллы, удерживаемые на плаву отрицательно заряженными поверхностными «волосками» <strong>$\kappa$-казеина</strong>. При хранении неохлажденного молока мезофильные молочнокислые кокки <strong><em>Lactococcus lactis</em></strong> сбраживают лактозу в молочную кислоту; когда $\text{pH}$ падает до <strong>изоэлектрической точки казеина ($\text{pH } 4{,}6$)</strong>, заряд мицелл нейтрализуется, и молоко самопроизвольно сворачивается в простоквашу. В пастеризованном молоке выжившие споры <strong><em>Bacillus cereus</em></strong> выделяют фермент <strong>лецитиназу</strong>, разрушающую мембрану жировых шариков, из-за чего сливки всплывают хлопьями в горячем чае или кофе — порок <strong>«битые сливки» (<em>bitty cream</em>)</strong>, а капсульная бактерия <em>Alcaligenes viscolactis</em> вызывает слизистую тягучесть охлажденного молока.
+            </p>
+            <p style="margin-bottom: 1rem;">
+              <strong>Технологический парадокс УВТ-молока:</strong> в сыром молоке, хранящемся на ферме в танке при $+2\dots+6^\circ\text{C}$, молочнокислые бактерии спят, зато активно растут психротрофные <strong><em>Pseudomonas fluorescens</em></strong> и <strong><em>P. fragi</em></strong>. Если до переработки их численность превысила <strong>$10^5\text{--}10^6\text{ КОЕ/см}^3$</strong>, они выделяют в молоко <strong>внеклеточные протеазы и липазы</strong>. При УВТ-стерилизации ($+135\dots+140^\circ\text{C}$, 2–4 с) сами клетки <em>Pseudomonas</em> погибают на $100\%$ (в посеве $0\text{ КОЕ/см}^3$), но их термостабильные ферменты ($D_{140^\circ\text{C}} \approx 1\text{--}2\text{ мин}$) выживают! Через 2–6 недель хранения на складе протеазы в совершенно стерильном пакете нарезают $\beta$-казеин в горькие пептиды и отщепляют $\kappa$-казеин, вызывая <strong>горечь и «сладкое свертывание» (желирование при нормальном $\text{pH } 6{,}6$)</strong>, а липазы отщепляют масляную кислоту, вызывая <strong>прогоркание</strong>.
+            </p>
+            <p style="margin-bottom: 1rem;">
+              В сыроделии газовый брак делится на два четко различимых типа: <strong>раннее вспучивание</strong> (на 1–3 сутки под прессом, когда <strong>БГКП / колиформы и дрожжи</strong> сбраживают остаточную <strong>лактозу</strong> с выбросом $\text{H}_2$ и $\text{CO}_2$, превращая сыр на разрезе в мелкую «губку») и <strong>позднее вспучивание</strong> (на 2–8 неделе созревания, когда попавшие из силоса споры анаэроба <strong><em>Clostridium tyrobutyricum</em></strong> сбраживают накопившийся <strong>лактат</strong> в <strong>масляную кислоту</strong>, $\text{CO}_2$ и $\text{H}_2$, разрывая головку сыра крупными кавернами с запахом прогорклого масла).
+            </p>
+          </div>
+
+          <figure style="margin: 1.5rem 0;">
+            <img src="assets/schemes/scheme_sem6_milk_cheese_defects.svg" alt="Парадокс термостабильных ферментов в УВТ-молоке и диагностика вспучивания сыров" style="width: 100%; max-width: 960px; display: block;">
+            <figcaption style="margin-top: 0.5rem; font-size: 0.875rem; color: var(--cds-text-secondary);">
+              Рис. 3. Механизм порчи стерильного УВТ-молока термостабильными протеазами и липазами <em>Pseudomonas</em> и отличия раннего и позднего вспучивания сыров.
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Глава 4 -->
+        <div class="example-box" style="margin-bottom: 2rem;">
+          <div class="example-box__badge">Глава 4 • Хлеб, овощи, фрукты и соки</div>
+          <h2 class="example-box__title">«Картофельная болезнь» хлеба, плесени, мягкая гниль овощей и осмофильные дрожжи</h2>
+          <div style="line-height: 1.6;">
+            <p style="margin-bottom: 1rem;">
+              При выпечке хлеба в печи ($+200\dots+240^\circ\text{C}$) сухая корка раскаляется, но температура в центре влажного мякиша ($a_w = 0{,}95$) достигает лишь <strong>$+95\dots+98^\circ\text{C}$</strong>. Вегетативные клетки и плесени погибают, однако попавшие с мукой эндоспоры сенной и картофельной палочек (<strong><em>Bacillus subtilis</em></strong> и <strong><em>Bacillus mesentericus</em></strong>), защищенные $15\%$ <strong>дипиколината кальция ($\text{Ca}^{2+}$-ДПК)</strong>, белками <strong>SASPs</strong> и обезвоженным кортексом, не только выживают, но и получают тепловую активацию к прорастанию (Позняковский, с. 252, 268; Нетрусов и Котова, с. 55–59).
+            </p>
+            <p style="margin-bottom: 1rem;">
+              Через 12–48 часов хранения пшеничного хлеба в тепле ($&gt;+25^\circ\text{C}$) проросшие бациллы выделяют мощные <strong>амилазы и протеазы</strong>, превращающие крахмал и клейковину в темную липкую слизь с фруктово-дынным (валериановым) запахом, тянущуюся при разломе серебристыми нитями — развивается <strong>картофельная (тягучая) болезнь хлеба</strong>. Остановить ее позволяют три барьера: (1) <strong>подкисление теста до $\text{pH} &lt; 5{,}0$</strong> (поэтому кислый ржаной хлеб никогда не болеет картофельной болезнью!), (2) внесение <strong>пропионовой кислоты и пропионатов ($\text{E280–E283}$)</strong> или сорбиновой кислоты ($\text{E200}$) и (3) быстрое охлаждение хлеба после печи ($&lt;+15\dots+20^\circ\text{C}$).
+            </p>
+          </div>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin: 1.5rem 0;">
+            <figure style="margin: 0;">
+              <img src="assets/images/sem6_bacillus_endospores.jpg" alt="Эндоспоры бацилл (окраска по Шефферу–Фултону)" style="width: 100%; height: 240px; object-fit: cover; border-radius: 4px; display: block;">
+              <figcaption style="margin-top: 0.5rem; font-size: 0.875rem; color: var(--cds-text-secondary);">
+                Рис. 4. Терморезистентные эндоспоры бацилл рода <em>Bacillus</em> (зеленые овальные споры внутри розовых вегетативных палочек), выживающие в мякише хлеба при $+98^\circ\text{C}$.
+              </figcaption>
+            </figure>
+            <figure style="margin: 0;">
+              <img src="assets/images/sem6_mold_spoilage.jpg" alt="Плесневая порча хлеба колониями Penicillium и Aspergillus" style="width: 100%; height: 240px; object-fit: cover; border-radius: 4px; display: block;">
+              <figcaption style="margin-top: 0.5rem; font-size: 0.875rem; color: var(--cds-text-secondary);">
+                Рис. 5. Вторичное послепечное плесневение хлеба мицелиальными грибами родов <em>Penicillium</em> и <em>Aspergillus</em> и дрожжеподобными грибами «меловой болезни».
+              </figcaption>
+            </figure>
+          </div>
+
+          <div style="line-height: 1.6;">
+            <p style="margin-bottom: 1rem;">
+              В отличие от эндогенной картофельной болезни, <strong>плесневение хлеба</strong> (<em>Penicillium</em>, <em>Aspergillus</em>, <em>Mucor</em>, <em>Rhizopus</em>), сухие белые пятна <strong>«меловой болезни»</strong> (дрожжеподобные грибы <em>Hyphopichia burtonii</em>) и ярко-красные пятна «чудесной палочки» <strong><em>Serratia marcescens</em></strong> (пигмент <strong>продигиозин</strong>) возникают на корке из-за <strong>вторичного послепечного загрязнения</strong> из воздуха цеха и при нарезке.
+            </p>
+            <p style="margin-bottom: 0;">
+              В плодоовощном сырье характер порчи диктуется уровнем $\text{pH}$: в <strong>овощах ($\text{pH } 5{,}5\text{--}6{,}5$)</strong> доминирует бактериальная <strong>мокрая мягкая гниль</strong> (энтеробактерия <strong><em>Pectobacterium / Erwinia carotovora</em></strong> расщепляет пектиновые перегородки ткани ферментами <strong>пектиназами</strong>). Во <strong>фруктах и соках ($\text{pH } 2{,}9\text{--}4{,}5$)</strong> кислота блокирует гнилостных бактерий, и нишу занимают грибы и дрожжи: плесень <strong><em>Penicillium expansum</em></strong> на яблоках синтезирует термостабильный микотоксин <strong>патулин</strong> (не разрушается при пастеризации сока; ПДК по ТР ТС 021/2011 — <strong>$\le 0{,}05\text{ мг/кг}$</strong>, для детского питания — <strong>$\le 0{,}02\text{ мг/кг}$</strong>), аскоспоры <em>Byssochlamys fulva</em> выдерживают нагрев соков до $+85\dots+90^\circ\text{C}$, а осмофильные дрожжи <strong><em>Zygosaccharomyces rouxii</em></strong> ($a_w \ge 0{,}62$) и устойчивые к бензоату/сорбату <strong><em>Z. bailii</em></strong> взрывают бутылки с сиропами, соусами и напитками.
+            </p>
+          </div>
+        </div>
+
+        <!-- Глава 5 -->
+        <div class="example-box" style="margin-bottom: 2rem;">
+          <div class="example-box__badge">Глава 5 • Консервы и ГОСТ 30425-97</div>
+          <h2 class="example-box__title">Промышленная стерильность, три вида бомбажа и коварство плоскокислой порчи</h2>
+          <div style="line-height: 1.6;">
+            <p style="margin-bottom: 1rem;">
+              По <strong>ГОСТ 30425-97</strong> и Таблице 2 Приложения 2 <strong>ТР ТС 021/2011</strong> полные консервы должны отвечать критериям <strong>промышленной стерильности</strong>: в них должны отсутствовать патогенные и токсигенные микроорганизмы, а также микробы, способные развиваться при температуре хранения, при этом в низкокислотных консервах групп «А» и «Б» допускается присутствие до <strong>11 клеток в 1 г</strong> покоящихся непатогенных спор группы <em>Bacillus subtilis</em>.
+            </p>
+            <p style="margin-bottom: 1rem;">
+              При вздутии банок (<strong>бомбаже</strong>) эксперт различает: (1) <strong>физический (ложный) бомбаж</strong> (переполнение банки, замерзание или деформация жести — продукт стерилен); (2) <strong>химический (водородный) бомбаж</strong> (коррозия полуды и железа кислотами продукта с выделением горючего газа $\text{H}_2$ и металлическим привкусом); (3) <strong>микробиологический (истинный) бомбаж</strong> (газообразование $\text{CO}_2$, $\text{H}_2$, $\text{H}_2\text{S}$). При этом микроскопия мазка сразу выдает виновника аварии: если в банке обнаружены <strong>только споровые палочки</strong> (<em>Clostridium sporogenes</em>, <em>Bacillus polymyxa</em>) при герметичном шве — произошел <strong>недогрев в автоклаве</strong>; если же обнаружены <strong>неспорообразующие бактерии (кокки, БГКП) или дрожжи</strong> — автоклав ни при чем, произошел <strong>вторичный подсос охлаждающей воды через негерметичный закаточный шов</strong>!
+            </p>
+            <p style="margin-bottom: 1rem;">
+              Самый скрытый дефект — <strong>плоскокислая («flat-sour») порча</strong>: банка внешне абсолютно плоская (газ не выделяется!), но продукт внутри резко прокис. Ее вызывают термофильные спорообразующие бациллы: <strong><em>Geobacillus stearothermophilus</em></strong> в низкокислотных консервах ($\text{pH} \ge 4{,}2$, зеленый горошек, кукуруза, молоко; споры имеют $D_{121{,}1} = 4{,}0\text{--}5{,}0\text{ мин}$) и ацидотолерантный <strong><em>Bacillus coagulans</em></strong> в томатном соке и томатопродуктах ($\text{pH } 4{,}0\text{--}4{,}5$). Чтобы выявить их на заводе, по ГОСТ 30425-97 банки перед вскрытием термостатируют не только при <strong>$+37^\circ\text{C}$</strong> (5 сут — мезофилы), но и при <strong>$+55^\circ\text{C}$</strong> (3 сут — термофилы).
+            </p>
+          </div>
+
+          <figure style="margin: 1.5rem 0;">
+            <img src="assets/schemes/scheme_sem6_bread_canned_defects.svg" alt="Картофельная болезнь хлеба и алгоритм диагностики 4 видов брака консервов" style="width: 100%; max-width: 960px; display: block;">
+            <figcaption style="margin-top: 0.5rem; font-size: 0.875rem; color: var(--cds-text-secondary);">
+              Рис. 6. Механизм и профилактика «картофельной болезни» пшеничного хлеба (слева) и алгоритм дифференциальной диагностики бомбажа и плоскокислой порчи консервов по ГОСТ 30425-97 (справа).
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Глава 6 -->
+        <div class="example-box" style="margin-bottom: 2rem;">
+          <div class="example-box__badge">Глава 6 • Архитектура ТР ТС ЕАЭС</div>
+          <h2 class="example-box__title">Как читать ТР ТС 021/2011, 033/2013, 034/2013 и ТР ЕАЭС 040/2016: 5 законов инженера</h2>
+          <div style="line-height: 1.6;">
+            <p style="margin-bottom: 0.75rem;">
+              Система технического регулирования ЕАЭС опирается на горизонтальный («зонтичный») регламент <strong>ТР ТС 021/2011</strong> (Приложение 1 — патогены, Приложение 2 — гигиенические нормативы и консервы) и вертикальные отраслевые регламенты: <strong>ТР ТС 033/2013</strong> (молоко), <strong>ТР ТС 034/2013</strong> (мясо) и <strong>ТР ЕАЭС 040/2016</strong> (рыба). Пять главных закономерностей этих таблиц:
+            </p>
+            <ul style="margin-left: 1.5rem; margin-bottom: 1rem;">
+              <li style="margin-bottom: 0.4rem;"><strong>1. Закон измельчения и готовности в мясной цепи:</strong> в парном мясе КМАФАнМ $\le 10\text{ КОЕ/г}$ (БГКП не доп. в 1,0 г) $\to$ в охлажденной туше $\le 1\times 10^3\text{ КОЕ/г}$ (БГКП в 0,1 г; при сроке $&gt;7$ сут — контроль гнилостного <strong><em>Proteus</em> в 0,1 г</strong>) $\to$ в сыром фарше из-за распределения поверхностной флоры по всему объему норма смягчена до <strong>$\le 5\times 10^6\text{ КОЕ/г}$</strong> (БГКП в 0,0001 г), но после варки в готовой <strong>вареной колбасе</strong> лимит снова жесткий — <strong>$\le 1\times 10^3\text{ КОЕ/г}$</strong> (БГКП и стафилококки не доп. в 1,0 г, сульфитредуцирующие клостридии — в 0,1 г).</li>
+              <li style="margin-bottom: 0.4rem;"><strong>2. Закон инверсии КМАФАнМ в ферментированных продуктах:</strong> в сырокопченых колбасах, сметане, йогурте и кефире КМАФАнМ <strong>не нормируется</strong>, а в кисломолочных продуктах заменяется обязательным нижним порогом живых молочнокислых бактерий — <strong>не менее $1\times 10^7\text{ КОЕ/г}$</strong> на конец срока годности (в твороге — $\ge 1\times 10^6\text{ КОЕ/г}$).</li>
+              <li style="margin-bottom: 0.4rem;"><strong>3. Парадокс дрожжей (сметана/йогурт vs кефир):</strong> в сметане и йогурте ($&gt;72$ ч) дрожжи являются агентами порчи и ограничены сверху (<strong>не более 50 КОЕ/г</strong>), тогда как в <strong>кефире</strong> заквасочные дрожжи обязательны — их должно быть <strong>НЕ МЕНЕЕ $1\times 10^4\text{ КОЕ/г}$</strong>!</li>
+              <li style="margin-bottom: 0.4rem;"><strong>4. Специфика морской рыбы и пресервов:</strong> в морской рыбе контролируется галофильный <strong><em>Vibrio parahaemolyticus</em> ($\le 100\text{ КОЕ/г}$)</strong>, в вакуумной рыбе и пресервах — <strong>сульфитредуцирующие клостридии (не доп. в 0,01 г)</strong>, а в рыбных пресервах жестко лимитируются <strong>дрожжи ($\le 100\text{ КОЕ/г}$) и плесени ($\le 10\text{ КОЕ/г}$)</strong>.</li>
+              <li style="margin-bottom: 0;"><strong>5. Трехступенчатая шкала pH консервов в Таблице 2 Приложения 2 ТР ТС 021/2011:</strong> группы <strong>«А» и «Б»</strong> (овощные с $\text{pH} \ge 4{,}2$; персики, абрикосы, груши без кислоты с $\text{pH} \ge 3{,}8$; мясо, рыба — допускается $\le 11\text{ кл./г}$ группы <em>B. subtilis</em>, а в детских консервах все мезофильные клостридии не допускаются в <strong>10 г</strong>!), группа <strong>«В»</strong> ($\text{pH } 3{,}7\text{--}4{,}2$ — негазообразующие споры $\le 90\text{ КОЕ/г}$), группа <strong>«Г»</strong> ($\text{pH} &lt; 3{,}7$ — контролируется только отсутствие неспорообразующих МО, дрожжей и плесеней в 1 г) и пастеризованные полуконсервы группы <strong>«Д»</strong> (КМАФАнМ $\le 2\times 10^2\text{ КОЕ/г}$).</li>
+            </ul>
+          </div>
+
+          <figure style="margin: 1.5rem 0;">
+            <img src="assets/schemes/scheme_sem6_eaeu_tr_ts_architecture.svg" alt="Архитектура технических регламентов ЕАЭС и шкала групп консервов А–Д по pH" style="width: 100%; max-width: 960px; display: block;">
+            <figcaption style="margin-top: 0.5rem; font-size: 0.875rem; color: var(--cds-text-secondary);">
+              Рис. 7. Архитектура связи ТР ТС 021/2011 с отраслевыми регламентами (033/2013, 034/2013, 040/2016) и классификация консервов групп А, Б, В, Г, Д по активной кислотности $\text{pH}$.
+            </figcaption>
+          </figure>
+        </div>
+
+      </section>
+
+      <!-- ===================================================================
+           ТАБ 2: АЛЬБОМ ДЕФЕКТОВ И МАТРИЦЫ ТР ТС
+           =================================================================== -->
+      <section id="sem6-tab-standards" class="cds--tab-panel" role="tabpanel">
+        <div class="example-box" style="margin-bottom: 2rem;">
+          <div class="example-box__badge">Визуальная и биохимическая диагностика</div>
+          <h2 class="example-box__title">1. Классификационный альбом дефектов микробной порчи по отраслям</h2>
+          <div style="overflow-x: auto; margin-top: 1rem;">
+            <table class="cds--data-table" style="width: 100%;">
+              <thead>
+                <tr>
+                  <th>Продукция</th>
+                  <th>Вид дефекта</th>
+                  <th>Ведущие микроорганизмы (SSO)</th>
+                  <th>Биохимический механизм и маркеры</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Охлажденное мясо и птица (воздух)</strong></td><td>Фруктово-гнилостный запах и ослизнение</td><td><em>Pseudomonas fragi</em>, <em>P. lundensis</em>, <em>P. fluorescens</em></td><td>Исчерпание глюкозы ($10^7\text{ КОЕ/см}^2$) $\to$ дезаминирование аминокислот ($\text{NH}_3$, $\text{H}_2\text{S}$, эфиры), диамин <strong>путресцин</strong>, слизь ($10^8\text{ КОЕ/см}^2$)</td></tr>
+                <tr><td><strong>Сырое вакуумное мясо DFD ($\text{pH} &gt; 6{,}0$)</strong></td><td>Сульфидное позеленение и запах $\text{H}_2\text{S}$</td><td><em>Shewanella putrefaciens</em>, психротрофные <em>Enterobacteriaceae</em></td><td>Отщепление $\text{H}_2\text{S}$ от цистеина + миоглобин $\to$ зеленый <strong>сульфмиоглобин</strong>; декарбоксилирование лизина в <strong>кадаверин</strong></td></tr>
+                <tr><td><strong>Мясо в МГС и вареные колбасы</strong></td><td>Кисло-сырный запах; зеленый срез колбас</td><td><em>Brochothrix thermosphacta</em>; <em>Weissella viridescens</em></td><td><em>Brochothrix</em>: <strong>ацетоин, диацетил, изовалериановая к-та</strong>; <em>Weissella</em>: $\text{H}_2\text{O}_2$ + нитрозомиоглобин $\to$ зеленый <strong>холеглобин</strong></td></tr>
+                <tr><td><strong>Морская рыба vs Моллюски</strong></td><td>«Рыбный» запах, свечение; скисание устриц</td><td><em>Shewanella putrefaciens</em>, <em>Photobacterium phosphoreum</em></td><td>В рыбе ($\text{pH } 6{,}2\text{--}6{,}5$): восстановление <strong>$\text{ТМАО} \to \text{ТМА}$</strong>, люцифераза ($472\text{--}505\text{ нм}$); в устрицах ($3{,}4\text{--}5{,}6\%$ гликогена) — скисание до $\text{pH} \le 5{,}2$</td></tr>
+                <tr><td><strong>Молоко УВТ и пастеризованное</strong></td><td>Горечь, сладкое желирование, прогоркание; «битые сливки»</td><td>Термостабильные ферменты <em>Pseudomonas</em>; споры <em>Bacillus cereus</em></td><td>Протеазы и липазы <em>Pseudomonas</em> ($&gt;10^5\text{--}10^6/\text{см}^3$ в сырье) переживают $+140^\circ\text{C}$; лецитиназа <em>B. cereus</em> разрушает мембрану жира</td></tr>
+                <tr><td><strong>Сыры полутвердые и твердые</strong></td><td>Раннее (1–3 сут) и позднее (2–8 нед) вспучивание</td><td>Раннее: БГКП и дрожжи; Позднее: <em>Clostridium tyrobutyricum</em></td><td>Раннее: лактоза $\to \text{CO}_2 + \text{H}_2$ (мелкая губка); Позднее: лактат $\to$ <strong>бутират (масляная к-та) + $\text{CO}_2$ + $\text{H}_2$</strong> (разрыв головки)</td></tr>
+                <tr><td><strong>Хлеб пшеничный</strong></td><td>Картофельная (тягучая) и меловая болезни</td><td><em>Bacillus subtilis</em>, <em>B. mesentericus</em>; <em>Hyphopichia burtonii</em></td><td>Споры выживают в мякише при $+95\dots+98^\circ\text{C}$; амилазы и протеазы превращают крахмал в липкие слизистые нити (защита: $\text{pH} &lt; 5{,}0$, $\text{E280–E283}$)</td></tr>
+                <tr><td><strong>Овощи, фрукты, соки и сиропы</strong></td><td>Мокрая гниль овощей; патулин в соках; брожение</td><td><em>Pectobacterium carotovorum</em>; <em>Penicillium expansum</em>; <em>Zygosaccharomyces</em></td><td>Пектиназы разрушают овощи ($\text{pH } 5{,}5\text{--}6{,}5$); <em>P. expansum</em> образует <strong>патулин</strong> (ПДК $0{,}05\text{ мг/кг}$); <em>Z. rouxii</em> растет при $a_w \ge 0{,}62$</td></tr>
+                <tr><td><strong>Баночные консервы</strong></td><td>Плоскокислая порча (<em>flat-sour</em>) и бомбаж</td><td><em>Geobacillus stearothermophilus</em>, <em>Bacillus coagulans</em>; <em>C. sporogenes</em></td><td>Плоскокислая: кислота из углеводов <strong>без газа</strong> (крышки плоские! Термостат $+55^\circ\text{C}$); бомбаж: вздутие газами $\text{CO}_2$, $\text{H}_2$, $\text{H}_2\text{S}$</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="example-box" style="margin-bottom: 2rem;">
+          <div class="example-box__badge">Нормативный аудит ЕАЭС</div>
+          <h2 class="example-box__title">2. Сравнительная кросс-отраслевая матрица ТР ТС 021/2011, 033/2013, 034/2013 и ТР ЕАЭС 040/2016</h2>
+          <div style="overflow-x: auto; margin-top: 1rem;">
+            <table class="cds--data-table" style="width: 100%;">
+              <thead>
+                <tr>
+                  <th>Продукт и регламент</th>
+                  <th>КМАФАнМ, КОЕ/г (см³), не более (или МКБ)</th>
+                  <th>БГКП (колиформы), не доп. в г (см³)</th>
+                  <th>Условно-патогенные МО, не доп. в г</th>
+                  <th>Патогенные (<em>Salmonella</em> / <em>L. monocytogenes</em>)</th>
+                  <th>Дрожжи и плесени, КОЕ/г, не более</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Мясо парное / Охлажденное в тушах</strong> (ТР ТС 021, 034)</td><td>Парное: <strong>10</strong>;<br>Охл.: <strong>$1\times 10^3$</strong></td><td>Парное: 1,0;<br>Охл.: 0,1</td><td>Охл. ($&gt;7$ сут): <strong><em>Proteus</em> не доп. в 0,1 г</strong></td><td>Не доп. в 25 г (оба)</td><td>Не нормируются</td></tr>
+                <tr><td><strong>Фарш мясной сырой</strong> (ТР ТС 021, стр. 42)</td><td><strong>$5\times 10^6$</strong></td><td><strong>0,0001</strong></td><td>—</td><td>Не доп. в 25 г (оба)</td><td>Плесени $\le 500$ (п/ф со сроком $&gt;1$ мес.)</td></tr>
+                <tr><td><strong>Колбаса вареная / Сырокопченая</strong> (ТР ТС 021, 034)</td><td>Вареная: <strong>$1\times 10^3$</strong>;<br>С/к: <em>не нормируется</em></td><td>Вареная: 1,0;<br>С/к: 0,1</td><td>Стафилококки: 1,0 г; Сульфитред. клостридии: 0,1 / 0,01 г (в с/к <em>E. coli</em>: 1,0 г)</td><td>Не доп. в 25 г (оба)</td><td>Не нормируются</td></tr>
+                <tr><td><strong>Молоко сырое (в/с, 1 с, предел ТР ТС) / Пастериз.</strong> (ТР ТС 033)</td><td>Сырое: $10^5$ / $3\times 10^5$ / <strong>$5\times 10^5$</strong>;<br>Пастериз.: <strong>$1\times 10^5$</strong></td><td>Пастериз.: <strong>0,01</strong></td><td>Пастериз.: стафилококки в 1,0 см³ (сырое: соматич. кл. $\le 2{,}5\times 10^5\text{--}7{,}5\times 10^5$)</td><td>Не доп. в 25 см³ (в сыром — <em>Salmonella</em> в 25 см³)</td><td>Не нормируются</td></tr>
+                <tr><td><strong>Сметана и Йогурт vs Кефир</strong> (ТР ТС 033, Прил. 8)</td><td>КМАФАнМ не норм.!<br><strong>Молочнокислые МО $\ge 1\times 10^7$</strong></td><td>0,001–0,1 (по виду и сроку годности)</td><td>Стафилококки: 1,0 г (см³)</td><td><em>Salmonella</em>: 25 г (в сметане и <em>L.m.</em> в 25 г)</td><td>Сметана/Йогурт: <strong>дрожжи $\le 50$</strong>, плесени $\le 50$;<br>Кефир: <strong>дрожжи $\ge 1\times 10^4$</strong>!</td></tr>
+                <tr><td><strong>Рыба морская охл. / Пресервы в соусах</strong> (ТР ЕАЭС 040, ТР ТС 021)</td><td>Рыба охл.: <strong>$1\times 10^5$</strong>;<br>Пресервы: <strong>$5\times 10^4\text{--}2\times 10^5$</strong></td><td>Рыба охл.: 0,001;<br>Пресервы: 0,01</td><td>Морская рыба: <strong><em>V. parahaemolyticus</em> $\le 100\text{ КОЕ/г}$</strong>; вакуум и пресервы: клостридии в 0,01 г</td><td>Не доп. в 25 г (оба)</td><td>Пресервы: <strong>дрожжи $\le 100$, плесени $\le 10$</strong> (икра пастер.: не доп. в 0,1 г)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="example-box">
+          <div class="example-box__badge">Промышленная стерильность (ГОСТ 30425-97)</div>
+          <h2 class="example-box__title">3. Группы консервов А, Б, В, Г и полуконсервы Д по Таблице 2 Приложения 2 ТР ТС 021/2011</h2>
+          <div style="overflow-x: auto; margin-top: 1rem;">
+            <table class="cds--data-table" style="width: 100%;">
+              <thead>
+                <tr>
+                  <th>Группа консервов и рубеж pH</th>
+                  <th>Продукция</th>
+                  <th>Критерии промышленной стерильности / микробиологические нормативы</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Полные консервы групп «А» и «Б»</strong> ($\text{pH} \ge 4{,}2$; для абрикосов, персиков, груш без кислоты $\text{pH} \ge 3{,}8$)</td><td>Мясные, рыбные, грибные натуральные, овощные ($\text{pH} \ge 4{,}2$), томатопродукты (СВ $&lt;12\%$), сгущенное стерил. молоко</td><td>В 1 г не допускаются: <em>B. cereus</em> и <em>B. polymyxa</em>, патогенные мезофильные клостридии (<strong>в детских консервах все мезофильные клостридии не доп. в 10 г!</strong>), неспорообразующие МО, дрожжи, плесени и споровые термофилы. Допускаются: споры группы <strong><em>B. subtilis</em> $\le 11\text{ клеток/г}$</strong>, прочие клостридии $\le 1\text{ кл./г}$.</td></tr>
+                <tr><td><strong>Полные консервы группы «В»</strong> ($\text{pH } 3{,}7\text{--}4{,}2$)</td><td>Овощные маринады (огурцы, кабачки, салаты с $\text{pH } 3{,}7\text{--}4{,}2$), маринованные грибы</td><td>В 1 г не допускаются: газообразующие <em>B. polymyxa</em>, патогенные клостридии, неспорообразующие МО, плесени и дрожжи. Допускаются: <strong>негазообразующие споровые мезофилы $\le 90\text{ КОЕ/г}$</strong>.</td></tr>
+                <tr><td><strong>Полные консервы группы «Г»</strong> ($\text{pH} &lt; 3{,}7$; персики/груши $&lt; 3{,}8$; с сорбиновой к-той $&lt; 4{,}0$)</td><td>Фруктовые и ягодные компоты, соки, пюре, джемы, варенье, повидло</td><td>Споровые бактерии блокированы кислотой и не нормируются. Контролируется только отсутствие <strong>неспорообразующих МО, дрожжей и плесневых грибов в 1 г (см³)</strong>.</td></tr>
+                <tr><td><strong>Полуконсервы группы «Д»</strong> (пастеризованные, хранение $+2\dots+6^\circ\text{C}$)</td><td>Ветчина баночная пастеризованная, мясные и рыбные полуконсервы</td><td><strong>КМАФАнМ $\le 2\times 10^2\text{ КОЕ/г}$</strong>; БГКП, <em>B. cereus</em> и стафилококки не допускаются в 1,0 г; сульфитредуцирующие клостридии не допускаются в 0,1 г (рыбные — в 1,0 г).</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           ТАБ 3: ПРАКТИЧЕСКИЕ КЕЙСЫ (4 ЗАДАЧИ)
+           =================================================================== -->
+      <section id="sem6-tab-cases" class="cds--tab-panel" role="tabpanel">
+        <div class="example-box" style="margin-bottom: 2rem;">
+          <div class="example-box__badge">Кейс 1 • Мясо- и рыбопереработка</div>
+          <h2 class="example-box__title">Расследование ослизнения куриных тушек, двух видов позеленения мяса и порчи трески</h2>
+          <p style="margin-bottom: 1rem; line-height: 1.6;">
+            <strong>Инцидент А:</strong> куриные тушки на воздухе при сбое витрины ($+5^\circ\text{C}$ вместо $0^\circ\text{C}$) на 5-е сутки покрылись слизью ($2{,}5\times 10^8\text{ КОЕ/см}^2$), светятся в УФ, путресцин вырос до $48\text{ мкг/г}$. <strong>Инцидент Б:</strong> вакуумная говядина с темным цветом и $\text{pH } 6{,}35$ позеленела с запахом $\text{H}_2\text{S}$ (кадаверин $35\text{ мкг/г}$), а срез вареной колбасы ($\text{pH } 6{,}1$) на воздухе позеленел без запаха $\text{H}_2\text{S}$. <strong>Инцидент В:</strong> филе трески в МГС ($\text{pH } 6{,}4$) светится в темноте, $\text{TMA-N} = 9{,}2\text{ мг/100 г}$, $\text{TVN} = 52\text{ мг/100 г}$, а устрицы прокисли до $\text{pH } 5{,}0$.
+          </p>
+          <div class="cds--tile" style="border-left: 4px solid #0f62fe; padding: 1rem 1.25rem;">
+            <p style="margin-bottom: 0.5rem; line-height: 1.6;"><strong>Экспертное заключение:</strong></p>
+            <p style="margin-bottom: 0.4rem; line-height: 1.6;">1) <strong>Инцидент А:</strong> аэробная порча вызвана <em>Pseudomonas fragi</em> и флуоресцирующим <em>P. fluorescens</em>. При $+5^\circ\text{C}$ ($Q_{10} = 4{,}3$) скорость их роста выросла в $\sqrt{4{,}3} \approx 2{,}07$ раза; исчерпав глюкозу при $10^7\text{ КОЕ/см}^2$, они перешли на аминокислоты (орнитин $\to$ путресцин) и образовали слизь при $10^8\text{ КОЕ/см}^2$.</p>
+            <p style="margin-bottom: 0.4rem; line-height: 1.6;">2) <strong>Инцидент Б:</strong> говядина с $\text{pH } 6{,}35$ — стрессовое мясо <strong>DFD</strong> (гликоген израсходован до убоя); в вакууме при $\text{pH} &gt; 6{,}0$ размножилась <em>Shewanella putrefaciens</em> ($\text{H}_2\text{S}$ + миоглобин $\to$ зеленый <strong>сульфмиоглобин</strong>) и энтеробактерии (лизин $\to$ кадаверин). На срезе вареной колбасы на воздухе гетероферментативная МКБ <em>Weissella viridescens</em> выделила $\text{H}_2\text{O}_2$, окислившую нитрозомиоглобин в зеленый <strong>холеглобин</strong>.</p>
+            <p style="margin-bottom: 0; line-height: 1.6;">3) <strong>Инцидент В:</strong> в треске <em>Photobacterium phosphoreum</em> (светится при $472\text{--}505\text{ нм}$ за счет люциферазы) и <em>S. putrefaciens</em> восстановили осморегулятор $\text{ТМАО} \to \text{ТМА}$ (превышен порог $\text{TVN } 30\text{--}45\text{ мг/100 г}$). Устрицы содержат $3{,}4\text{--}5{,}6\%$ гликогена, поэтому портятся по пути кислого брожения ($\text{pH} \le 5{,}2$).</p>
+          </div>
+        </div>
+
+        <div class="example-box" style="margin-bottom: 2rem;">
+          <div class="example-box__badge">Кейс 2 • Молочный завод и пекарня</div>
+          <h2 class="example-box__title">Парадокс «горького стерильного УВТ-молока», вспучивание сыров и «картофельная болезнь» хлеба</h2>
+          <p style="margin-bottom: 1rem; line-height: 1.6;">
+            <strong>ЧП 1:</strong> УВТ-молоко ($+138^\circ\text{C}$, 4 с, посев $0\text{ КОЕ/см}^3$), выработанное из сырого молока после 72 ч хранения при $+5^\circ\text{C}$ (КМАФАнМ сырья $1{,}8\times 10^6\text{ КОЕ/см}^3$), через 3 недели стало горьким, прогорклым и свернулось в гель при $\text{pH } 6{,}55$. <strong>ЧП 2:</strong> Партия сыра № 1 вздулась на 2-е сутки под прессом (мелкая «губка»), Партия № 2 — на 5-й неделе созревания (крупные разрывы, запах масляной кислоты). <strong>ЧП 3:</strong> Пшеничный хлеб ($\text{pH } 5{,}8$, мякиш при выпечке $+97^\circ\text{C}$) через 36 ч при $+30^\circ\text{C}$ стал липким и тянется нитями с запахом дыни, а ржаной хлеб ($\text{pH } 4{,}3$) не пострадал.
+          </p>
+          <div class="cds--tile" style="border-left: 4px solid #0f62fe; padding: 1rem 1.25rem;">
+            <p style="margin-bottom: 0; line-height: 1.6;">
+              <strong>Экспертное заключение:</strong> 1) Нарушен предел ТР ТС 033/2013 на сырое молоко ($\le 5\times 10^5\text{ КОЕ/см}^3$): психротрофные <em>Pseudomonas</em> при $1{,}8\times 10^6\text{ КОЕ/см}^3$ выделили <strong>термостабильные протеазы и липазы</strong>, которые пережили УВТ-стерилизацию ($+138^\circ\text{C}$) и вызвали гидролиз казеина (горечь, сладкое желирование) и жира. 2) В сыре № 1 — <strong>раннее вспучивание</strong> (БГКП и дрожжи сбраживают лактозу в $\text{CO}_2 + \text{H}_2$); в сыре № 2 — <strong>позднее вспучивание</strong> (споры <em>Clostridium tyrobutyricum</em> из силоса сбраживают лактат в бутират, $\text{CO}_2$ и $\text{H}_2$; защита — бактофугирование и лизоцим). 3) В пшеничном хлебе эндоспоры <em>Bacillus subtilis / B. mesentericus</em> (защищенные $15\%$ $\text{Ca}^{2+}$-ДПК и SASPs) пережили $+97^\circ\text{C}$ и амилазами разрушили крахмал; ржаной хлеб защищен кислотностью ($\text{pH } 4{,}3 &lt; 5{,}0$). Меры: подкисление теста, пропионаты <strong>E280–E283</strong>, охлаждение $&lt;+20^\circ\text{C}$.
+            </p>
+          </div>
+        </div>
+
+        <div class="example-box" style="margin-bottom: 2rem;">
+          <div class="example-box__badge">Кейс 3 • Консервное производство</div>
+          <h2 class="example-box__title">Диагностика бомбажа, плоскокислой порчи и классификация групп А–Д по ТР ТС 021/2011</h2>
+          <p style="margin-bottom: 1rem; line-height: 1.6;">
+            <strong>Образец 1 («Говядина тушеная»):</strong> бомбаж, шов герметичен, в мазке только споровые анаэробные «веретена». <strong>Образец 2 («Сайра»):</strong> бомбаж после охлаждения речной водой, в мазке БГКП, кокки и дрожжи. <strong>Образец 3 («Горошек зеленый» $\text{pH } 6{,}0 \to 4{,}7$ и «Сок томатный» $\text{pH } 4{,}3 \to 3{,}4$):</strong> после склада в Астрахани ($+40^\circ\text{C}$) банки <strong>плоские без бомбажа</strong>, но продукт резко кислый. <strong>Образец 4:</strong> классифицировать детское кабачково-молочное пюре ($\text{pH } 5{,}8$), маринованные огурцы ($\text{pH } 3{,}95$), персиковый компот без кислоты ($\text{pH } 4{,}05$), яблочное повидло ($\text{pH } 3{,}30$) и пастеризованную баночную ветчину.
+          </p>
+          <div class="cds--tile" style="border-left: 4px solid #0f62fe; padding: 1rem 1.25rem;">
+            <p style="margin-bottom: 0; line-height: 1.6;">
+              <strong>Экспертное заключение:</strong> 1) В Образце 1 (чистые споровые клостридии) — <strong>недогрев автоклава</strong>; в Образце 2 (неспорообразующие БГКП, кокки, дрожжи) — <strong>негерметичность закаточного шва</strong> и подсос охлаждающей воды. 2) В Образце 3 — <strong>плоскокислая порча (<em>flat-sour</em>)</strong> без газообразования: в горошке — <em>Geobacillus stearothermophilus</em>, в томатном соке — <em>Bacillus coagulans</em> (выявляется термостатированием при $+55^\circ\text{C}$ по ГОСТ 30425-97). 3) По Табл. 2 Прил. 2 ТР ТС 021/2011: детское пюре ($\text{pH } 5{,}8$) — <strong>группа «А» для детского питания</strong> (мезофильные клостридии не доп. в <strong>10 г</strong>!); маринованные огурцы ($\text{pH } 3{,}95$) — <strong>группа «В»</strong> ($\text{pH } 3{,}7\text{--}4{,}2$, негазообр. споры $\le 90\text{ КОЕ/г}$); персиковый компот без кислоты ($\text{pH } 4{,}05 \ge 3{,}8$) — <strong>группа «А»</strong> (споры <em>B. subtilis</em> $\le 11\text{ кл./г}$); повидло ($\text{pH } 3{,}30 &lt; 3{,}7$) — <strong>группа «Г»</strong> (контроль только плесеней, дрожжей и неспоровых в 1 г); пастеризованная ветчина — <strong>полуконсервы группы «Д»</strong> (КМАФАнМ $\le 2\times 10^2\text{ КОЕ/г}$).
+            </p>
+          </div>
+        </div>
+
+        <div class="example-box">
+          <div class="example-box__badge">Кейс 4 • Испытательная лаборатория</div>
+          <h2 class="example-box__title">Расчет КМАФАнМ по ГОСТ ISO 7218-2015 и аудит 5 протоколов испытаний по ТР ТС</h2>
+          <p style="margin-bottom: 1rem; line-height: 1.6;">
+            <strong>Проба 1 (Фарш говяжий):</strong> при $V = 1\text{ мл}$ в разведении $10^{-4}$ выросло $164$ и $176$ колоний, в $10^{-5}$ — $18$ и $22$ колонии; БГКП нет в 0,0001 г, патогенов нет в 25 г. <strong>Проба 2 (Колбаса вареная):</strong> КМАФАнМ $4{,}5\times 10^3\text{ КОЕ/г}$, БГКП обнаружены в 1,0 г. <strong>Проба 3 (Сметана, 14 сут):</strong> МКБ $3{,}2\times 10^7\text{ КОЕ/г}$, плесени $10\text{ КОЕ/г}$, <strong>дрожжи $140\text{ КОЕ/г}$</strong>. <strong>Проба 4 (Кефир, 10 сут):</strong> стажер забраковал за «КМАФАнМ $5\times 10^7\text{ КОЕ/см}^3$ и дрожжи $2{,}5\times 10^4\text{ КОЕ/см}^3$». <strong>Проба 5 (Пресервы из сельди в соусе):</strong> КМАФАнМ $4{,}0\times 10^4\text{ КОЕ/г}$, дрожжи $80\text{ КОЕ/г}$, <strong>плесени $45\text{ КОЕ/г}$</strong>.
+          </p>
+          <div class="cds--tile" style="border-left: 4px solid #0f62fe; padding: 1rem 1.25rem;">
+            <p style="margin-bottom: 0; line-height: 1.6;">
+              <strong>Экспертное заключение:</strong> 1) <strong>Проба 1 (Фарш):</strong> по ГОСТ ISO 7218-2015 $N = \frac{164+176+18+22}{1{,}0 \cdot (2 + 0{,}1\cdot 2) \cdot 10^{-4}} = \frac{380}{2{,}2\cdot 10^{-4}} \approx \mathbf{1{,}7\times 10^6\text{ КОЕ/г}}$ (норма для фарша $\le 5\times 10^6\text{ КОЕ/г}$) — <strong>ДОПУСТИТЬ</strong>. 2) <strong>Проба 2 (Колбаса вареная):</strong> <strong>БРАК</strong> — превышен КМАФАнМ ($4{,}5\times 10^3 &gt; 1\times 10^3\text{ КОЕ/г}$) и обнаружены БГКП в 1,0 г. 3) <strong>Проба 3 (Сметана):</strong> <strong>БРАК</strong> — дрожжи $140\text{ КОЕ/г}$ превышают лимит ТР ТС 033/2013 ($\le 50\text{ КОЕ/г}$) в $2{,}8$ раза. 4) <strong>Проба 4 (Кефир):</strong> <strong>ДОПУСТИТЬ</strong> (ошибка стажера: в кефире КМАФАнМ не нормируется, МКБ $5\times 10^7 \ge 1\times 10^7\text{ КОЕ/см}^3$ в норме, а заквасочных дрожжей должно быть <strong>не менее $1\times 10^4\text{ КОЕ/см}^3$</strong>!). 5) <strong>Проба 5 (Пресервы):</strong> <strong>БРАК</strong> — плесени $45\text{ КОЕ/г}$ превышают норму ТР ТС 021 и ТР ЕАЭС 040 ($\le 10\text{ КОЕ/г}$) в $4{,}5$ раза.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           ТАБ 4: ЭКЗАМЕНАЦИОННЫЕ ВОПРОСЫ (27 ТЕМ)
+           =================================================================== -->
+      <section id="sem6-tab-questions" class="cds--tab-panel" role="tabpanel">
+        <div class="example-box" style="margin-bottom: 2rem;">
+          <div class="example-box__badge" style="background:#24a148;">Фонд оценочных средств (27 вопросов)</div>
+          <h2 class="example-box__title">Контрольные вопросы для самоподготовки и опроса на семинаре</h2>
+
+          <div class="cds--tile" style="margin-bottom: 1.5rem; padding: 1.5rem;">
+            <div class="cds--tag cds--tag--blue" style="margin-bottom: 1rem;">Блок 1. Концепция специфических микроорганизмов порчи (SSO) и пороги отказа</div>
+            <ol start="1" class="cds--list--ordered" style="margin-left: 1.5rem; line-height: 1.6;">
+              <li value="1" style="margin-bottom: 0.625rem;">В чем состоит принципиальное различие между патогенными микроорганизмами и сапрофитными микроорганизмами порчи с точки зрения органолептики продукта и безопасности потребителя?</li>
+              <li value="2" style="margin-bottom: 0.625rem;">Сформулируйте концепцию специфических микроорганизмов порчи (SSO). Какие внутренние факторы продукта и внешние условия хранения определяют доминирующий вид к моменту порчи?</li>
+              <li value="3" style="margin-bottom: 0.625rem;">При каких пороговых концентрациях ($\text{КОЕ/г}$ или $\text{КОЕ/см}^2$) появляются первые посторонние запахи, при каких — видимое ослизнение, и почему распад первичных мышечных белков начинается лишь при $&gt;3{,}2\times 10^9\text{ КОЕ/см}^2$?</li>
+              <li value="4" style="margin-bottom: 0.625rem;">Объясните с позиции метрологии и управления сроками годности, почему ТР ТС ЕАЭС устанавливают пределы КМАФАнМ на уровне $10^3\text{--}5\times 10^6\text{ КОЕ/г}$, если продукт выглядит свежим вплоть до $10^7\text{ КОЕ/г}$?</li>
+              <li value="5" style="margin-bottom: 0.625rem;">Охарактеризуйте четыре базовых биохимических маршрута микробной порчи по атакуемому субстрату (углеводы, белки, липиды, пектины): ферменты, продукты реакции и внешние дефекты.</li>
+            </ol>
+          </div>
+
+          <div class="cds--tile" style="margin-bottom: 1.5rem; padding: 1.5rem;">
+            <div class="cds--tag cds--tag--blue" style="margin-bottom: 1rem;">Блок 2. Микробиология порчи мяса, птицы и рыбы</div>
+            <ol start="6" class="cds--list--ordered" style="margin-left: 1.5rem; line-height: 1.6;">
+              <li value="6" style="margin-bottom: 0.625rem;">Какие физико-химические изменения ($E_h$, гликолиз гликогена, снижение $\text{pH}$ до $5{,}4\text{--}5{,}6$) происходят в мышце после убоя, и почему стрессовое мясо DFD ($\text{pH} &gt; 6{,}0$) начинает гнить уже при $10^6\text{ КОЕ/см}^2$?</li>
+              <li value="7" style="margin-bottom: 0.625rem;">Опишите три фазы аэробной порчи охлажденного мяса и птицы бактериями рода <em>Pseudomonas</em> ($Q_{10} = 4{,}3$) и объясните, почему при ослизнении падает объем высвобождаемого экстракта (ERV).</li>
+              <li value="8" style="margin-bottom: 0.625rem;">Из каких аминокислот и какими группами бактерий образуются биогенные диамины <strong>путресцин</strong> и <strong>кадаверин</strong> при аэробном и вакуумном хранении мяса?</li>
+              <li value="9" style="margin-bottom: 0.625rem;">Как меняется микробиота мяса в вакууме и МГС ($20\text{--}30\%\ \text{CO}_2$) согласно ряду Г. Молина? Какие дефекты вызывают МКБ, <em>Brochothrix thermosphacta</em> и психрофильные клостридии?</li>
+              <li value="10" style="margin-bottom: 0.625rem;">Сравните два механизма микробного позеленения мясных продуктов: образование <strong>сульфмиоглобина</strong> (<em>Shewanella putrefaciens</em>) и образование <strong>холеглобина</strong> (<em>Weissella viridescens</em>).</li>
+              <li value="11" style="margin-bottom: 0.625rem;">Почему морская рыба портится быстрее мяса, какую роль играет восстановление $\text{ТМАО} \to \text{ТМА}$ и люцифераза <em>Photobacterium phosphoreum</em> ($472\text{--}505\text{ нм}$), и почему устрицы при порче скисают до $\text{pH} \le 5{,}2$?</li>
+            </ol>
+          </div>
+
+          <div class="cds--tile" style="margin-bottom: 1.5rem; padding: 1.5rem;">
+            <div class="cds--tag cds--tag--blue" style="margin-bottom: 1rem;">Блок 3. Дефекты молока, УВТ-продуктов и сыров</div>
+            <ol start="12" class="cds--list--ordered" style="margin-left: 1.5rem; line-height: 1.6;">
+              <li value="12" style="margin-bottom: 0.625rem;">Опишите строение казеиновой мицеллы (роль $\kappa$-казеина и изоэлектрической точки $\text{pH } 4{,}6$) и механизм кислотного створаживания сырого молока.</li>
+              <li value="13" style="margin-bottom: 0.625rem;">В чем заключается технологический парадокс УВТ-молока: почему стерильное молоко ($0\text{ КОЕ/см}^3$ после $+138^\circ\text{C}$) через месяц хранения горчит, прогоркает и превращается в гель при нормальном $\text{pH } 6{,}6$?</li>
+              <li value="14" style="margin-bottom: 0.625rem;">Какой микроорганизм и фермент вызывают в пастеризованном молоке порок «битые сливки» (<em>bitty cream</em>), а какой вид вызывает слизистую тягучесть сырого молока?</li>
+              <li value="15" style="margin-bottom: 0.625rem;">Проведите дифференциальную диагностику <strong>раннего</strong> и <strong>позднего вспучивания сыров</strong> (сроки, возбудители, субстрат лактоза vs лактат, газы, запах, профилактика) и сравните с работой <em>Propionibacterium</em>.</li>
+            </ol>
+          </div>
+
+          <div class="cds--tile" style="margin-bottom: 1.5rem; padding: 1.5rem;">
+            <div class="cds--tag cds--tag--blue" style="margin-bottom: 1rem;">Блок 4. Болезни хлеба и микробная порча овощей, фруктов и напитков</div>
+            <ol start="16" class="cds--list--ordered" style="margin-left: 1.5rem; line-height: 1.6;">
+              <li value="16" style="margin-bottom: 0.625rem;">Почему при выпечке хлеба в печи ($+220^\circ\text{C}$) эндоспоры <em>Bacillus subtilis</em> и <em>B. mesentericus</em> выживают в мякише ($+95\dots+98^\circ\text{C}$) и за счет каких структур ($\text{Ca}^{2+}$-ДПК, SASPs, кортекс) обеспечивается их термостойкость?</li>
+              <li value="17" style="margin-bottom: 0.625rem;">Опишите биохимию и признаки <strong>картофельной (тягучей) болезни хлеба</strong>. Почему ею не болеет ржаной хлеб, и какие 3 барьера (включая пропионаты $\text{E280–E283}$) применяют в пекарнях?</li>
+              <li value="18" style="margin-bottom: 0.625rem;">Чем вторичное послепечное плесневение хлеба, «меловая болезнь» (<em>Hyphopichia burtonii</em>) и покраснение мякиша (<em>Serratia marcescens</em>, продигиозин) отличаются по источнику заражения от картофельной болезни?</li>
+              <li value="19" style="margin-bottom: 0.625rem;">Почему в овощах ($\text{pH } 5{,}5\text{--}6{,}5$) доминирует бактериальная мокрая гниль (<em>Pectobacterium carotovorum</em>), а во фруктах и соках ($\text{pH } 2{,}9\text{--}4{,}5$) — плесени (<em>Penicillium expansum</em>, ПДК патулина; <em>Byssochlamys</em>) и осмофильные дрожжи <em>Zygosaccharomyces</em>?</li>
+            </ol>
+          </div>
+
+          <div class="cds--tile" style="margin-bottom: 1.5rem; padding: 1.5rem;">
+            <div class="cds--tag cds--tag--blue" style="margin-bottom: 1rem;">Блок 5. Дефекты консервов, плоскокислая порча и ГОСТ 30425-97</div>
+            <ol start="20" class="cds--list--ordered" style="margin-left: 1.5rem; line-height: 1.6;">
+              <li value="20" style="margin-bottom: 0.625rem;">Дайте определение понятия «промышленная стерильность» полных консервов по ГОСТ 30425-97 и ТР ТС 021/2011 и объясните ее отличие от абсолютной медицинской стерильности.</li>
+              <li value="21" style="margin-bottom: 0.625rem;">Сравните физический, химический (водородный) и микробиологический бомбаж. Как по мазку из бомбажной банки отличить <strong>недогрев автоклава</strong> от <strong>негерметичности закаточного шва</strong>?</li>
+              <li value="22" style="margin-bottom: 0.625rem;">В чем коварство <strong>плоскокислой (<em>flat-sour</em>) порчи</strong> консервов? Сравните ее возбудителей — <em>Geobacillus stearothermophilus</em> ($\text{pH} \ge 4{,}2$) и <em>Bacillus coagulans</em> (томаты, $\text{pH } 4{,}0\text{--}4{,}5$) и режимы термостатирования ($+37^\circ\text{C}$ и $+55^\circ\text{C}$).</li>
+              <li value="23" style="margin-bottom: 0.625rem;">По каким рубежам $\text{pH}$ ($4{,}2$; $3{,}8$; $3{,}7$) Таблица 2 Приложения 2 ТР ТС 021/2011 делит консервы на группы «А», «Б», «В», «Г» и полуконсервы «Д», и чем различаются их микробиологические критерии (включая детские консервы в 10 г)?</li>
+            </ol>
+          </div>
+
+          <div class="cds--tile" style="padding: 1.5rem;">
+            <div class="cds--tag cds--tag--blue" style="margin-bottom: 1rem;">Блок 6. Сравнительный нормативный аудит ТР ТС ЕАЭС и ГОСТ ISO 7218-2015</div>
+            <ol start="24" class="cds--list--ordered" style="margin-left: 1.5rem; line-height: 1.6;">
+              <li value="24" style="margin-bottom: 0.625rem;">Как соотносятся горизонтальный регламент ТР ТС 021/2011 (Приложения 1 и 2) и отраслевые регламенты ТР ТС 033/2013 (молоко), ТР ТС 034/2013 (мясо) и ТР ЕАЭС 040/2016 (рыба)?</li>
+              <li value="25" style="margin-bottom: 0.625rem;">Объясните логику изменения норм КМАФАнМ и БГКП в мясной цепи: парное мясо ($\le 10^1$) $\to$ охлажденная туша ($\le 10^3$, контроль <em>Proteus</em>) $\to$ сырой фарш ($\le 5\times 10^6$, БГКП в 0,0001 г) $\to$ вареная колбаса ($\le 10^3$, БГКП в 1,0 г) $\to$ сырокопченая колбаса.</li>
+              <li value="26" style="margin-bottom: 0.625rem;">Сравните требования ТР ТС 033/2013 к сырому молоку (сорта по КМАФАнМ и соматическим клеткам), пастеризованному молоку, сметане/йогурту (МКБ $\ge 10^7$, дрожжи $\le 50$) и кефиру (дрожжи $\ge 10^4\text{ КОЕ/г}$).</li>
+              <li value="27" style="margin-bottom: 0.625rem;">Каковы специфические требования ТР ЕАЭС 040/2016 и ТР ТС 021/2011 к морской рыбе (<em>V. parahaemolyticus</em>), вакуумной рыбе, пресервам и пастеризованной икре, и по какой формуле ГОСТ ISO 7218-2015 ведется средневзвешенный подсчет КОЕ/г?</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+  </main>
   <main id="view-colloquium1" class="cds--grid" style="display: none;">
     
     <!-- Hero Banner -->
@@ -9231,6 +9672,7 @@
         <a href="#seminar3" class="cds--footer__link" data-nav="seminar3">Семинар 3</a>
         <a href="#seminar4" class="cds--footer__link" data-nav="seminar4">Семинар 4</a>
         <a href="#seminar5" class="cds--footer__link" data-nav="seminar5">Семинар 5</a>
+        <a href="#seminar6" class="cds--footer__link" data-nav="seminar6">Семинар 6</a>
         <a href="#test" class="cds--footer__link" data-nav="test">Домашнее задание</a>
         <a href="https://github.com/yaroslavtsevam/microbio-ati-rudn.github.io" target="_blank" rel="noopener noreferrer" class="cds--footer__link">GitHub Pages</a>
       </div>

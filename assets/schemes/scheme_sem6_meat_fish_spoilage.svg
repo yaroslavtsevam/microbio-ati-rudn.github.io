@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="100%" height="auto" style="background:transparent; font-family:'IBM Plex Sans', -apple-system, sans-serif;">
+  <!-- Column 1: Aerobic Meat & Poultry -->
+  <g transform="translate(15, 18)">
+    <rect x="0" y="0" width="300" height="275" rx="6" fill="#262626" stroke="#0f62fe" stroke-width="1.8"/>
+    <text x="16" y="28" fill="#78a9ff" font-size="13" font-weight="700">1. МЯСО И ПТИЦА НА ВОЗДУХЕ (+21% O₂)</text>
+    <text x="16" y="50" fill="#f4f4f4" font-size="11" font-weight="600">Лидеры: Pseudomonas fragi, P. fluorescens</text>
+    <text x="16" y="72" fill="#c6c6c6" font-size="11">• Нормальное созревание: гликоген → лактат,</text>
+    <text x="16" y="88" fill="#c6c6c6" font-size="11">  конечный pH 5,4–5,6 (барьер для гниения)</text>
+    <text x="16" y="110" fill="#c6c6c6" font-size="11">• Коэффициент Q₁₀ = 4,3 при 0 °C (подъем</text>
+    <text x="16" y="126" fill="#c6c6c6" font-size="11">  температуры до +5 °C ускоряет порчу вдвое!)</text>
+    <text x="16" y="148" fill="#c6c6c6" font-size="11">• Глюкоза → глюконат и эфиры (фруктовый тон)</text>
+    <text x="16" y="166" fill="#c6c6c6" font-size="11">• С 10⁷ КОЕ/см²: дезаминирование аминокислот</text>
+    <rect x="16" y="188" width="268" height="70" rx="4" fill="#161616" stroke="#0f62fe"/>
+    <text x="150" y="210" text-anchor="middle" fill="#78a9ff" font-size="11" font-weight="700">ХИМИЧЕСКИЙ МАРКЕР АЭРОБНОЙ ПОРЧИ:</text>
+    <text x="150" y="229" text-anchor="middle" fill="#f4f4f4" font-size="11">Орнитин → Путресцин (до 26–60 мкг/г)</text>
+    <text x="150" y="246" text-anchor="middle" fill="#a6c8ff" font-size="10.5">Свечение пиовердина P. fluorescens в УФ</text>
+  </g>
+
+  <!-- Column 2: Vacuum / MAP & Two Greening Mechanisms -->
+  <g transform="translate(330, 18)">
+    <rect x="0" y="0" width="300" height="275" rx="6" fill="#262626" stroke="#42be65" stroke-width="1.8"/>
+    <text x="16" y="28" fill="#42be65" font-size="13" font-weight="700">2. ВАКУУМ / МГС (20–30% CO₂) И КОЛБАСЫ</text>
+    <text x="16" y="50" fill="#f4f4f4" font-size="11.5" font-weight="600">CO₂ подавляет Pseudomonas (срок ×3–5 раз)</text>
+    <text x="16" y="72" fill="#c6c6c6" font-size="11">• МКБ (Carnobacterium, Lactobacillus sakei):</text>
+    <text x="16" y="88" fill="#c6c6c6" font-size="11">  мягкий кисловатый запах даже при 10⁸ КОЕ/см²</text>
+    <text x="16" y="110" fill="#c6c6c6" font-size="10.5">• Brochothrix thermosphacta: ацетоин,</text>
+    <text x="16" y="126" fill="#c6c6c6" font-size="10.5">  диацетил, изовалериановая к-та</text>
+    <rect x="16" y="144" width="268" height="54" rx="4" fill="#161616" stroke="#f1c21b"/>
+    <text x="150" y="163" text-anchor="middle" fill="#f1c21b" font-size="9.5" font-weight="700">ЗЕЛЕНЬ № 1 (Вакуумное мясо DFD, pH &gt; 6,0):</text>
+    <text x="150" y="180" text-anchor="middle" fill="#f4f4f4" font-size="9.8">Shewanella putrefaciens: H₂S → Сульфмиоглобин</text>
+    <text x="150" y="193" text-anchor="middle" fill="#c6c6c6" font-size="9.5">Лизин → Кадаверин (Enterobacteriaceae)</text>
+    <rect x="16" y="206" width="268" height="52" rx="4" fill="#161616" stroke="#42be65"/>
+    <text x="150" y="225" text-anchor="middle" fill="#42be65" font-size="9.8" font-weight="700">ЗЕЛЕНЬ № 2 (Вареная колбаса на воздухе):</text>
+    <text x="150" y="244" text-anchor="middle" fill="#f4f4f4" font-size="10">Weissella viridescens: H₂O₂ → Холеглобин</text>
+  </g>
+
+  <!-- Column 3: Marine Fish vs Bivalve Molluscs -->
+  <g transform="translate(645, 18)">
+    <rect x="0" y="0" width="300" height="275" rx="6" fill="#262626" stroke="#3ddbd9" stroke-width="1.8"/>
+    <text x="16" y="28" fill="#3ddbd9" font-size="13" font-weight="700">3. МОРСКАЯ РЫБА VS МОЛЛЮСКИ</text>
+    <text x="16" y="50" fill="#f4f4f4" font-size="11.5" font-weight="600">Почему рыба портится стремительно?</text>
+    <text x="16" y="72" fill="#c6c6c6" font-size="11">• Нет гликогена (&lt; 1%) → высокий pH 6,2–6,5</text>
+    <text x="16" y="92" fill="#c6c6c6" font-size="11">• Осморегулятор ТМАО восстанавливается</text>
+    <text x="16" y="108" fill="#c6c6c6" font-size="11">  Shewanella putrefaciens и Photobacterium</text>
+    <text x="16" y="124" fill="#c6c6c6" font-size="11">  phosphoreum в летучий триметиламин (ТМА)</text>
+    <rect x="16" y="144" width="268" height="54" rx="4" fill="#161616" stroke="#3ddbd9"/>
+    <text x="150" y="163" text-anchor="middle" fill="#3ddbd9" font-size="10" font-weight="700">ИНДИКАТОРЫ ПОРЧИ И СВЕЧЕНИЕ РЫБЫ:</text>
+    <text x="150" y="180" text-anchor="middle" fill="#f4f4f4" font-size="9.8">Порог: TVN &gt; 30–45 мг/100 г (TMA &gt; 5 мг)</text>
+    <text x="150" y="193" text-anchor="middle" fill="#a6c8ff" font-size="10">Люцифераза P. phosphoreum: свет 472–505 нм</text>
+    <rect x="16" y="206" width="268" height="52" rx="4" fill="#161616" stroke="#be95ff"/>
+    <text x="150" y="225" text-anchor="middle" fill="#be95ff" font-size="10.5" font-weight="700">УСТРИЦЫ И МИДИИ (3,4–5,6% гликогена!):</text>
+    <text x="150" y="244" text-anchor="middle" fill="#f4f4f4" font-size="10.5">Не подщелачиваются, а скисают до pH ≤ 5,2</text>
+  </g>
+
+  <!-- Bottom Molin CO2 Sensitivity Scale -->
+  <rect x="15" y="312" width="930" height="60" rx="5" fill="#262626" stroke="#525252" stroke-width="1.2"/>
+  <text x="480" y="336" text-anchor="middle" fill="#f1c21b" font-size="12" font-weight="700">
+    РЯД ЧУВСТВИТЕЛЬНОСТИ К УГЛЕКИСЛОМУ ГАЗУ (CO₂) В УПАКОВКЕ МГС (ПО G. MOLIN):
+  </text>
+  <text x="480" y="357" text-anchor="middle" fill="#f4f4f4" font-family="'IBM Plex Mono', monospace" font-size="11.5">
+    Pseudomonas (наиболее чувствительны) &gt; Aeromonas &gt; Bacillus &gt; Плесени &gt; Enterobacteriaceae &gt; Brochothrix &gt; Lactobacillus &gt; Clostridium
+  </text>
+</svg>

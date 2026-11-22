@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="100%" height="auto" style="background:transparent; font-family:'IBM Plex Sans', -apple-system, sans-serif;">
+  <defs>
+    <marker id="arrow-sso" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8d8d8d"/>
+    </marker>
+  </defs>
+
+  <!-- Stage 1: Freshness & TR TS Buffer -->
+  <g transform="translate(15, 20)">
+    <rect x="0" y="0" width="215" height="235" rx="6" fill="#262626" stroke="#42be65" stroke-width="1.8"/>
+    <text x="14" y="26" fill="#42be65" font-size="12.5" font-weight="700">1. ЗОНА СВЕЖЕСТИ И ТР ТС</text>
+    <text x="14" y="48" fill="#f4f4f4" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700">10² – 5×10⁶ КОЕ/г (см²)</text>
+    <text x="14" y="72" fill="#c6c6c6" font-size="11">• Лаг-фаза и потребление</text>
+    <text x="14" y="88" fill="#c6c6c6" font-size="11">  растворенной глюкозы</text>
+    <text x="14" y="108" fill="#c6c6c6" font-size="11">• Запах, цвет и текстура</text>
+    <text x="14" y="124" fill="#c6c6c6" font-size="11">  абсолютно нормальные</text>
+    <rect x="14" y="148" width="187" height="72" rx="4" fill="#161616" stroke="#24a148"/>
+    <text x="107" y="170" text-anchor="middle" fill="#42be65" font-size="11" font-weight="700">БУФЕР ТР ТС 021/2011:</text>
+    <text x="107" y="188" text-anchor="middle" fill="#f4f4f4" font-size="10">Колбаса вар.: ≤ 10³ КОЕ/г</text>
+    <text x="107" y="205" text-anchor="middle" fill="#f4f4f4" font-size="9.5">Молоко/Рыба ≤ 10⁵ • Фарш ≤ 5×10⁶</text>
+  </g>
+
+  <line x1="230" y1="137" x2="250" y2="137" stroke="#8d8d8d" stroke-width="2" marker-end="url(#arrow-sso)"/>
+
+  <!-- Stage 2: DFD early switch & Off-odors -->
+  <g transform="translate(254, 20)">
+    <rect x="0" y="0" width="215" height="235" rx="6" fill="#262626" stroke="#f1c21b" stroke-width="1.8"/>
+    <text x="14" y="26" fill="#f1c21b" font-size="12.5" font-weight="700">2. ПОРОГ ЗАПАХА</text>
+    <text x="14" y="48" fill="#f4f4f4" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700">10⁷ – 10⁷,⁵ КОЕ/см² (г)</text>
+    <text x="14" y="72" fill="#c6c6c6" font-size="11">• Глюкоза на поверхности</text>
+    <text x="14" y="88" fill="#c6c6c6" font-size="11">  полностью исчерпана!</text>
+    <text x="14" y="108" fill="#c6c6c6" font-size="11">• Переключение бактерий</text>
+    <text x="14" y="124" fill="#c6c6c6" font-size="11">  на свободные аминокислоты</text>
+    <rect x="14" y="148" width="187" height="72" rx="4" fill="#161616" stroke="#f1c21b"/>
+    <text x="107" y="170" text-anchor="middle" fill="#f1c21b" font-size="11" font-weight="700">ПЕРВЫЕ ЗАПАХИ (Off-odors):</text>
+    <text x="107" y="188" text-anchor="middle" fill="#f4f4f4" font-size="10.5">Сложные эфиры, NH₃, H₂S</text>
+    <text x="107" y="205" text-anchor="middle" fill="#ff8389" font-size="9.5">Мясо DFD (pH &gt; 6,0): уже при 10⁶</text>
+  </g>
+
+  <line x1="469" y1="137" x2="489" y2="137" stroke="#8d8d8d" stroke-width="2" marker-end="url(#arrow-sso)"/>
+
+  <!-- Stage 3: Surface Slime -->
+  <g transform="translate(493, 20)">
+    <rect x="0" y="0" width="215" height="235" rx="6" fill="#262626" stroke="#ff8389" stroke-width="1.8"/>
+    <text x="14" y="26" fill="#ff8389" font-size="12.5" font-weight="700">3. ПОРОГ ОСЛИЗНЕНИЯ</text>
+    <text x="14" y="48" fill="#f4f4f4" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700">10⁷,⁵ – 10⁸ КОЕ/см² (г)</text>
+    <text x="14" y="72" fill="#c6c6c6" font-size="11">• Слияние отдельных колоний</text>
+    <text x="14" y="88" fill="#c6c6c6" font-size="11">  в сплошную биопленку</text>
+    <text x="14" y="108" fill="#c6c6c6" font-size="11">• Синтез экзополисахаридов</text>
+    <text x="14" y="124" fill="#c6c6c6" font-size="11">• Падение индекса ERV мяса</text>
+    <rect x="14" y="148" width="187" height="72" rx="4" fill="#161616" stroke="#da1e28"/>
+    <text x="107" y="170" text-anchor="middle" fill="#ff8389" font-size="11" font-weight="700">ВИДИМАЯ СЛИЗЬ (Slime):</text>
+    <text x="107" y="188" text-anchor="middle" fill="#f4f4f4" font-size="10.5">Липкая поверхность, скачок</text>
+    <text x="107" y="205" text-anchor="middle" fill="#f4f4f4" font-size="10.5">путресцина и кадаверина</text>
+  </g>
+
+  <line x1="708" y1="137" x2="728" y2="137" stroke="#8d8d8d" stroke-width="2" marker-end="url(#arrow-sso)"/>
+
+  <!-- Stage 4: Structural Proteolysis -->
+  <g transform="translate(732, 20)">
+    <rect x="0" y="0" width="213" height="235" rx="6" fill="#262626" stroke="#be95ff" stroke-width="1.8"/>
+    <text x="14" y="26" fill="#be95ff" font-size="12.5" font-weight="700">4. РАСПАД БЕЛКОВ</text>
+    <text x="14" y="48" fill="#f4f4f4" font-family="'IBM Plex Mono', monospace" font-size="12" font-weight="700">≥ 3,2×10⁹ – 10¹⁰ КОЕ/см²</text>
+    <text x="14" y="72" fill="#c6c6c6" font-size="11">• Внеклеточные протеазы</text>
+    <text x="14" y="88" fill="#c6c6c6" font-size="11">  разрушают актин и миозин</text>
+    <text x="14" y="108" fill="#c6c6c6" font-size="11">• Накопление индола, скатола,</text>
+    <text x="14" y="124" fill="#c6c6c6" font-size="11">  меркаптанов, рост pH до 8,5</text>
+    <rect x="14" y="148" width="185" height="72" rx="4" fill="#161616" stroke="#8a3ffc"/>
+    <text x="106" y="170" text-anchor="middle" fill="#be95ff" font-size="11" font-weight="700">ГЛУБОКОЕ ГНИЕНИЕ:</text>
+    <text x="106" y="188" text-anchor="middle" fill="#f4f4f4" font-size="10.5">Разрушение мышечной ткани</text>
+    <text x="106" y="205" text-anchor="middle" fill="#f4f4f4" font-size="10.5">(по данным Dainty et al.)</text>
+  </g>
+
+  <!-- Bottom takeaway strip -->
+  <rect x="15" y="278" width="930" height="60" rx="5" fill="#262626" stroke="#3ddbd9" stroke-width="1.3"/>
+  <text x="480" y="302" text-anchor="middle" fill="#3ddbd9" font-size="12" font-weight="700">
+    ЗАКОН СПЕЦИФИЧЕСКИХ МИКРООРГАНИЗМОВ ПОРЧИ (SSO) И МЕТРОЛОГИИ ТР ТС:
+  </text>
+  <text x="480" y="323" text-anchor="middle" fill="#f4f4f4" font-size="11.5">
+    Нормативы КМАФАнМ в ТР ТС (10³–5×10⁶ КОЕ/г) устанавливаются за 10–10 000 раз до порога запаха (10⁷), создавая запас срока годности
+  </text>
+</svg>
