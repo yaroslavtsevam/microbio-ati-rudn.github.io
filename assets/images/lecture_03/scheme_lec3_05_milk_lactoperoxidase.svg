@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" style="background:transparent; font-family:'DejaVu Sans', 'PT Sans', Arial, sans-serif;">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F62FE"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#DA1E28"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#198038"/>
+  </marker>
+</defs>
+<rect x="20" y="12" width="920" height="42" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.8"/>
+<text x="480.0" y="37.9" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Лактопероксидазная система (LPS) и барьеры сырого молока (Jay, Adams)</text>
+<rect x="20" y="72" width="265" height="220" rx="7" fill="#F8FAFC" stroke="#0043CE" stroke-width="1.8"/>
+<path d="M 27,72 H 278 Q 285,72 285,79 V 106 H 20 V 79 Q 20,72 27,72 Z" fill="#0043CE"/>
+<text x="152.5" y="94" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">1. Три компонента LPS</text>
+<text x="32" y="130" fill="#0F62FE" font-size="12.2" font-weight="700">• Лактопероксидаза (LPO):</text>
+<text x="32" y="148.544" fill="#0F172A" font-size="12.2" font-weight="400">  ~30 мг/л (достаточно 1 мг/л)</text>
+<text x="32" y="167.08800000000002" fill="#0F62FE" font-size="12.2" font-weight="700">• Тиоцианат (SCN⁻):</text>
+<text x="32" y="185.63200000000003" fill="#0F172A" font-size="12.2" font-weight="400">  0,02–0,25 мМ (из кормов)</text>
+<text x="32" y="204.17600000000004" fill="#0F62FE" font-size="12.2" font-weight="700">• Перекись H2O2:</text>
+<text x="32" y="222.72000000000006" fill="#0F172A" font-size="12.2" font-weight="400">  лимитирует! (1–2 ЕД/мл;</text>
+<text x="32" y="241.26400000000007" fill="#0F172A" font-size="12.2" font-weight="400">  выделяют МКБ или глюк.-окс.)</text>
+<line x1="285" y1="180" x2="328" y2="180" stroke="#0F62FE" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+<rect x="330" y="72" width="300" height="220" rx="7" fill="#F8FAFC" stroke="#198038" stroke-width="1.8"/>
+<path d="M 337,72 H 623 Q 630,72 630,79 V 106 H 330 V 79 Q 330,72 337,72 Z" fill="#198038"/>
+<text x="480.0" y="94" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">2. Реакция и продукт OSCN⁻</text>
+<text x="342" y="130" fill="#198038" font-size="12.2" font-weight="700">SCN⁻ + H2O2  —(LPO)→  OSCN⁻ + H2O</text>
+<line x1="342" y1="138.544" x2="618" y2="138.544" stroke="#CBD5E1" stroke-width="1"/>
+<text x="342" y="152.544" fill="#0F172A" font-size="12.2" font-weight="700">Гипотиоцианит (OSCN⁻ / HOSCN):</text>
+<text x="342" y="171.08800000000002" fill="#0F172A" font-size="12.2" font-weight="400">• Короткоживущий окислитель</text>
+<text x="342" y="189.63200000000003" fill="#0F172A" font-size="12.2" font-weight="400">• Атакует тиоловые группы (–SH)</text>
+<text x="342" y="208.17600000000004" fill="#0F172A" font-size="12.2" font-weight="400">  мембран и ферментов гликолиза</text>
+<text x="342" y="226.72000000000006" fill="#0F172A" font-size="12.2" font-weight="400">• Активнее при слабокислом pH</text>
+<line x1="630" y1="180" x2="673" y2="180" stroke="#DA1E28" stroke-width="2.2" marker-end="url(#arr-red)"/>
+<rect x="675" y="72" width="265" height="220" rx="7" fill="#F8FAFC" stroke="#9F1853" stroke-width="1.8"/>
+<path d="M 682,72 H 933 Q 940,72 940,79 V 106 H 675 V 79 Q 675,72 682,72 Z" fill="#9F1853"/>
+<text x="807.5" y="94" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">3. Эффект и антагонисты</text>
+<text x="687" y="130" fill="#DA1E28" font-size="12.2" font-weight="700">• Грам(−) психотрофы гибнут:</text>
+<text x="687" y="148.544" fill="#0F172A" font-size="12.2" font-weight="400">  Pseudomonas, E. coli, Salmonella</text>
+<text x="687" y="167.08800000000002" fill="#0F172A" font-size="12.2" font-weight="400">• Грам(+): бактериостаз</text>
+<text x="687" y="185.63200000000003" fill="#0F172A" font-size="12.2" font-weight="400">• Активация LPS (0,25 мМ): срок</text>
+<text x="687" y="204.17600000000004" fill="#0F172A" font-size="12.2" font-weight="400">  сырого молока 48 ч → 5 сут!</text>
+<text x="687" y="222.72000000000006" fill="#0F172A" font-size="12.2" font-weight="400">• Лактоферрин (20–200 мг/л)</text>
+<text x="687" y="241.26400000000007" fill="#0F172A" font-size="12.2" font-weight="400">  ослабляется цитратом молока</text>
+<rect x="20" y="314" width="920" height="108" rx="7" fill="#EFF6FF" stroke="#0F62FE" stroke-width="1.8"/>
+<text x="480.0" y="354.875" text-anchor="middle" fill="#0F172A" font-size="12.5" font-weight="700">Синергия с тепловой пастеризацией и иммуноглобулинами молока</text>
+<text x="480.0" y="372.375" text-anchor="middle" fill="#0F62FE" font-size="12.5" font-weight="400">Активированная LPS снижает термическое D-значение L. monocytogenes (+57,8 °C) на ~80%, а S. aureus (+55,2 °C) на ~86%.</text>
+<text x="480.0" y="389.875" text-anchor="middle" fill="#475569" font-size="12.5" font-weight="400">Дополнительную защиту обеспечивают иммуноглобулины молока (300–600 мг/л, преимущественно IgG1), агглютинирующие бактерии.</text>
+</svg>

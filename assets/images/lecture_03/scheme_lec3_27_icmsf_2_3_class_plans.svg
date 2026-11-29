@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" style="background:transparent; font-family:'DejaVu Sans', 'PT Sans', Arial, sans-serif;">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F62FE"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#DA1E28"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#198038"/>
+  </marker>
+</defs>
+<rect x="20" y="12" width="920" height="42" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.8"/>
+<text x="480.0" y="37.48" text-anchor="middle" fill="#FFFFFF" font-size="12.8" font-weight="700">Атрибутивные планы отбора проб ICMSF / Codex CAC/GL 21-1997 / EU Reg. 2073/2005</text>
+<rect x="20" y="72" width="448" height="250" rx="7" fill="#F8FAFC" stroke="#DA1E28" stroke-width="1.8"/>
+<path d="M 27,72 H 461 Q 468,72 468,79 V 106 H 20 V 79 Q 20,72 27,72 Z" fill="#DA1E28"/>
+<text x="244.0" y="94" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Двухклассный план (n, c, m) — ПАТОГЕНЫ</text>
+<text x="32" y="130" fill="#DA1E28" font-size="11.6" font-weight="700">• Применяется при c = 0 (тяжёлая опасность):</text>
+<text x="32" y="147.632" fill="#0F172A" font-size="11.6" font-weight="400">  Salmonella, L. monocytogenes, Cronobacter, STEC</text>
+<text x="32" y="165.264" fill="#0F172A" font-size="11.6" font-weight="700">• Только два статуса единичной пробы:</text>
+<text x="32" y="182.89600000000002" fill="#0F172A" font-size="11.6" font-weight="400">  - УДОВЛЕТВОРИТЕЛЬНО: результат ≤ m (0 в 25 г)</text>
+<text x="32" y="200.52800000000002" fill="#0F172A" font-size="11.6" font-weight="400">  - НЕПРИЕМЛЕМО: результат &gt; m (найден в 25 г)</text>
+<line x1="32" y1="208.16000000000003" x2="456" y2="208.16000000000003" stroke="#CBD5E1" stroke-width="1"/>
+<text x="32" y="222.16000000000003" fill="#0F62FE" font-size="11.6" font-weight="700">• Пример: n = 5, c = 0, m = не доп. в 25 г</text>
+<text x="32" y="239.79200000000003" fill="#0F172A" font-size="11.6" font-weight="400">  Если найдена хотя бы 1 (+)-проба — БРАК партии!</text>
+<rect x="492" y="72" width="448" height="250" rx="7" fill="#F8FAFC" stroke="#0043CE" stroke-width="1.8"/>
+<path d="M 499,72 H 933 Q 940,72 940,79 V 106 H 492 V 79 Q 492,72 499,72 Z" fill="#0043CE"/>
+<text x="716.0" y="94" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Трёхклассный план (n, c, m, M) — ИНДИКАТОРЫ</text>
+<text x="504" y="130" fill="#0F62FE" font-size="11.6" font-weight="700">• Для КМАФАнМ, БГКП, E. coli, S. aureus:</text>
+<text x="504" y="147.632" fill="#0F172A" font-size="11.6" font-weight="400">  учитывает естественную вариацию сырья</text>
+<text x="504" y="165.264" fill="#0F172A" font-size="11.6" font-weight="700">• Три зоны результата в n пробах:</text>
+<text x="504" y="182.89600000000002" fill="#0F172A" font-size="11.6" font-weight="400">  1) ≤ m — ОТЛИЧНО (нормальная гигиена)</text>
+<text x="504" y="200.52800000000002" fill="#0F172A" font-size="11.6" font-weight="400">  2) от m до M — УСЛОВНО ДОПУСТИМО (≤ c проб!)</text>
+<text x="504" y="218.16000000000003" fill="#0F172A" font-size="11.6" font-weight="400">  3) &gt; M — БЕЗУСЛОВНЫЙ БРАК (даже при 1 пробе!)</text>
+<text x="504" y="235.79200000000003" fill="#198038" font-size="11.6" font-weight="700">• Пример: n = 5, c = 2, m = 10⁵, M = 10⁶ КОЕ/г</text>
+<rect x="20" y="338" width="920" height="84" rx="7" fill="#EFF6FF" stroke="#0F62FE" stroke-width="1.8"/>
+<text x="480.0" y="375.94" text-anchor="middle" fill="#0F172A" font-size="11.6" font-weight="700">Матрица 15 случаев ICMSF (Cases 1–15): ужесточение контроля по мере роста риска</text>
+<text x="480.0" y="392.18" text-anchor="middle" fill="#0F62FE" font-size="11.6" font-weight="400">Индикаторы (Case 1–3: n=5, c=1..3) → УПМ (Case 7–9: n=5..10) → Патогены (Case 10–15: c=0, n=5 → 10 → 20 → 30 → 60)</text>
+</svg>

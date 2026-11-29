@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" style="background:transparent; font-family:'DejaVu Sans', 'PT Sans', Arial, sans-serif;">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F62FE"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#DA1E28"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#198038"/>
+  </marker>
+</defs>
+<rect x="20" y="12" width="920" height="42" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.8"/>
+<text x="480.0" y="37.9" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Куриное яйцо: 6 эшелонов природной защиты альбумина (Adams &amp; Moss, Табл. 3.8)</text>
+<rect x="20" y="70" width="295" height="170" rx="7" fill="#F8FAFC" stroke="#005D5D" stroke-width="1.8"/>
+<path d="M 27,70 H 308 Q 315,70 315,77 V 104 H 20 V 77 Q 20,70 27,70 Z" fill="#005D5D"/>
+<text x="167.5" y="92" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">1. Скорлупа и мембраны</text>
+<text x="32" y="128" fill="#0F172A" font-size="12.2" font-weight="700">• Наружная кутикула (муцин)</text>
+<text x="32" y="146.544" fill="#0F172A" font-size="12.2" font-weight="400">• Кальцитовая скорлупа с порами</text>
+<text x="32" y="165.08800000000002" fill="#0F62FE" font-size="12.2" font-weight="700">• Внутренняя подскорлупная</text>
+<text x="32" y="183.63200000000003" fill="#0F172A" font-size="12.2" font-weight="400">  мембрана — главный барьер!</text>
+<rect x="332" y="70" width="295" height="170" rx="7" fill="#F8FAFC" stroke="#B45309" stroke-width="1.8"/>
+<path d="M 339,70 H 620 Q 627,70 627,77 V 104 H 332 V 77 Q 332,70 339,70 Z" fill="#B45309"/>
+<text x="479.5" y="92" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">2. Щелочной сдвиг pH</text>
+<text x="344" y="128" fill="#0F172A" font-size="12.2" font-weight="400">• Свежее яйцо: pH ≈ 7,6–7,9</text>
+<text x="344" y="146.544" fill="#0F172A" font-size="12.2" font-weight="400">• Потеря CO2 через поры сдвигает</text>
+<text x="344" y="165.08800000000002" fill="#0F172A" font-size="12.2" font-weight="400">  буфер HCO3⁻ / CO3²⁻:</text>
+<text x="344" y="183.63200000000003" fill="#DA1E28" font-size="12.2" font-weight="700">• Белок становится pH 9,1–9,3!</text>
+<rect x="645" y="70" width="295" height="170" rx="7" fill="#F8FAFC" stroke="#0043CE" stroke-width="1.8"/>
+<path d="M 652,70 H 933 Q 940,70 940,77 V 104 H 645 V 77 Q 645,70 652,70 Z" fill="#0043CE"/>
+<text x="792.5" y="92" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">3. Лизоцим (3,5% сух. в-в)</text>
+<text x="657" y="128" fill="#0F62FE" font-size="12.2" font-weight="700">• Фермент E1105 (мурамидаза)</text>
+<text x="657" y="146.544" fill="#0F172A" font-size="12.2" font-weight="400">• Режет β(1→4)-связь пептидогликана</text>
+<text x="657" y="165.08800000000002" fill="#0F172A" font-size="12.2" font-weight="400">  MurNAc–GlcNAc (Glu35 / Asp52)</text>
+<text x="657" y="183.63200000000003" fill="#0F172A" font-size="12.2" font-weight="400">• Осмотический лизис Грам(+)</text>
+<rect x="20" y="256" width="295" height="168" rx="7" fill="#F8FAFC" stroke="#9F1853" stroke-width="1.8"/>
+<path d="M 27,256 H 308 Q 315,256 315,263 V 290 H 20 V 263 Q 20,256 27,256 Z" fill="#9F1853"/>
+<text x="167.5" y="278" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">4. Овотрансферрин (12%)</text>
+<text x="32" y="314" fill="#0F172A" font-size="12.2" font-weight="700">• Кональбумин + HCO3⁻</text>
+<text x="32" y="332.544" fill="#0F172A" font-size="12.2" font-weight="400">• Хелатирует 2 иона Fe³⁺</text>
+<text x="32" y="351.08799999999997" fill="#0F172A" font-size="12.2" font-weight="400">• Блокирует рост Salmonella</text>
+<text x="32" y="369.63199999999995" fill="#0F172A" font-size="12.2" font-weight="400">  Enteritidis в жидком белке</text>
+<rect x="332" y="256" width="295" height="168" rx="7" fill="#F8FAFC" stroke="#6929C4" stroke-width="1.8"/>
+<path d="M 339,256 H 620 Q 627,256 627,263 V 290 H 332 V 263 Q 332,256 339,256 Z" fill="#6929C4"/>
+<text x="479.5" y="278" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">5. Блокаторы витаминов</text>
+<text x="344" y="314" fill="#0F172A" font-size="12.2" font-weight="700">• Авидин (0,05% сух. в-в):</text>
+<text x="344" y="332.544" fill="#0F172A" font-size="12.2" font-weight="400">  связывает 4 молекулы биотина</text>
+<text x="344" y="351.08799999999997" fill="#0F172A" font-size="12.2" font-weight="400">  (Kd ≈ 10⁻¹⁵ М — сверхпрочно!)</text>
+<text x="344" y="369.63199999999995" fill="#0F172A" font-size="12.2" font-weight="400">• Овофлавопротеин (0,8%): вит. B2</text>
+<rect x="645" y="256" width="295" height="168" rx="7" fill="#F8FAFC" stroke="#DA1E28" stroke-width="1.8"/>
+<path d="M 652,256 H 933 Q 940,256 940,263 V 290 H 645 V 263 Q 645,256 652,256 Z" fill="#DA1E28"/>
+<text x="792.5" y="278" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">6. Овомукоид (11%) и риск желтка</text>
+<text x="657" y="314" fill="#0F172A" font-size="12.2" font-weight="400">• Ингибиторы протеаз не дают</text>
+<text x="657" y="332.544" fill="#0F172A" font-size="12.2" font-weight="400">  бактериям расщеплять белок</text>
+<text x="657" y="351.08799999999997" fill="#DA1E28" font-size="12.2" font-weight="700">• Опасность примеси желтка:</text>
+<text x="657" y="369.63199999999995" fill="#0F172A" font-size="12.2" font-weight="400">  pH 6,5 и Fe³⁺ ломают защиту!</text>
+</svg>

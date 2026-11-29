@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" width="720" height="580" style="background:transparent; font-family:'DejaVu Sans', 'PT Sans', Arial, sans-serif;">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F62FE"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#DA1E28"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#198038"/>
+  </marker>
+</defs>
+<rect x="20" y="14" width="680" height="42" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.8"/>
+<text x="360.0" y="39.9" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Четыре механизма ингибирующего действия CO2 в МГС (Adams &amp; Moss)</text>
+<rect x="20" y="72" width="680" height="60" rx="7" fill="#EFF6FF" stroke="#0F62FE" stroke-width="1.8"/>
+<text x="360.0" y="97.625" text-anchor="middle" fill="#0F62FE" font-size="12.5" font-weight="700">Внешний фактор Генри: растворимость CO2 при 0 °C в ~2 раза выше, чем при +20 °C</text>
+<text x="360.0" y="115.125" text-anchor="middle" fill="#0F172A" font-size="12.5" font-weight="400">Поэтому эффективность МГС резко падает при перегреве витрины выше +4…+6 °C!</text>
+<rect x="20" y="150" width="330" height="195" rx="7" fill="#F8FAFC" stroke="#0043CE" stroke-width="1.8"/>
+<path d="M 27,150 H 343 Q 350,150 350,157 V 184 H 20 V 157 Q 20,150 27,150 Z" fill="#0043CE"/>
+<text x="185.0" y="172" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">1. Внутриклеточное закисление</text>
+<text x="32" y="208" fill="#0F62FE" font-size="12.2" font-weight="700">CO2 + H2O ⇌ H2CO3 ⇌ H⁺ + HCO3⁻</text>
+<text x="32" y="226.544" fill="#0F172A" font-size="12.2" font-weight="400">• Нейтральный CO2 проходит сквозь</text>
+<text x="32" y="245.08800000000002" fill="#0F172A" font-size="12.2" font-weight="400">  липидный бислой и диссоциирует</text>
+<text x="32" y="263.632" fill="#0F172A" font-size="12.2" font-weight="400">  внутри цитоплазмы (pKa1 = 6,37)</text>
+<text x="32" y="282.176" fill="#0F172A" font-size="12.2" font-weight="400">• Истощение АТФ на откачку H⁺</text>
+<rect x="370" y="150" width="330" height="195" rx="7" fill="#F8FAFC" stroke="#198038" stroke-width="1.8"/>
+<path d="M 377,150 H 693 Q 700,150 700,157 V 184 H 370 V 157 Q 370,150 377,150 Z" fill="#198038"/>
+<text x="535.0" y="172" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">2. Торможение декарбоксилаз</text>
+<text x="382" y="208" fill="#198038" font-size="12.2" font-weight="700">Закон действия масс (Ле Шателье):</text>
+<text x="382" y="226.544" fill="#0F172A" font-size="12.2" font-weight="400">• Избыток CO2 смещает равновесие</text>
+<text x="382" y="245.08800000000002" fill="#0F172A" font-size="12.2" font-weight="400">  обратно в сторону исходного субстрата</text>
+<text x="382" y="263.632" fill="#0F172A" font-size="12.2" font-weight="400">• Блокируются ключевые ферменты</text>
+<text x="382" y="282.176" fill="#0F172A" font-size="12.2" font-weight="400">  цикла Кребса (изоцитратдегидрог.)</text>
+<rect x="20" y="362" width="330" height="198" rx="7" fill="#F8FAFC" stroke="#B45309" stroke-width="1.8"/>
+<path d="M 27,362 H 343 Q 350,362 350,369 V 396 H 20 V 369 Q 20,362 27,362 Z" fill="#B45309"/>
+<text x="185.0" y="384" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">3. Дисфункция бислоя мембраны</text>
+<text x="32" y="420" fill="#B45309" font-size="12.2" font-weight="700">Физико-химическая модификация:</text>
+<text x="32" y="438.544" fill="#0F172A" font-size="12.2" font-weight="400">• Растворение CO2 в липидной фазе</text>
+<text x="32" y="457.08799999999997" fill="#0F172A" font-size="12.2" font-weight="400">  нарушает упаковку и текучесть</text>
+<text x="32" y="475.63199999999995" fill="#0F172A" font-size="12.2" font-weight="400">  фосфолипидов бислоя</text>
+<text x="32" y="494.17599999999993" fill="#0F172A" font-size="12.2" font-weight="400">• Подавляется транспорт аминокислот</text>
+<rect x="370" y="362" width="330" height="198" rx="7" fill="#F8FAFC" stroke="#9F1853" stroke-width="1.8"/>
+<path d="M 377,362 H 693 Q 700,362 700,369 V 396 H 370 V 369 Q 370,362 377,362 Z" fill="#9F1853"/>
+<text x="535.0" y="384" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">4. Карбамилирование белков</text>
+<text x="382" y="420" fill="#9F1853" font-size="12.2" font-weight="700">R–NH2 + CO2 ⇌ R–NH–COO⁻ + H⁺</text>
+<text x="382" y="438.544" fill="#0F172A" font-size="12.2" font-weight="400">• Прямая реакция с незаряженными</text>
+<text x="382" y="457.08799999999997" fill="#0F172A" font-size="12.2" font-weight="400">  аминогруппами активных центров</text>
+<text x="382" y="475.63199999999995" fill="#0F172A" font-size="12.2" font-weight="400">• Снижается каталитическая активность</text>
+<text x="382" y="494.17599999999993" fill="#0F172A" font-size="12.2" font-weight="400">  ферментов строгих аэробов</text>
+</svg>

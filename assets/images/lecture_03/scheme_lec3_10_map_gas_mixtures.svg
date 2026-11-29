@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" style="background:transparent; font-family:'DejaVu Sans', 'PT Sans', Arial, sans-serif;">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F62FE"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#DA1E28"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#198038"/>
+  </marker>
+</defs>
+<rect x="20" y="12" width="920" height="42" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.8"/>
+<text x="480.0" y="37.9" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Типовые составы модифицированных газовых сред (МГС / MAP) и их цели</text>
+<rect x="20" y="72" width="220" height="238" rx="7" fill="#F8FAFC" stroke="#DA1E28" stroke-width="1.8"/>
+<path d="M 27,72 H 233 Q 240,72 240,79 V 106 H 20 V 79 Q 20,72 27,72 Z" fill="#DA1E28"/>
+<text x="130.0" y="94" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Красное мясо (говядина)</text>
+<text x="32" y="130" fill="#DA1E28" font-size="12.2" font-weight="700">70–80% O2 + 20–30% CO2</text>
+<line x1="32" y1="138.544" x2="228" y2="138.544" stroke="#CBD5E1" stroke-width="1"/>
+<text x="32" y="152.544" fill="#0F172A" font-size="12.2" font-weight="400">• Высокий O2 сохраняет</text>
+<text x="32" y="171.08800000000002" fill="#0F172A" font-size="12.2" font-weight="400">  ярко-алый пигмент</text>
+<text x="32" y="189.63200000000003" fill="#0F172A" font-size="12.2" font-weight="400">  оксимиоглобин</text>
+<text x="32" y="208.17600000000004" fill="#0F172A" font-size="12.2" font-weight="400">• 20–30% CO2 подавляет</text>
+<text x="32" y="226.72000000000006" fill="#0F172A" font-size="12.2" font-weight="400">  рост Pseudomonas</text>
+<rect x="253" y="72" width="220" height="238" rx="7" fill="#F8FAFC" stroke="#0043CE" stroke-width="1.8"/>
+<path d="M 260,72 H 466 Q 473,72 473,79 V 106 H 253 V 79 Q 253,72 260,72 Z" fill="#0043CE"/>
+<text x="363.0" y="94" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Птица, колбасы, сыры</text>
+<text x="265" y="130" fill="#0F62FE" font-size="12.2" font-weight="700">20–40% CO2 + 60–80% N2</text>
+<line x1="265" y1="138.544" x2="461" y2="138.544" stroke="#CBD5E1" stroke-width="1"/>
+<text x="265" y="152.544" fill="#0F172A" font-size="12.2" font-weight="400">• Полное удаление O2</text>
+<text x="265" y="171.08800000000002" fill="#0F172A" font-size="12.2" font-weight="400">  блокирует окисление жира</text>
+<text x="265" y="189.63200000000003" fill="#0F172A" font-size="12.2" font-weight="400">• N2 (инертный газ)</text>
+<text x="265" y="208.17600000000004" fill="#0F172A" font-size="12.2" font-weight="400">  не даёт лотку схлопнуться</text>
+<text x="265" y="226.72000000000006" fill="#0F172A" font-size="12.2" font-weight="400">  при растворении CO2</text>
+<rect x="486" y="72" width="220" height="238" rx="7" fill="#F8FAFC" stroke="#005D5D" stroke-width="1.8"/>
+<path d="M 493,72 H 699 Q 706,72 706,79 V 106 H 486 V 79 Q 486,72 493,72 Z" fill="#005D5D"/>
+<text x="596.0" y="94" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Морская рыба</text>
+<text x="498" y="130" fill="#005D5D" font-size="12.2" font-weight="700">40–60% CO2 + N2 / (O2)</text>
+<line x1="498" y1="138.544" x2="694" y2="138.544" stroke="#CBD5E1" stroke-width="1"/>
+<text x="498" y="152.544" fill="#0F172A" font-size="12.2" font-weight="400">• Подавляет Shewanella</text>
+<text x="498" y="171.08800000000002" fill="#0F172A" font-size="12.2" font-weight="400">• Трудность: вибрион</text>
+<text x="498" y="189.63200000000003" fill="#0F172A" font-size="12.2" font-weight="400">  Photobacterium толерантен</text>
+<text x="498" y="208.17600000000004" fill="#0F172A" font-size="12.2" font-weight="400">• Строгий холод ≤ +2 °C</text>
+<text x="498" y="226.72000000000006" fill="#0F172A" font-size="12.2" font-weight="400">  против C. botulinum E!</text>
+<rect x="719" y="72" width="220" height="238" rx="7" fill="#F8FAFC" stroke="#B45309" stroke-width="1.8"/>
+<path d="M 726,72 H 932 Q 939,72 939,79 V 106 H 719 V 79 Q 719,72 726,72 Z" fill="#B45309"/>
+<text x="829.0" y="94" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Хлеб и выпечка (IMF)</text>
+<text x="731" y="130" fill="#B45309" font-size="12.2" font-weight="700">60–100% CO2 (+ N2)</text>
+<line x1="731" y1="138.544" x2="927" y2="138.544" stroke="#CBD5E1" stroke-width="1"/>
+<text x="731" y="152.544" fill="#0F172A" font-size="12.2" font-weight="400">• Сдерживает аэробные</text>
+<text x="731" y="171.08800000000002" fill="#0F172A" font-size="12.2" font-weight="400">  плесневые грибы</text>
+<text x="731" y="189.63200000000003" fill="#0F172A" font-size="12.2" font-weight="400">• При aw 0,85 и 70% CO2</text>
+<text x="731" y="208.17600000000004" fill="#0F172A" font-size="12.2" font-weight="400">  лаг-фаза плесеней</text>
+<text x="731" y="226.72000000000006" fill="#0F172A" font-size="12.2" font-weight="400">  удваивается; срок +3–4 нед.</text>
+<rect x="20" y="326" width="920" height="96" rx="7" fill="#FEF2F2" stroke="#DA1E28" stroke-width="1.8"/>
+<text x="480.0" y="361.19" text-anchor="middle" fill="#0F172A" font-size="12.2" font-weight="700">Экологический сдвиг микробиоты и анаэробный риск МГС / вакуума</text>
+<text x="480.0" y="378.27" text-anchor="middle" fill="#198038" font-size="12.2" font-weight="400">Аэробные Pseudomonas и плесени резко тормозятся → срок годности растёт в 3–5× → доминируют толерантные МКБ и Brochothrix.</text>
+<text x="480.0" y="395.35" text-anchor="middle" fill="#DA1E28" font-size="12.2" font-weight="700">ВНИМАНИЕ: исчезновение запаха гниения не отменяет рост C. botulinum E (от +3,3 °C) и L. monocytogenes (от +0,5 °C) при сбое холода!</text>
+</svg>

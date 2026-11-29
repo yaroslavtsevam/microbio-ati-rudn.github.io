@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" width="720" height="580" style="background:transparent; font-family:'DejaVu Sans', 'PT Sans', Arial, sans-serif;">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F62FE"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#DA1E28"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#198038"/>
+  </marker>
+</defs>
+<rect x="20" y="14" width="680" height="42" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.8"/>
+<text x="360.0" y="39.62" text-anchor="middle" fill="#FFFFFF" font-size="13.2" font-weight="700">Санитарно-показательные бактерии (БГКП / Колиформы) и тест IMViC</text>
+<rect x="20" y="72" width="680" height="82" rx="7" fill="#EFF6FF" stroke="#0F62FE" stroke-width="1.8"/>
+<text x="360.0" y="100.61" text-anchor="middle" fill="#0F62FE" font-size="11.8" font-weight="700">Определение БГКП (ГОСТ 31747-2012, ГОСТ 32901-2014):</text>
+<text x="360.0" y="117.13" text-anchor="middle" fill="#0F172A" font-size="11.8" font-weight="400">Грамотрицательные неспорообразующие оксидазо(−) палочки сем. Enterobacteriaceae,</text>
+<text x="360.0" y="133.65" text-anchor="middle" fill="#0F172A" font-size="11.8" font-weight="400">сбраживающие лактозу до кислоты и газа при +37 °C за 24–48 часов</text>
+<rect x="20" y="172" width="680" height="166" rx="7" fill="#F8FAFC" stroke="#0043CE" stroke-width="1.8"/>
+<path d="M 27,172 H 693 Q 700,172 700,179 V 206 H 20 V 179 Q 20,172 27,172 Z" fill="#0043CE"/>
+<text x="360.0" y="194" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Четыре классических рода группы БГКП и их экология</text>
+<text x="32" y="230" fill="#DA1E28" font-size="11.8" font-weight="700">• Escherichia coli: строгий фекальный маркер</text>
+<text x="32" y="247.936" fill="#0F172A" font-size="11.8" font-weight="400">  (кишечник теплокровных → маркер свежего фекального загрязнения)</text>
+<text x="32" y="265.872" fill="#B45309" font-size="11.8" font-weight="700">• Enterobacter и Klebsiella: почвенно-растительные колиформы</text>
+<text x="32" y="283.808" fill="#475569" font-size="11.8" font-weight="700">• Citrobacter: обитатель воды, почвы и влажных поверхностей цеха</text>
+<rect x="20" y="354" width="680" height="210" rx="7" fill="#F8FAFC" stroke="#005D5D" stroke-width="1.8"/>
+<path d="M 27,354 H 693 Q 700,354 700,361 V 388 H 20 V 361 Q 20,354 27,354 Z" fill="#005D5D"/>
+<text x="360" y="376" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Дифференциация в арбитраже — биохимическая тетрада IMViC</text>
+<text x="34" y="414" fill="#0F172A" font-size="12" font-weight="700">Биохимический тест</text>
+<text x="330" y="414" text-anchor="middle" fill="#DA1E28" font-size="12" font-weight="700">E. coli</text>
+<text x="465" y="414" text-anchor="middle" fill="#B45309" font-size="12" font-weight="700">Citrobacter</text>
+<text x="610" y="414" text-anchor="middle" fill="#005D5D" font-size="12" font-weight="700">Enterobacter / Klebsiella</text>
+<line x1="32" y1="425" x2="688" y2="425" stroke="#CBD5E1" stroke-width="1.2"/>
+<text x="34" y="452" fill="#0F172A" font-size="12" font-weight="600">I — Индол (из триптофана)</text>
+<text x="330" y="452" text-anchor="middle" fill="#DA1E28" font-size="12.5" font-weight="700">[+]</text>
+<text x="465" y="452" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700">[− / +]</text>
+<text x="610" y="452" text-anchor="middle" fill="#DA1E28" font-size="12.5" font-weight="700">[−]</text>
+<line x1="32" y1="461" x2="688" y2="461" stroke="#E2E8F0" stroke-width="1"/>
+<text x="34" y="480" fill="#0F172A" font-size="12" font-weight="600">M — Метиловый красный (pH &lt; 4,4)</text>
+<text x="330" y="480" text-anchor="middle" fill="#DA1E28" font-size="12.5" font-weight="700">[+]</text>
+<text x="465" y="480" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700">[+]</text>
+<text x="610" y="480" text-anchor="middle" fill="#DA1E28" font-size="12.5" font-weight="700">[−]</text>
+<line x1="32" y1="489" x2="688" y2="489" stroke="#E2E8F0" stroke-width="1"/>
+<text x="34" y="508" fill="#0F172A" font-size="12" font-weight="600">Vi — Фогес–Проскауэр (ацетоин)</text>
+<text x="330" y="508" text-anchor="middle" fill="#198038" font-size="12.5" font-weight="700">[−]</text>
+<text x="465" y="508" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700">[−]</text>
+<text x="610" y="508" text-anchor="middle" fill="#198038" font-size="12.5" font-weight="700">[+]</text>
+<line x1="32" y1="517" x2="688" y2="517" stroke="#E2E8F0" stroke-width="1"/>
+<text x="34" y="536" fill="#0F172A" font-size="12" font-weight="600">C — Цитрат Симмонса (ед. источник C)</text>
+<text x="330" y="536" text-anchor="middle" fill="#198038" font-size="12.5" font-weight="700">[−]</text>
+<text x="465" y="536" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700">[+]</text>
+<text x="610" y="536" text-anchor="middle" fill="#198038" font-size="12.5" font-weight="700">[+]</text>
+</svg>

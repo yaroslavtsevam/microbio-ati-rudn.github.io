@@ -2053,5 +2053,66 @@ code:not(pre code) {
   color: var(--cds-text-secondary);
 }
 
+/* Табличные слайды в плеере лекций */
+.slide-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 0.5rem;
+}
+
+.slide-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--cds-text-primary);
+}
+
+.slide-table th {
+  text-align: left;
+  padding: 0.75rem 0.875rem;
+  background-color: var(--cds-layer-02);
+  color: var(--cds-interactive-01);
+  font-weight: 600;
+  border-bottom: 2px solid var(--cds-interactive-01);
+}
+
+.slide-table td {
+  padding: 0.6875rem 0.875rem;
+  border-bottom: 1px solid var(--cds-border-subtle-01);
+  vertical-align: top;
+}
+
+.slide-table tbody tr:hover {
+  background-color: var(--cds-layer-01);
+}
+
+/* Текстовый конспект / глава учебника для лекции */
+.lecture-textbook-section {
+  margin-top: 2rem;
+  padding: 2rem;
+  background-color: var(--cds-layer-01);
+  border: 1px solid var(--cds-border-subtle-01);
+  border-top: 3px solid var(--cds-interactive-01);
+}
+
+.lecture-textbook-measure {
+  max-width: 54rem;
+  line-height: 1.6;
+  color: var(--cds-text-primary);
+}
+
+.lecture-textbook-measure h3 {
+  margin-top: 1.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.lecture-textbook-measure p {
+  margin-bottom: 1rem;
+}
+
+
 
 

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" style="background:transparent; font-family:'DejaVu Sans', 'PT Sans', Arial, sans-serif;">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F62FE"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#DA1E28"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#198038"/>
+  </marker>
+</defs>
+<rect x="20" y="12" width="920" height="42" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.8"/>
+<text x="480.0" y="37.9" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Теория барьеров Лотара Лейстнера: «защитная стена» одновременных факторов</text>
+<rect x="20" y="72" width="430" height="232" rx="7" fill="#F8FAFC" stroke="#475569" stroke-width="1.8"/>
+<path d="M 27,72 H 443 Q 450,72 450,79 V 106 H 20 V 79 Q 20,72 27,72 Z" fill="#475569"/>
+<text x="235.0" y="94" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Упрощённая метафора: «полоса барьеров»</text>
+<text x="32" y="130" fill="#475569" font-size="12.2" font-weight="700">• Классический рисунок: микроб перепрыгивает</text>
+<text x="32" y="148.544" fill="#0F172A" font-size="12.2" font-weight="400">  через отдельные барьеры F, t, aw, pH, Eh, NO2⁻</text>
+<line x1="32" y1="157.08800000000002" x2="438" y2="157.08800000000002" stroke="#CBD5E1" stroke-width="1"/>
+<text x="32" y="171.08800000000002" fill="#DA1E28" font-size="12.2" font-weight="700">• Критика методологии (Adams &amp; Moss, с. 52):</text>
+<text x="32" y="189.63200000000003" fill="#0F172A" font-size="12.2" font-weight="400">  создаёт ложное впечатление, что клетка встречает</text>
+<text x="32" y="208.17600000000004" fill="#0F172A" font-size="12.2" font-weight="400">  факторы по очереди, один за другим во времени.</text>
+<line x1="452" y1="188" x2="505" y2="188" stroke="#0F62FE" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+<rect x="508" y="72" width="432" height="232" rx="7" fill="#F8FAFC" stroke="#0043CE" stroke-width="1.8"/>
+<path d="M 515,72 H 933 Q 940,72 940,79 V 106 H 508 V 79 Q 508,72 515,72 Z" fill="#0043CE"/>
+<text x="724.0" y="94" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Точная модель: «многослойная стена»</text>
+<text x="520" y="130" fill="#0F62FE" font-size="12.2" font-weight="700">• В реальной пищевой матрице микроб испытывает</text>
+<text x="520" y="148.544" fill="#0F172A" font-size="12.2" font-weight="400">  совокупное давление всех барьеров ОДНОВРЕМЕННО!</text>
+<line x1="520" y1="157.08800000000002" x2="928" y2="157.08800000000002" stroke="#CBD5E1" stroke-width="1"/>
+<text x="520" y="171.08800000000002" fill="#0F172A" font-size="12.2" font-weight="400">• Каждый умеренный фактор добавляет слой кирпичей:</text>
+<text x="520" y="189.63200000000003" fill="#198038" font-size="12.2" font-weight="700">  [Нагрев F] + [Холод t] + [pH] + [aw] + [Eh] + [МКБ]</text>
+<text x="520" y="208.17600000000004" fill="#0F172A" font-size="12.2" font-weight="400">• Клетка не может «перепрыгнуть» суммарную высоту!</text>
+<rect x="20" y="322" width="920" height="102" rx="7" fill="#ECFDF5" stroke="#198038" stroke-width="1.8"/>
+<text x="480.0" y="359.97999999999996" text-anchor="middle" fill="#0F172A" font-size="12.4" font-weight="700">Инженерная экономика качества: деликатная сохранность без перегрева</text>
+<text x="480.0" y="377.34" text-anchor="middle" fill="#0F62FE" font-size="12.4" font-weight="400">Вместо одного разрушительного барьера (например, жёсткого автоклавирования или 15% соли) комбинируют 4–5 мягких факторов.</text>
+<text x="480.0" y="394.69999999999993" text-anchor="middle" fill="#198038" font-size="12.4" font-weight="700">Итог: продукт сохраняет вкус, текстуру и витамины свежего сырья, а патогены погибают от энергетического истощения.</text>
+</svg>

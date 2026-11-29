@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" width="720" height="580" style="background:transparent; font-family:'DejaVu Sans', 'PT Sans', Arial, sans-serif;">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F62FE"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#DA1E28"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#198038"/>
+  </marker>
+</defs>
+<rect x="20" y="14" width="680" height="42" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.8"/>
+<text x="360.0" y="39.9" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Природные антимикробные агенты растений и их мишени в клетке</text>
+<rect x="20" y="72" width="680" height="152" rx="7" fill="#F8FAFC" stroke="#198038" stroke-width="1.8"/>
+<path d="M 27,72 H 693 Q 700,72 700,79 V 106 H 20 V 79 Q 20,72 27,72 Z" fill="#198038"/>
+<text x="360.0" y="94" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">1. Серосодержащие (Аллицин чеснока, Аллилизотиоцианат горчицы)</text>
+<text x="32" y="130" fill="#0F62FE" font-size="12.2" font-weight="700">• Ферментативный запуск при повреждении ткани:</text>
+<text x="32" y="148.544" fill="#0F172A" font-size="12.2" font-weight="400">  Аллиин —(аллииназа)→ Аллицин | Глюкозинолаты —(мирозиназа)→ Изотиоцианат</text>
+<text x="32" y="167.08800000000002" fill="#198038" font-size="12.2" font-weight="700">• Мишень: цитоплазматические тиолы — окисление GSH и Cys-SH ферментов</text>
+<rect x="20" y="238" width="680" height="156" rx="7" fill="#F8FAFC" stroke="#B45309" stroke-width="1.8"/>
+<path d="M 27,238 H 693 Q 700,238 700,245 V 272 H 20 V 245 Q 20,238 27,238 Z" fill="#B45309"/>
+<text x="360.0" y="260" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">2. Фенольные терпены (Эвгенол гвоздики, Тимол и Карвакрол орегано)</text>
+<text x="32" y="296" fill="#B45309" font-size="12.2" font-weight="700">• Липофильное встраивание в фосфолипидный бислой цитоплазм. мембраны:</text>
+<text x="32" y="314.544" fill="#0F172A" font-size="12.2" font-weight="400">  Работают как протонофоры → обрушение ΔpH и ΔΨ (протондвижущей силы)</text>
+<text x="32" y="333.08799999999997" fill="#DA1E28" font-size="12.2" font-weight="700">• Результат: утечка K+ и АТФ, ингибирование F1F0-АТФазы (125 ppm vs Aspergillus)</text>
+<rect x="20" y="408" width="680" height="156" rx="7" fill="#F8FAFC" stroke="#6929C4" stroke-width="1.8"/>
+<path d="M 27,408 H 693 Q 700,408 700,415 V 442 H 20 V 415 Q 20,408 27,408 Z" fill="#6929C4"/>
+<text x="360.0" y="430" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">3. Ароматический альдегид (Циннамальдегид корицы)</text>
+<text x="32" y="466" fill="#6929C4" font-size="12.2" font-weight="700">• Специфический блокатор цитокинеза бактерий:</text>
+<text x="32" y="484.544" fill="#0F172A" font-size="12.2" font-weight="400">  Связывается с белком FtsZ (гомолог тубулина) и подавляет его ГТФазу</text>
+<text x="32" y="503.08799999999997" fill="#0F172A" font-size="12.2" font-weight="700">• Результат: запрет сборки Z-кольца и остановка деления клетки (150 ppm)</text>
+</svg>

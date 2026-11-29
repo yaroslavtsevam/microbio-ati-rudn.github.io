@@ -158,6 +158,15 @@ const App = {
       return;
     }
 
+    if (rawHash === 'lecture1' || rawHash === 'lecture2' || rawHash === 'lecture3') {
+      const lNum = parseInt(rawHash.replace('lecture', ''), 10);
+      this.switchView('lectures');
+      if (typeof SlidesPlayer !== 'undefined') {
+        SlidesPlayer.switchLecture(lNum);
+      }
+      return;
+    }
+
     // Если хеш является внутристраничным якорем для Семинара 4, 5, 6 или 7
     if (rawHash.startsWith('sem4-') || rawHash.startsWith('sem5-') || rawHash.startsWith('sem6-') || rawHash.startsWith('sem7-')) {
       const targetView = rawHash.startsWith('sem7-') ? 'seminar7' : (rawHash.startsWith('sem6-') ? 'seminar6' : (rawHash.startsWith('sem5-') ? 'seminar5' : 'seminar4'));

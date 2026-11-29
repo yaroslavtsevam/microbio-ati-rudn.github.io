@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" style="background:transparent; font-family:'DejaVu Sans', 'PT Sans', Arial, sans-serif;">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F62FE"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#DA1E28"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#198038"/>
+  </marker>
+</defs>
+<rect x="20" y="12" width="920" height="42" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.8"/>
+<text x="480.0" y="37.62" text-anchor="middle" fill="#FFFFFF" font-size="13.2" font-weight="700">Проекция биологических порогов pH и aw в Таблицу 2 Приложения 2 ТР ТС 021/2011</text>
+<rect x="20" y="72" width="290" height="240" rx="7" fill="#F8FAFC" stroke="#DA1E28" stroke-width="1.8"/>
+<path d="M 27,72 H 303 Q 310,72 310,79 V 106 H 20 V 79 Q 20,72 27,72 Z" fill="#DA1E28"/>
+<text x="165.0" y="94" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Биология pH ≥ 4,2 (и 3,8)</text>
+<text x="32" y="130" fill="#DA1E28" font-size="11.3" font-weight="700">Зона риска C. botulinum:</text>
+<text x="32" y="147.176" fill="#0F172A" font-size="11.3" font-weight="400">• Споры прорастают без кислоты!</text>
+<text x="32" y="164.35199999999998" fill="#0F172A" font-size="11.3" font-weight="400">• Абрикосы, персики, груши без</text>
+<text x="32" y="181.52799999999996" fill="#0F172A" font-size="11.3" font-weight="400">  кислоты: предел снижен до pH 3,8</text>
+<line x1="32" y1="188.70399999999995" x2="298" y2="188.70399999999995" stroke="#CBD5E1" stroke-width="1"/>
+<text x="32" y="202.70399999999995" fill="#0F172A" font-size="11.3" font-weight="700">Закон: Группы «А» и «Б»</text>
+<text x="32" y="219.87999999999994" fill="#0F172A" font-size="11.3" font-weight="400">• В 1 г нет B. cereus, C. botulinum;</text>
+<text x="32" y="237.05599999999993" fill="#0F172A" font-size="11.3" font-weight="400">  в детских клостридий нет в 10 г!</text>
+<rect x="335" y="72" width="290" height="240" rx="7" fill="#F8FAFC" stroke="#B45309" stroke-width="1.8"/>
+<path d="M 342,72 H 618 Q 625,72 625,79 V 106 H 335 V 79 Q 335,72 342,72 Z" fill="#B45309"/>
+<text x="480.0" y="94" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Переход pH 3,7–4,2</text>
+<text x="347" y="130" fill="#B45309" font-size="11.3" font-weight="700">Зона блокады ботулизма:</text>
+<text x="347" y="147.176" fill="#0F172A" font-size="11.3" font-weight="400">• C. botulinum уже не растёт!</text>
+<text x="347" y="164.35199999999998" fill="#0F172A" font-size="11.3" font-weight="400">• Выживают кислототолерантные</text>
+<text x="347" y="181.52799999999996" fill="#0F172A" font-size="11.3" font-weight="400">  негазообразующие споровые</text>
+<line x1="347" y1="188.70399999999995" x2="613" y2="188.70399999999995" stroke="#CBD5E1" stroke-width="1"/>
+<text x="347" y="202.70399999999995" fill="#0F172A" font-size="11.3" font-weight="700">Закон: Группа «В» (маринады)</text>
+<text x="347" y="219.87999999999994" fill="#0F172A" font-size="11.3" font-weight="400">• Нет B. polymyxa, дрожжей/плесени</text>
+<text x="347" y="237.05599999999993" fill="#0F172A" font-size="11.3" font-weight="400">• Допуск негаз. мезофилов ≤ 90/г</text>
+<rect x="650" y="72" width="290" height="240" rx="7" fill="#F8FAFC" stroke="#198038" stroke-width="1.8"/>
+<path d="M 657,72 H 933 Q 940,72 940,79 V 106 H 650 V 79 Q 650,72 657,72 Z" fill="#198038"/>
+<text x="795.0" y="94" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Кислота pH &lt; 3,7 / Сухое</text>
+<text x="662" y="130" fill="#198038" font-size="11.3" font-weight="700">Зона полной блокады спор:</text>
+<text x="662" y="147.176" fill="#0F172A" font-size="11.3" font-weight="400">• Все споровые бактерии спят!</text>
+<text x="662" y="164.35199999999998" fill="#0F172A" font-size="11.3" font-weight="400">• Выживают только кислотоуст.</text>
+<text x="662" y="181.52799999999996" fill="#0F172A" font-size="11.3" font-weight="400">  дрожжи, плесени и МКБ</text>
+<line x1="662" y1="188.70399999999995" x2="928" y2="188.70399999999995" stroke="#CBD5E1" stroke-width="1"/>
+<text x="662" y="202.70399999999995" fill="#0F172A" font-size="11.3" font-weight="700">Закон: Группа «Г» (компоты)</text>
+<text x="662" y="219.87999999999994" fill="#0F172A" font-size="11.3" font-weight="400">• Споровые ВООБЩЕ не норм-ся!</text>
+<text x="662" y="237.05599999999993" fill="#0F172A" font-size="11.3" font-weight="400">• Контроль плесени/дрожжей в 1 г</text>
+<rect x="20" y="328" width="920" height="96" rx="7" fill="#EFF6FF" stroke="#0F62FE" stroke-width="1.8"/>
+<text x="480.0" y="363.61" text-anchor="middle" fill="#0F172A" font-size="11.8" font-weight="700">Ещё два прямых «моста» из биологии клетки в текст Технического регламента:</text>
+<text x="480.0" y="380.13" text-anchor="middle" fill="#0F62FE" font-size="11.8" font-weight="400">1) Полуконсервы группы «Д» (ветчина): нет режима 12D → закон требует холод +2…+6 °C.</text>
+<text x="480.0" y="396.65000000000003" text-anchor="middle" fill="#475569" font-size="11.8" font-weight="400">2) Сухие продукты, сахар, сгущёнка (aw &lt; 0,85): нет норм по C. botulinum (рост невозможен).</text>
+</svg>

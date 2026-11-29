@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" style="background:transparent; font-family:'DejaVu Sans', 'PT Sans', Arial, sans-serif;">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F62FE"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#DA1E28"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#198038"/>
+  </marker>
+</defs>
+<rect x="20" y="12" width="920" height="42" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.8"/>
+<text x="480.0" y="37.62" text-anchor="middle" fill="#FFFFFF" font-size="13.2" font-weight="700">Лабораторный цикл контроля: стандартизованная цепь ГОСТ / ISO ЕАЭС</text>
+<rect x="20" y="74" width="212" height="232" rx="7" fill="#F8FAFC" stroke="#005D5D" stroke-width="1.8"/>
+<path d="M 27,74 H 225 Q 232,74 232,81 V 108 H 20 V 81 Q 20,74 27,74 Z" fill="#005D5D"/>
+<text x="126.0" y="96" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">1. ГОСТ 31904-2012</text>
+<text x="32" y="132" fill="#0F62FE" font-size="11.2" font-weight="700">Асептический отбор:</text>
+<text x="32" y="149.024" fill="#0F172A" font-size="11.2" font-weight="400">• Точечные пробы из</text>
+<text x="32" y="166.048" fill="#0F172A" font-size="11.2" font-weight="400">  разных мест партии</text>
+<text x="32" y="183.072" fill="#0F172A" font-size="11.2" font-weight="400">• Транспорт скоропорт.</text>
+<text x="32" y="200.096" fill="#0F172A" font-size="11.2" font-weight="400">  в термоконтейнере</text>
+<text x="32" y="217.12" fill="#DA1E28" font-size="11.2" font-weight="700">  при T ≤ +5 °C!</text>
+<text x="32" y="234.144" fill="#0F172A" font-size="11.2" font-weight="400">• Акт отбора и пломба</text>
+<line x1="232" y1="190" x2="256" y2="190" stroke="#0F172A" stroke-width="2.2" marker-end="url(#arr-dark)"/>
+<rect x="258" y="74" width="212" height="232" rx="7" fill="#F8FAFC" stroke="#0043CE" stroke-width="1.8"/>
+<path d="M 265,74 H 463 Q 470,74 470,81 V 108 H 258 V 81 Q 258,74 265,74 Z" fill="#0043CE"/>
+<text x="364.0" y="96" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">2. ГОСТ ISO 6887-1</text>
+<text x="270" y="132" fill="#0F62FE" font-size="11.2" font-weight="700">Исходная суспензия:</text>
+<text x="270" y="149.024" fill="#0F172A" font-size="11.2" font-weight="400">• Разведение 1 : 9</text>
+<text x="270" y="166.048" fill="#0F172A" font-size="11.2" font-weight="400">  (10 г + 90 мл разб.)</text>
+<text x="270" y="183.072" fill="#0F172A" font-size="11.2" font-weight="400">• Пептонно-солевой р-р</text>
+<text x="270" y="200.096" fill="#0F172A" font-size="11.2" font-weight="400">  (1 г пепт. + 8,5 г NaCl</text>
+<text x="270" y="217.12" fill="#0F172A" font-size="11.2" font-weight="400">  на 1 л, pH 7,0 ± 0,2)</text>
+<text x="270" y="234.144" fill="#0F172A" font-size="11.2" font-weight="400">• Ряд разведений 10⁻ⁿ</text>
+<line x1="470" y1="190" x2="494" y2="190" stroke="#0F172A" stroke-width="2.2" marker-end="url(#arr-dark)"/>
+<rect x="496" y="74" width="212" height="232" rx="7" fill="#F8FAFC" stroke="#6929C4" stroke-width="1.8"/>
+<path d="M 503,74 H 701 Q 708,74 708,81 V 108 H 496 V 81 Q 496,74 503,74 Z" fill="#6929C4"/>
+<text x="602.0" y="96" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">3. ГОСТ ISO 7218</text>
+<text x="508" y="132" fill="#0F62FE" font-size="11.2" font-weight="700">Учёт чашек Ø 90 мм:</text>
+<text x="508" y="149.024" fill="#0F172A" font-size="11.2" font-weight="400">• Диапазон счёта:</text>
+<text x="508" y="166.048" fill="#0F172A" font-size="11.2" font-weight="400">  10–300 колоний</text>
+<text x="508" y="183.072" fill="#0F172A" font-size="11.2" font-weight="400">• КМАФАнМ (10444.15):</text>
+<text x="508" y="200.096" fill="#0F172A" font-size="11.2" font-weight="400">  +30 °C, 72 часа</text>
+<text x="508" y="217.12" fill="#0F172A" font-size="11.2" font-weight="400">• Поверка pH-метра</text>
+<text x="508" y="234.144" fill="#0F172A" font-size="11.2" font-weight="400">  (±0,01 ед. ежедн.)</text>
+<line x1="708" y1="190" x2="732" y2="190" stroke="#198038" stroke-width="2.2" marker-end="url(#arr-green)"/>
+<rect x="734" y="74" width="206" height="232" rx="7" fill="#F8FAFC" stroke="#198038" stroke-width="1.8"/>
+<path d="M 741,74 H 933 Q 940,74 940,81 V 108 H 734 V 81 Q 734,74 741,74 Z" fill="#198038"/>
+<text x="837.0" y="96" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">4. Взвешенный счёт</text>
+<text x="746" y="132" fill="#198038" font-size="11.2" font-weight="700">N = ΣC/[V(n1+0,1n2)d]</text>
+<line x1="746" y1="139.024" x2="928" y2="139.024" stroke="#CBD5E1" stroke-width="1"/>
+<text x="746" y="153.024" fill="#0F172A" font-size="11.2" font-weight="400">• Округление строго</text>
+<text x="746" y="170.048" fill="#0F172A" font-size="11.2" font-weight="400">  до 2 значащих цифр:</text>
+<text x="746" y="187.072" fill="#0F172A" font-size="11.2" font-weight="400">  1,7 × 10⁶ КОЕ/г</text>
+<text x="746" y="204.096" fill="#0F172A" font-size="11.2" font-weight="400">• 95% ДИ Пуассона:</text>
+<text x="746" y="221.12" fill="#0F172A" font-size="11.2" font-weight="400">  Z ± 2·√Z (при Z ≥ 20)</text>
+<rect x="20" y="326" width="920" height="96" rx="7" fill="#FEF2F2" stroke="#DA1E28" stroke-width="1.8"/>
+<text x="480.0" y="369.94" text-anchor="middle" fill="#0F172A" font-size="11.6" font-weight="700">Юридическая значимость протокола испытательной лаборатории</text>
+<text x="480.0" y="386.18" text-anchor="middle" fill="#DA1E28" font-size="11.6" font-weight="400">Любой сбой на этапах 1–2 (перегрев пробы &gt; +5 °C в пути или неверный разбавитель) отменяет протокол в арбитраже!</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" width="720" height="580" style="background:transparent; font-family:'DejaVu Sans', 'PT Sans', Arial, sans-serif;">
+<defs>
+  <marker id="arr-dark" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A"/>
+  </marker>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F62FE"/>
+  </marker>
+  <marker id="arr-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#DA1E28"/>
+  </marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#198038"/>
+  </marker>
+</defs>
+<rect x="20" y="14" width="680" height="42" rx="7" fill="#0F172A" stroke="#0F172A" stroke-width="1.8"/>
+<text x="360.0" y="39.62" text-anchor="middle" fill="#FFFFFF" font-size="13.2" font-weight="700">Технологический парадокс УВТ-молока: гибель клеток vs ферменты</text>
+<rect x="20" y="72" width="680" height="146" rx="7" fill="#F8FAFC" stroke="#0043CE" stroke-width="1.8"/>
+<path d="M 27,72 H 693 Q 700,72 700,79 V 106 H 20 V 79 Q 20,72 27,72 Z" fill="#0043CE"/>
+<text x="360.0" y="94" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">1. Сырое молоко на ферме (+2…+6 °C, &gt; 48–72 часов)</text>
+<text x="32" y="130" fill="#0F62FE" font-size="11.6" font-weight="700">• Рост психротрофов Pseudomonas fluorescens и P. fragi &gt; 10⁵–10⁶ КОЕ/см³</text>
+<text x="32" y="147.632" fill="#0F172A" font-size="11.6" font-weight="400">• Превышение предела ТР ТС 033/2013 на сырое молоко (≤ 5×10⁵ КОЕ/см³)</text>
+<text x="32" y="165.264" fill="#0F172A" font-size="11.6" font-weight="400">• Бактерии выделяют в молоко внеклеточные протеазы (AprX) и липазы</text>
+<line x1="360" y1="218" x2="360" y2="244" stroke="#DA1E28" stroke-width="2.2" marker-end="url(#arr-red)"/>
+<rect x="20" y="246" width="680" height="146" rx="7" fill="#F8FAFC" stroke="#B45309" stroke-width="1.8"/>
+<path d="M 27,246 H 693 Q 700,246 700,253 V 280 H 20 V 253 Q 20,246 27,246 Z" fill="#B45309"/>
+<text x="360.0" y="268" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">2. УВТ-стерилизация (+135…+140 °C, 2–4 секунды)</text>
+<text x="32" y="304" fill="#198038" font-size="11.6" font-weight="700">• Клетки Pseudomonas погибают на 100% (в посеве 0 КОЕ/см³!)</text>
+<text x="32" y="321.632" fill="#DA1E28" font-size="11.6" font-weight="700">• НО термостабильные протеазы (D140 ≈ 1–2 мин) сохраняют активность!</text>
+<text x="32" y="339.264" fill="#0F172A" font-size="11.6" font-weight="400">• Причина: компактная структура фермента стабилизирована ионами Ca²⁺</text>
+<line x1="360" y1="392" x2="360" y2="418" stroke="#DA1E28" stroke-width="2.2" marker-end="url(#arr-red)"/>
+<rect x="20" y="420" width="680" height="144" rx="7" fill="#F8FAFC" stroke="#DA1E28" stroke-width="1.8"/>
+<path d="M 27,420 H 693 Q 700,420 700,427 V 454 H 20 V 427 Q 20,420 27,420 Z" fill="#DA1E28"/>
+<text x="360.0" y="442" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">3. Стерильный пакет на складе (через 2–6 недель при +20 °C)</text>
+<text x="32" y="478" fill="#DA1E28" font-size="11.6" font-weight="700">• Горечь (короткие пептиды β-казеина) и прогорклость (масляная к-та)</text>
+<text x="32" y="495.632" fill="#9F1853" font-size="11.6" font-weight="700">• «Сладкое желирование» (расщепление κ-казеина при нормальном pH 6,6!)</text>
+<text x="32" y="513.264" fill="#0F172A" font-size="11.6" font-weight="400">• Урок технологу: УВТ не исправляет низкое качество сырого молока</text>
+</svg>

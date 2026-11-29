@@ -26,8 +26,11 @@ const SlidesPlayer = {
   },
 
   switchLecture(lectureNum) {
-    const num = Number(lectureNum) === 2 ? 2 : 1;
-    if (num === 2 && typeof LECTURE2_SLIDES !== 'undefined') {
+    const parsed = Number(lectureNum);
+    if (parsed === 3 && typeof LECTURE3_SLIDES !== 'undefined') {
+      this.currentLecture = 3;
+      this.slides = LECTURE3_SLIDES;
+    } else if (parsed === 2 && typeof LECTURE2_SLIDES !== 'undefined') {
       this.currentLecture = 2;
       this.slides = LECTURE2_SLIDES;
     } else {
@@ -37,15 +40,17 @@ const SlidesPlayer = {
 
     this.currentIndex = 0;
 
-    const btn1 = document.getElementById('btn-select-lecture-1');
-    const btn2 = document.getElementById('btn-select-lecture-2');
-    const hdr1 = document.getElementById('lecture-header-1');
-    const hdr2 = document.getElementById('lecture-header-2');
+    [1, 2, 3].forEach(n => {
+      const btn = document.getElementById(`btn-select-lecture-${n}`);
+      const hdr = document.getElementById(`lecture-header-${n}`);
+      if (btn) btn.classList.toggle('cds--tab--selected', this.currentLecture === n);
+      if (hdr) hdr.style.display = this.currentLecture === n ? 'flex' : 'none';
+    });
 
-    if (btn1) btn1.classList.toggle('cds--tab--selected', this.currentLecture === 1);
-    if (btn2) btn2.classList.toggle('cds--tab--selected', this.currentLecture === 2);
-    if (hdr1) hdr1.style.display = this.currentLecture === 1 ? 'flex' : 'none';
-    if (hdr2) hdr2.style.display = this.currentLecture === 2 ? 'flex' : 'none';
+    const guideSection = document.getElementById('lecture3-textbook-section');
+    if (guideSection && this.currentLecture !== 3) {
+      guideSection.style.display = 'none';
+    }
 
     this.populateModuleSelector();
     this.renderSlide(0);
@@ -73,6 +78,21 @@ const SlidesPlayer = {
         this.switchLecture(num);
       });
     });
+
+    const btnToggleGuide = document.getElementById('btn-toggle-lec3-guide');
+    const guideSection = document.getElementById('lecture3-textbook-section');
+    if (btnToggleGuide && guideSection) {
+      btnToggleGuide.addEventListener('click', () => {
+        const isOpen = guideSection.style.display !== 'none';
+        guideSection.style.display = isOpen ? 'none' : 'block';
+        if (!isOpen) {
+          if (typeof App !== 'undefined' && typeof App.renderMath === 'function') {
+            App.renderMath(guideSection);
+          }
+          guideSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    }
   },
 
   initKeyboard() {
@@ -169,6 +189,9 @@ const SlidesPlayer = {
         break;
       case 'horizontal_media':
         html = this.renderHorizontalMediaSlide(slide);
+        break;
+      case 'table':
+        html = this.renderTableSlide(slide);
         break;
       default:
         html = `<div class="slide-content"><h2 class="slide-title">${this.formatMathText(slide.title)}</h2></div>`;
@@ -358,6 +381,31 @@ const SlidesPlayer = {
             <div class="slide-info-card">${leftBlocksHtml}</div>
             <div class="slide-info-card">${rightBlocksHtml}</div>
           </div>
+        </div>
+      </div>
+    `;
+  },
+
+  renderTableSlide(slide) {
+    const headersHtml = (slide.headers || [])
+      .map(h => `<th>${this.formatMathText(h)}</th>`)
+      .join('');
+    const rowsHtml = (slide.rows || [])
+      .map(row => `<tr>${row.map(cell => `<td>${this.formatMathText(cell)}</td>`).join('')}</tr>`)
+      .join('');
+
+    return `
+      <div class="slide-card">
+        <div class="slide-header">
+          <div class="slide-module-badge">${this.formatMathText(slide.module || '')}</div>
+          <h2 class="slide-title">${this.formatMathText(slide.title)}</h2>
+          ${slide.subtitle ? `<div class="slide-subtitle">${this.formatMathText(slide.subtitle)}</div>` : ''}
+        </div>
+        <div class="slide-table-wrapper">
+          <table class="slide-table">
+            <thead><tr>${headersHtml}</tr></thead>
+            <tbody>${rowsHtml}</tbody>
+          </table>
         </div>
       </div>
     `;
