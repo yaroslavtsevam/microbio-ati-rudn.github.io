@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 365" width="100%" height="auto" style="background:transparent; font-family:'IBM Plex Sans', -apple-system, sans-serif;">
+  <!-- Column 1: Homofermentative EMP -->
+  <g transform="translate(15, 15)">
+    <rect x="0" y="0" width="222" height="270" rx="6" fill="#262626" stroke="#42be65" stroke-width="1.8"/>
+    <text x="14" y="25" fill="#42be65" font-size="12" font-weight="700">1. ГОМОФЕРМЕНТАТИВНЫЙ</text>
+    <text x="14" y="42" fill="#f4f4f4" font-size="11" font-weight="600">Гликолиз Эмбдена–Мейерхофа</text>
+    <text x="14" y="64" fill="#c6c6c6" font-size="10.2">• Lactococcus, Streptococcus,</text>
+    <text x="14" y="79" fill="#c6c6c6" font-size="10.2">  Pediococcus, L. bulgaricus</text>
+    <text x="14" y="99" fill="#f1c21b" font-size="10.2" font-weight="600">• Фермент: альдолаза + ЛДГ</text>
+    <text x="14" y="116" fill="#c6c6c6" font-size="10.2">• 1 Глюкоза → 2 Пируват</text>
+    <text x="14" y="131" fill="#c6c6c6" font-size="10.2">  → 2 Молочная к-та (&gt; 90%)</text>
+    <text x="14" y="148" fill="#c6c6c6" font-size="10.2">• Газ CO₂ не образуется</text>
+
+    <rect x="14" y="166" width="194" height="88" rx="4" fill="#161616" stroke="#24a148"/>
+    <text x="111" y="186" text-anchor="middle" fill="#42be65" font-size="11" font-weight="700">ВЫХОД ЭНЕРГИИ И МАССЫ:</text>
+    <text x="111" y="205" text-anchor="middle" fill="#f4f4f4" font-family="'IBM Plex Mono', monospace" font-size="11.5" font-weight="700">2,0 моль АТФ / моль</text>
+    <text x="111" y="223" text-anchor="middle" fill="#f4f4f4" font-size="10.2">Биомасса Y_G = 21,0 г/моль</text>
+    <text x="111" y="240" text-anchor="middle" fill="#c6c6c6" font-size="9.5">Плотный сгусток без пустот</text>
+  </g>
+
+  <!-- Column 2: Heterofermentative Phosphoketolase -->
+  <g transform="translate(251, 15)">
+    <rect x="0" y="0" width="222" height="270" rx="6" fill="#262626" stroke="#f1c21b" stroke-width="1.8"/>
+    <text x="14" y="25" fill="#f1c21b" font-size="12" font-weight="700">2. ГЕТЕРОФЕРМЕНТАТИВНЫЙ</text>
+    <text x="14" y="42" fill="#f4f4f4" font-size="11" font-weight="600">Фосфокетолазный путь</text>
+    <text x="14" y="64" fill="#c6c6c6" font-size="10.2">• Leuconostoc, Oenococcus,</text>
+    <text x="14" y="79" fill="#c6c6c6" font-size="10.2">  L. brevis, L. kefiri, L. reuteri</text>
+    <text x="14" y="99" fill="#f1c21b" font-size="10.2" font-weight="600">• Фермент: фосфокетолаза</text>
+    <text x="14" y="116" fill="#c6c6c6" font-size="10.2">• 1 Глюкоза → 1 Лактат +</text>
+    <text x="14" y="131" fill="#c6c6c6" font-size="10.2">  + 1 Этанол (Ацетат) + CO₂↑</text>
+    <text x="14" y="148" fill="#c6c6c6" font-size="10.2">• С фруктозой → маннит + ацетат</text>
+
+    <rect x="14" y="166" width="194" height="88" rx="4" fill="#161616" stroke="#f1c21b"/>
+    <text x="111" y="186" text-anchor="middle" fill="#f1c21b" font-size="11" font-weight="700">ВЫХОД ЭНЕРГИИ И МАССЫ:</text>
+    <text x="111" y="205" text-anchor="middle" fill="#f4f4f4" font-family="'IBM Plex Mono', monospace" font-size="11.5" font-weight="700">1,0 АТФ (2,0 с фрукт.)</text>
+    <text x="111" y="223" text-anchor="middle" fill="#f4f4f4" font-size="10.2">Биомасса Y_G = 10,5 г/моль</text>
+    <text x="111" y="240" text-anchor="middle" fill="#c6c6c6" font-size="9.5">Газирование кефира и квашений</text>
+  </g>
+
+  <!-- Column 3: Bifidobacterium Shunt -->
+  <g transform="translate(487, 15)">
+    <rect x="0" y="0" width="222" height="270" rx="6" fill="#262626" stroke="#3ddbd9" stroke-width="1.8"/>
+    <text x="14" y="25" fill="#3ddbd9" font-size="12" font-weight="700">3. БИФИДО-ШУНТ (Ф6ФФК)</text>
+    <text x="14" y="42" fill="#f4f4f4" font-size="11" font-weight="600">Фруктозо-6-фосфатный путь</text>
+    <text x="14" y="64" fill="#c6c6c6" font-size="10.2">• Bifidobacterium bifidum,</text>
+    <text x="14" y="79" fill="#c6c6c6" font-size="10.2">  B. longum, B. animalis lactis</text>
+    <text x="14" y="99" fill="#3ddbd9" font-size="10.2" font-weight="600">• Фермент: Ф6Ф-фосфокетолаза</text>
+    <text x="14" y="116" fill="#c6c6c6" font-size="10.2">• 2 Глюкоза → 3 Ацетат +</text>
+    <text x="14" y="131" fill="#c6c6c6" font-size="10.2">  + 2 L(+)-Лактат (строго 3 : 2)</text>
+    <text x="14" y="148" fill="#c6c6c6" font-size="10.2">• Газ CO₂ не образуется</text>
+
+    <rect x="14" y="166" width="194" height="88" rx="4" fill="#161616" stroke="#08bdba"/>
+    <text x="111" y="186" text-anchor="middle" fill="#3ddbd9" font-size="11" font-weight="700">ВЫХОД ЭНЕРГИИ И МАССЫ:</text>
+    <text x="111" y="205" text-anchor="middle" fill="#f4f4f4" font-family="'IBM Plex Mono', monospace" font-size="11.5" font-weight="700">2,5 моль АТФ / моль</text>
+    <text x="111" y="223" text-anchor="middle" fill="#f4f4f4" font-size="10.2">Биомасса Y_G = 26,25 г/моль</text>
+    <text x="111" y="240" text-anchor="middle" fill="#c6c6c6" font-size="9.5">Мощный ацетатный барьер в ЖКТ</text>
+  </g>
+
+  <!-- Column 4: Propionic & Citrate Pathways -->
+  <g transform="translate(723, 15)">
+    <rect x="0" y="0" width="222" height="270" rx="6" fill="#262626" stroke="#be95ff" stroke-width="1.8"/>
+    <text x="14" y="25" fill="#be95ff" font-size="12" font-weight="700">4. ПРОПИОНОВЫЙ И ЦИТРАТ</text>
+    <text x="14" y="42" fill="#f4f4f4" font-size="11" font-weight="600">Созревание сыров и аромат</text>
+    <text x="14" y="64" fill="#c6c6c6" font-size="10.2">• Propionibacterium shermanii:</text>
+    <text x="14" y="79" fill="#c6c6c6" font-size="10.2">  3 Лактат → 2 Пропионат +</text>
+    <text x="14" y="94" fill="#c6c6c6" font-size="10.2">  + 1 Ацетат + CO₂↑ + вит. B₁₂</text>
+    <text x="14" y="114" fill="#be95ff" font-size="10.2" font-weight="600">• L. diacetylactis, Leuconostoc:</text>
+    <text x="14" y="131" fill="#c6c6c6" font-size="10.2">  Цитрат → Пируват →</text>
+    <text x="14" y="148" fill="#c6c6c6" font-size="10.2">  → α-Ацетолактат → Диацетил</text>
+
+    <rect x="14" y="166" width="194" height="88" rx="4" fill="#161616" stroke="#8a3ffc"/>
+    <text x="111" y="186" text-anchor="middle" fill="#be95ff" font-size="11" font-weight="700">ТЕХНОЛОГИЧЕСКИЙ ЭФФЕКТ:</text>
+    <text x="111" y="205" text-anchor="middle" fill="#f4f4f4" font-size="10.5" font-weight="700">Сырные «глазки» CO₂</text>
+    <text x="111" y="223" text-anchor="middle" fill="#f4f4f4" font-size="10.2">Ореховый вкус Эмменталя</text>
+    <text x="111" y="240" text-anchor="middle" fill="#c6c6c6" font-size="9.5">Сливочный аромат сметаны/масла</text>
+  </g>
+
+  <!-- Bottom strip: Lactose Transport Systems -->
+  <rect x="15" y="298" width="930" height="54" rx="5" fill="#262626" stroke="#78a9ff" stroke-width="1.3"/>
+  <text x="480" y="319" text-anchor="middle" fill="#78a9ff" font-size="11.5" font-weight="700">
+    ДВА ПУТИ УСВОЕНИЯ ЛАКТОЗЫ МОЛОКА (4,8–5,0%): ПЕРМЕАЗА vs ФЕП-ФТС
+  </text>
+  <text x="480" y="339" text-anchor="middle" fill="#f4f4f4" font-size="11">
+    S. thermophilus и L. bulgaricus (пермеаза) сбраживают глюкозу и выбрасывают 1,2–2,5% галактозы • Lactococcus lactis (ФЕП-ФТС) сбраживает оба кольца
+  </text>
+</svg>

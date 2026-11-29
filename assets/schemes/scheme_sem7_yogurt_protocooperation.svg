@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 365" width="100%" height="auto" style="background:transparent; font-family:'IBM Plex Sans', -apple-system, sans-serif;">
+  <defs>
+    <marker id="arrow-y1" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#42be65"/>
+    </marker>
+    <marker id="arrow-y2" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#f1c21b"/>
+    </marker>
+  </defs>
+
+  <!-- Left Panel: Yogurt Protocooperation -->
+  <g transform="translate(15, 15)">
+    <rect x="0" y="0" width="485" height="335" rx="6" fill="#262626" stroke="#42be65" stroke-width="1.8"/>
+    <text x="16" y="26" fill="#42be65" font-size="13" font-weight="700">1. ПРОТОКООПЕРАЦИЯ В ЙОГУРТЕ (ГОСТ 31981-2013)</text>
+    <text x="16" y="45" fill="#f4f4f4" font-size="11">Симбиоз 1 : 1 при +40..+43 °C ускоряет сквашивание в 2–3 раза</text>
+
+    <!-- S. thermophilus box -->
+    <rect x="16" y="62" width="212" height="122" rx="5" fill="#161616" stroke="#42be65" stroke-width="1.4"/>
+    <text x="122" y="83" text-anchor="middle" fill="#42be65" font-size="11.5" font-weight="700">Streptococcus thermophilus</text>
+    <text x="122" y="100" text-anchor="middle" fill="#c6c6c6" font-size="10">(кокки в цепочках, опт. +39 °C)</text>
+    <text x="26" y="120" fill="#f4f4f4" font-size="10.2">• Лидирует в 1-й фазе</text>
+    <text x="26" y="135" fill="#f4f4f4" font-size="10.2">  (снижает pH 6,6 → 5,2)</text>
+    <text x="26" y="152" fill="#ff8389" font-size="10.2">• Слабый протеолиз (нет Prt)</text>
+    <text x="26" y="169" fill="#42be65" font-size="10.2" font-weight="600">• Синтез формиата, CO₂, B₉</text>
+
+    <!-- L. bulgaricus box -->
+    <rect x="257" y="62" width="212" height="122" rx="5" fill="#161616" stroke="#f1c21b" stroke-width="1.4"/>
+    <text x="363" y="83" text-anchor="middle" fill="#f1c21b" font-size="11.5" font-weight="700">L. delbrueckii bulgaricus</text>
+    <text x="363" y="100" text-anchor="middle" fill="#c6c6c6" font-size="10">(болгарская палочка, опт. +45 °C)</text>
+    <text x="267" y="120" fill="#f4f4f4" font-size="10.2">• Лидирует во 2-й фазе</text>
+    <text x="267" y="135" fill="#f4f4f4" font-size="10.2">  (доводит pH 5,2 → 4,2)</text>
+    <text x="267" y="152" fill="#f1c21b" font-size="10.2" font-weight="600">• Протеиназа стенки PrtB</text>
+    <text x="267" y="169" fill="#ff8389" font-size="10.2">• Нужен формиат для аденина</text>
+
+    <!-- Exchange arrows and labels -->
+    <line x1="228" y1="105" x2="255" y2="105" stroke="#42be65" stroke-width="2" marker-end="url(#arrow-y1)"/>
+    <line x1="257" y1="145" x2="230" y2="145" stroke="#f1c21b" stroke-width="2" marker-end="url(#arrow-y2)"/>
+
+    <rect x="16" y="196" width="453" height="60" rx="4" fill="#161616" stroke="#525252"/>
+    <text x="28" y="216" fill="#42be65" font-size="10.2" font-weight="700">От кокка к палочке (→):</text>
+    <text x="168" y="216" fill="#f4f4f4" font-size="10">Формиат (синтез пуринов ДНК), CO₂, пируват, фолат</text>
+    <text x="28" y="238" fill="#f1c21b" font-size="10.2" font-weight="700">От палочки к кокку (←):</text>
+    <text x="168" y="238" fill="#f4f4f4" font-size="10">Протеиназа PrtB режет казеин → пептиды, валин, глицин</text>
+
+    <rect x="16" y="266" width="453" height="54" rx="4" fill="#161616" stroke="#3ddbd9"/>
+    <text x="242" y="286" text-anchor="middle" fill="#3ddbd9" font-size="11" font-weight="700">АРОМАТ И ТЕКСТУРА КЛАССИЧЕСКОГО ЙОГУРТА:</text>
+    <text x="242" y="305" text-anchor="middle" fill="#f4f4f4" font-size="10">L-Треонин → Ацетальдегид (23–41 мг/кг, треонинальдолаза) + глицин • Синтез EPS</text>
+  </g>
+
+  <!-- Right Panel: Kefir Grain Architecture -->
+  <g transform="translate(515, 15)">
+    <rect x="0" y="0" width="430" height="335" rx="6" fill="#262626" stroke="#be95ff" stroke-width="1.8"/>
+    <text x="16" y="26" fill="#be95ff" font-size="13" font-weight="700">2. КЕФИРНЫЙ ГРИБОК (ГОСТ 31454-2012)</text>
+    <text x="16" y="45" fill="#f4f4f4" font-size="11">Смешанное молочнокислое и спиртовое брожение</text>
+
+    <rect x="16" y="62" width="398" height="62" rx="4" fill="#161616" stroke="#8a3ffc"/>
+    <text x="28" y="82" fill="#be95ff" font-size="11" font-weight="700">КАРКАС ЗЕРНА — ПОЛИСАХАРИД КЕФИРАН (24% сухой массы):</text>
+    <text x="28" y="100" fill="#f4f4f4" font-size="10.2">• Гетерополимер D-глюкозы и D-галактозы (1 : 1)</text>
+    <text x="28" y="115" fill="#c6c6c6" font-size="10.2">• Синтезируется капсульной палочкой Lactobacillus kefiranofaciens</text>
+
+    <rect x="16" y="134" width="398" height="114" rx="4" fill="#161616" stroke="#525252"/>
+    <text x="28" y="154" fill="#f1c21b" font-size="10.8" font-weight="700">ПРОСТРАНСТВЕННАЯ СТРАТИФИКАЦИЯ СИМБИОНТОВ:</text>
+    <text x="28" y="173" fill="#f4f4f4" font-size="9.8">• Снаружи зерна: L. kefiranofaciens и гетероферм. L. kefiri (газ CO₂)</text>
+    <text x="28" y="190" fill="#f4f4f4" font-size="9.8">• Внутри зерна: мезофильные Lactococcus lactis, Leuconostoc, Acetobacter</text>
+    <text x="28" y="207" fill="#3ddbd9" font-size="10" font-weight="600">• Дрожжи лактоза (+): Kluyveromyces marxianus (Candida kefyr)</text>
+    <text x="28" y="224" fill="#3ddbd9" font-size="10" font-weight="600">• Дрожжи лактоза (−): Saccharomyces unisporus, Kazachstania exigua</text>
+    <text x="28" y="240" fill="#c6c6c6" font-size="9.6">  (K. exigua съедает свободную галактозу без конкуренции с МКБ!)</text>
+
+    <rect x="16" y="258" width="398" height="62" rx="4" fill="#161616" stroke="#24a148"/>
+    <text x="215" y="278" text-anchor="middle" fill="#42be65" font-size="11" font-weight="700">ДВУХСТУПЕНЧАТЫЙ РЕЖИМ КЕФИРА:</text>
+    <text x="215" y="296" text-anchor="middle" fill="#f4f4f4" font-size="10.2">1) Сквашивание +20..+22 °C (8–12 ч): рост МКБ, коагуляция при pH 4,5</text>
+    <text x="215" y="311" text-anchor="middle" fill="#f4f4f4" font-size="10.2">2) Созревание +8..+14 °C (10–12 ч): рост дрожжей (≥ 10⁴ КОЕ/г, CO₂)</text>
+  </g>
+</svg>

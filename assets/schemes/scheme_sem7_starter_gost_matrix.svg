@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 365" width="100%" height="auto" style="background:transparent; font-family:'IBM Plex Sans', -apple-system, sans-serif;">
+  <!-- Column 1: Inversion of QMAFAnM -->
+  <g transform="translate(15, 15)">
+    <rect x="0" y="0" width="298" height="270" rx="6" fill="#262626" stroke="#42be65" stroke-width="1.8"/>
+    <text x="16" y="26" fill="#42be65" font-size="12.5" font-weight="700">1. ЗАКОН ИНВЕРСИИ КМАФАнМ</text>
+    <text x="16" y="45" fill="#f4f4f4" font-size="11">ТР ТС 033/2013 (Прил. 8) и ГОСТ 33951-2016</text>
+
+    <rect x="16" y="60" width="266" height="58" rx="4" fill="#161616" stroke="#525252"/>
+    <text x="28" y="80" fill="#c6c6c6" font-size="10.5" font-weight="700">Молоко пастеризованное (ГОСТ 31450):</text>
+    <text x="28" y="99" fill="#ff8389" font-size="10.5" font-weight="600">• Верхний предел: КМАФАнМ ≤ 1×10⁵ КОЕ/см³</text>
+
+    <rect x="16" y="128" width="266" height="126" rx="4" fill="#161616" stroke="#24a148"/>
+    <text x="28" y="148" fill="#42be65" font-size="10.5" font-weight="700">Живые кисломолочные продукты:</text>
+    <text x="28" y="166" fill="#f4f4f4" font-size="10.2">• КМАФАнМ НЕ НОРМИРУЕТСЯ!</text>
+    <text x="28" y="184" fill="#42be65" font-size="10.2" font-weight="700">• Нижний порог на конец срока годности:</text>
+    <text x="28" y="201" fill="#f4f4f4" font-size="10.2">  – Йогурт, кефир, сметана: МКБ ≥ 1×10⁷ КОЕ/г</text>
+    <text x="28" y="218" fill="#f4f4f4" font-size="10.2">  – Творог (ГОСТ 31453/34357): МКБ ≥ 1×10⁶</text>
+    <text x="28" y="235" fill="#3ddbd9" font-size="10.2" font-weight="600">  – Бифидобактерии в биопродуктах: ≥ 1×10⁶</text>
+  </g>
+
+  <!-- Column 2: The Yeast Paradox -->
+  <g transform="translate(331, 15)">
+    <rect x="0" y="0" width="298" height="270" rx="6" fill="#262626" stroke="#f1c21b" stroke-width="1.8"/>
+    <text x="16" y="26" fill="#f1c21b" font-size="12.5" font-weight="700">2. ПАРАДОКС НОРМИРОВАНИЯ ДРОЖЖЕЙ</text>
+    <text x="16" y="45" fill="#f4f4f4" font-size="11">Агент порчи vs обязательный симбионт</text>
+
+    <rect x="16" y="60" width="266" height="90" rx="4" fill="#161616" stroke="#da1e28"/>
+    <text x="28" y="80" fill="#ff8389" font-size="10.5" font-weight="700">Йогурт (ГОСТ 31981), Сметана, Творог:</text>
+    <text x="28" y="98" fill="#f4f4f4" font-size="10">• Дрожжи — опасные контаминанты порчи!</text>
+    <text x="28" y="116" fill="#ff8389" font-size="10.2" font-weight="700">• При сроке &gt; 72 ч: Дрожжи ≤ 50 КОЕ/г</text>
+    <text x="28" y="134" fill="#c6c6c6" font-size="9.5">  Плесени ≤ 50 (в твороге ≤ 72 ч: др. ≤ 100)</text>
+
+    <rect x="16" y="160" width="266" height="94" rx="4" fill="#161616" stroke="#f1c21b"/>
+    <text x="28" y="180" fill="#f1c21b" font-size="10.5" font-weight="700">Кефир (ГОСТ 31454-2012):</text>
+    <text x="28" y="198" fill="#f4f4f4" font-size="10">• Кефирные дрожжи — часть закваски грибка!</text>
+    <text x="28" y="216" fill="#42be65" font-size="10.2" font-weight="700">• На конец срока: Дрожжи ≥ 1×10⁴ КОЕ/г!</text>
+    <text x="28" y="234" fill="#c6c6c6" font-size="9.5">  (но плесени по-прежнему строго ≤ 50 КОЕ/г)</text>
+  </g>
+
+  <!-- Column 3: Starters, Probiotic BADs & Infant Curd -->
+  <g transform="translate(647, 15)">
+    <rect x="0" y="0" width="298" height="270" rx="6" fill="#262626" stroke="#be95ff" stroke-width="1.8"/>
+    <text x="16" y="26" fill="#be95ff" font-size="12.5" font-weight="700">3. ЗАКВАСКИ, БАД И ДЕТСКИЙ ТВОРОГ</text>
+    <text x="16" y="45" fill="#f4f4f4" font-size="10.5">Жесткие барьеры ТР ТС 021/2011 (Прил. 1, 2, 7)</text>
+
+    <rect x="16" y="60" width="266" height="90" rx="4" fill="#161616" stroke="#8a3ffc"/>
+    <text x="28" y="80" fill="#be95ff" font-size="10.2" font-weight="700">Производственные закваски и БАД:</text>
+    <text x="28" y="98" fill="#f4f4f4" font-size="9.7">• МКБ: ≥ 10⁸ (жидкие) и ≥ 10⁹–10¹⁰ (конц.)</text>
+    <text x="28" y="116" fill="#ff8389" font-size="9.7" font-weight="600">• Salmonella не доп.: 100 г (жидк. закв.),</text>
+    <text x="28" y="133" fill="#ff8389" font-size="9.7" font-weight="600">  50 г (жидк. БАД), 10 г (сухие закв./старты)</text>
+
+    <rect x="16" y="160" width="266" height="94" rx="4" fill="#161616" stroke="#3ddbd9"/>
+    <text x="28" y="180" fill="#3ddbd9" font-size="10.2" font-weight="700">Специальные запреты ТР ТС 021/2011:</text>
+    <text x="28" y="198" fill="#f4f4f4" font-size="9.6">• БГКП и S. aureus в жидк. закв.: не доп. в 10 г</text>
+    <text x="28" y="216" fill="#f1c21b" font-size="9.7" font-weight="600">• Творог для детей (Ст. 8): строго ≤ 150 °Т!</text>
+    <text x="28" y="234" fill="#ff8389" font-size="9.4">• Запрет в БАД (Прил. 7): Bacillus, Enterococcus</text>
+  </g>
+
+  <!-- Bottom strip: Metrology of GOST 33951 and GOST ISO 7218 -->
+  <rect x="15" y="298" width="930" height="54" rx="5" fill="#262626" stroke="#3ddbd9" stroke-width="1.3"/>
+  <text x="480" y="319" text-anchor="middle" fill="#3ddbd9" font-size="11.5" font-weight="700">
+    ЛАБОРАТОРНАЯ МЕТРОЛОГИЯ ПО ГОСТ 33951-2016 И П. 10.4.2 ГОСТ ISO 7218-2015:
+  </text>
+  <text x="480" y="339" text-anchor="middle" fill="#f4f4f4" font-size="11">
+    Бифидобактерии: среда Блаурокка высоким столбиком («гвоздики», Y/V-палочки) • Дрожжи и плесени: учет только чашек с 10–150 колониями (а не 10–300!)
+  </text>
+</svg>

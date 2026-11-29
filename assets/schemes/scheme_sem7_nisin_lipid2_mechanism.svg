@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 365" width="100%" height="auto" style="background:transparent; font-family:'IBM Plex Sans', -apple-system, sans-serif;">
+  <!-- Panel 1: Dual Mechanism of Nisin E234 -->
+  <g transform="translate(15, 15)">
+    <rect x="0" y="0" width="465" height="270" rx="6" fill="#262626" stroke="#42be65" stroke-width="1.8"/>
+    <text x="16" y="26" fill="#42be65" font-size="12.5" font-weight="700">1. ДВОЙНОЙ МЕХАНИЗМ ЛАНТИБИОТИКА НИЗИНА (E234)</text>
+    <text x="16" y="45" fill="#f4f4f4" font-size="11">Lactococcus lactis • Класс I • 34 аминокислоты (3,35 кДа, 5 колец Lan)</text>
+
+    <rect x="16" y="60" width="433" height="60" rx="4" fill="#161616" stroke="#24a148"/>
+    <text x="28" y="80" fill="#42be65" font-size="10.8" font-weight="700">ШАГ 1: ЗАХВАТ ЛИПИДА II («ДОК-СТАНЦИИ» КЛЕТОЧНОЙ СТЕНКИ)</text>
+    <text x="28" y="98" fill="#f4f4f4" font-size="9.8">• Кольца A и B низина связывают пирофосфат переносчика Липида II</text>
+    <text x="28" y="113" fill="#c6c6c6" font-size="9.8">• Мгновенно блокируется перенос пептидогликана и синтез стенки</text>
+
+    <rect x="16" y="128" width="433" height="60" rx="4" fill="#161616" stroke="#3ddbd9"/>
+    <text x="28" y="148" fill="#3ddbd9" font-size="10.8" font-weight="700">ШАГ 2: ГИБРИДНАЯ ПОРА (8 НИЗИН : 4 ЛИПИД II) И БЛОКАДА СПОР</text>
+    <text x="28" y="166" fill="#f4f4f4" font-size="9.8">• Перфорация мембраны (d ≈ 2 нм) → утечка K⁺, аминокислот и АТФ</text>
+    <text x="28" y="181" fill="#c6c6c6" font-size="9.8">• Дегидроаланин блокирует –SH группы прорастающих спор клостридий</text>
+
+    <rect x="16" y="196" width="433" height="58" rx="4" fill="#161616" stroke="#f1c21b"/>
+    <text x="28" y="215" fill="#f1c21b" font-size="10.5" font-weight="700">ПОЧЕМУ ГРАМОТРИЦАТЕЛЬНЫЕ УСТОЙЧИВЫ И КАК ЭТО ПРЕОДОЛЕТЬ?</text>
+    <text x="28" y="232" fill="#f4f4f4" font-size="9.8">• Наружная ЛПС-мембрана (сшитая Mg²⁺/Ca²⁺) не пускает низин к Липиду II</text>
+    <text x="28" y="247" fill="#42be65" font-size="9.8" font-weight="600">• Решение: Низин + хелатор ЭДТА (изымает Mg²⁺/Ca²⁺ и открывает доступ)</text>
+  </g>
+
+  <!-- Panel 2: Pediocin, Reuterin, LPS & Natamycin E235 -->
+  <g transform="translate(495, 15)">
+    <rect x="0" y="0" width="450" height="270" rx="6" fill="#262626" stroke="#be95ff" stroke-width="1.8"/>
+    <text x="16" y="26" fill="#be95ff" font-size="12.5" font-weight="700">2. ЭШЕЛОНЫ БИОКОНСЕРВАЦИИ И НАТАМИЦИН (E235)</text>
+    <text x="16" y="45" fill="#f4f4f4" font-size="11">Разделение мишеней между бактериями и грибами</text>
+
+    <rect x="16" y="60" width="418" height="60" rx="4" fill="#161616" stroke="#8a3ffc"/>
+    <text x="28" y="80" fill="#be95ff" font-size="10.8" font-weight="700">БАКТЕРИОЦИНЫ КЛАССА IIa (Педиоцин PA-1, Сакацин А)</text>
+    <text x="28" y="98" fill="#f4f4f4" font-size="9.7">• Продуценты: Pediococcus acidilactici, Latilactobacillus sakei (YGNGV)</text>
+    <text x="28" y="113" fill="#c6c6c6" font-size="9.7">• Мишень: маннозо-ФТС рецептор → гибель Listeria monocytogenes в салями</text>
+
+    <rect x="16" y="128" width="418" height="60" rx="4" fill="#161616" stroke="#0f62fe"/>
+    <text x="28" y="148" fill="#78a9ff" font-size="10.8" font-weight="700">ЛАКТОПЕРОКСИДАЗНАЯ СИСТЕМА (LPS), ДИАЦЕТИЛ И РЕУТЕРИН</text>
+    <text x="28" y="166" fill="#f4f4f4" font-size="9.7">• LPS молока: SCN⁻ + H₂O₂ (от МКБ) → гипотиоцианат OSCN⁻ (Pseudomonas)</text>
+    <text x="28" y="181" fill="#c6c6c6" font-size="9.7">• Диацетил блокирует аргинин-связывающий белок • Реутерин из глицерина</text>
+
+    <rect x="16" y="196" width="418" height="58" rx="4" fill="#161616" stroke="#ff8389"/>
+    <text x="28" y="215" fill="#ff8389" font-size="10.5" font-weight="700">НАТАМИЦИН / ПИМАРИЦИН (E235, Streptomyces natalensis)</text>
+    <text x="28" y="232" fill="#f4f4f4" font-size="9.8">• Мишень: стерин грибных мембран ЭРГОСТЕРИН (у бактерий его нет!)</text>
+    <text x="28" y="247" fill="#42be65" font-size="9.8" font-weight="600">• Убивает плесени и дрожжи на корке сыра, не угнетая закваску внутри</text>
+  </g>
+
+  <!-- Bottom strip: Weak organic acids Ion Trap -->
+  <rect x="15" y="298" width="930" height="54" rx="5" fill="#262626" stroke="#f1c21b" stroke-width="1.3"/>
+  <text x="480" y="319" text-anchor="middle" fill="#f1c21b" font-size="11.5" font-weight="700">
+    БАЗОВЫЙ БАРЬЕР — «ИОННАЯ ЛОВУШКА» СЛАБЫХ ОРГАНИЧЕСКИХ КИСЛОТ (E270, E260, E280):
+  </text>
+  <text x="480" y="339" text-anchor="middle" fill="#f4f4f4" font-size="11">
+    Недиссоциированная молекула R-COOH проходит сквозь мембрану и диссоциирует в цитоплазме (pH 7,0) → истощение АТФ • pKa: пропионат (4,87) &gt; ацетат (4,76) &gt; лактат (3,86)
+  </text>
+</svg>
