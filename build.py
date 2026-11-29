@@ -9,7 +9,9 @@
   python3 build.py --check  # Проверка синхронизации без перезаписи
 """
 
+import hashlib
 import os
+import re
 import sys
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -34,6 +36,37 @@ VIEWS_ORDER = [
     'shell_footer.html'
 ]
 
+def apply_cache_busting(html_text):
+    """Добавляет детерминированный ?v=<hash> к локальным CSS/JS и проверяет наличие ассетов."""
+    def version_local_asset(match):
+        prefix, rel_path, suffix = match.group(1), match.group(2), match.group(3)
+        full_path = os.path.join(BASE_DIR, rel_path)
+        if not os.path.exists(full_path):
+            print(f"ОШИБКА: Локальный ассет {rel_path} не найден!", file=sys.stderr)
+            sys.exit(1)
+        with open(full_path, 'rb') as af:
+            digest = hashlib.sha256(af.read()).hexdigest()[:8]
+        return f"{prefix}{rel_path}?v={digest}{suffix}"
+
+    html_text = re.sub(
+        r'(<link\s+rel="stylesheet"\s+href=")(css/[^"?]+\.css)(")',
+        version_local_asset,
+        html_text
+    )
+    html_text = re.sub(
+        r'(<script\s+src=")(js/[^"?]+\.js)(")',
+        version_local_asset,
+        html_text
+    )
+
+    for rel_asset in re.findall(r'href="(assets/presentations/[^"?#]+)"', html_text):
+        if not os.path.exists(os.path.join(BASE_DIR, rel_asset)):
+            print(f"ОШИБКА: Файл презентации {rel_asset} не найден!", file=sys.stderr)
+            sys.exit(1)
+
+    return html_text
+
+
 def build():
     check_mode = '--check' in sys.argv
 
@@ -51,7 +84,7 @@ def build():
             assembled_chunks.append(content)
             total_lines += content.count('\n')
 
-    assembled_html = "".join(assembled_chunks)
+    assembled_html = apply_cache_busting("".join(assembled_chunks))
 
     if check_mode:
         if not os.path.exists(OUTPUT_FILE):

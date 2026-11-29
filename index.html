@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="https://1.www.s81c.com/common/carbon/plex/mono.css">
   <link rel="stylesheet" href="https://unpkg.com/@carbon/styles@1.59.0/css/styles.css">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
-  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/main.css?v=6446ee0d">
 </head>
 <body>
 
@@ -48,17 +48,17 @@
               </li>
               <li class="cds--header__menu-divider" role="separator"></li>
               <li role="none">
-                <a href="#lectures" class="cds--header__menu-item-link" role="menuitem" data-nav="lectures" data-lecture="1">
+                <a href="#lecture1" class="cds--header__menu-item-link" role="menuitem" data-nav="lectures" data-lecture="1">
                   Лекция 1: Морфология и ультраструктура
                 </a>
               </li>
               <li role="none">
-                <a href="#lectures" class="cds--header__menu-item-link" role="menuitem" data-nav="lectures" data-lecture="2">
+                <a href="#lecture2" class="cds--header__menu-item-link" role="menuitem" data-nav="lectures" data-lecture="2">
                   Лекция 2: Биоразнообразие и классификация
                 </a>
               </li>
               <li role="none">
-                <a href="#lectures" class="cds--header__menu-item-link" role="menuitem" data-nav="lectures" data-lecture="3">
+                <a href="#lecture3" class="cds--header__menu-item-link" role="menuitem" data-nav="lectures" data-lecture="3">
                   Лекция 3: Физиология, барьеры и ЕАЭС
                 </a>
               </li>
@@ -229,7 +229,7 @@
               <span>Слайды (45)</span>
               <span>📑</span>
             </button>
-            <a href="assets/presentations/Lecture_01_Microbiology.pptx" download class="cds--btn cds--btn--sm cds--btn--ghost" title="Скачать PPTX">
+            <a href="assets/presentations/Lecture_01_Microbiology.pptx" download="Lecture_01_Microbiology.pptx" type="application/vnd.openxmlformats-officedocument.presentationml.presentation" class="cds--btn cds--btn--sm cds--btn--ghost" title="Скачать PPTX">
               <span>PPTX</span>
               <span>📥</span>
             </a>
@@ -254,7 +254,7 @@
               <span>Слайды (55)</span>
               <span>📑</span>
             </button>
-            <a href="assets/presentations/Lecture_02_Microbiology.pptx" download class="cds--btn cds--btn--sm cds--btn--ghost" title="Скачать PPTX">
+            <a href="assets/presentations/Lecture_02_Microbiology.pptx" download="Lecture_02_Microbiology.pptx" type="application/vnd.openxmlformats-officedocument.presentationml.presentation" class="cds--btn cds--btn--sm cds--btn--ghost" title="Скачать PPTX">
               <span>PPTX</span>
               <span>📥</span>
             </a>
@@ -279,7 +279,7 @@
               <span>Слайды (55)</span>
               <span>📑</span>
             </button>
-            <a href="assets/presentations/Lecture_03_Microbiology.pptx" download class="cds--btn cds--btn--sm cds--btn--ghost" title="Скачать PPTX">
+            <a href="assets/presentations/Lecture_03_Microbiology.pptx" download="Lecture_03_Microbiology.pptx" type="application/vnd.openxmlformats-officedocument.presentationml.presentation" class="cds--btn cds--btn--sm cds--btn--ghost" title="Скачать PPTX">
               <span>PPTX</span>
               <span>📥</span>
             </a>
@@ -666,13 +666,13 @@
   <main id="view-lectures" class="cds--grid" style="display: none;">
     <!-- Переключатель лекций (IBM Carbon Content Switcher / Tabs) -->
     <div class="cds--tabs" role="tablist" style="margin-bottom: 1.5rem;">
-      <button type="button" class="cds--tab cds--tab--selected" id="btn-select-lecture-1" data-lecture-switch="1" role="tab">
+      <button type="button" class="cds--tab cds--tab--selected" id="btn-select-lecture-1" data-lecture-switch="1" role="tab" aria-selected="true">
         Лекция 1: Морфология и ультраструктура (45 слайдов)
       </button>
-      <button type="button" class="cds--tab" id="btn-select-lecture-2" data-lecture-switch="2" role="tab">
+      <button type="button" class="cds--tab" id="btn-select-lecture-2" data-lecture-switch="2" role="tab" aria-selected="false">
         Лекция 2: Биоразнообразие и систематика (55 слайдов)
       </button>
-      <button type="button" class="cds--tab" id="btn-select-lecture-3" data-lecture-switch="3" role="tab">
+      <button type="button" class="cds--tab" id="btn-select-lecture-3" data-lecture-switch="3" role="tab" aria-selected="false">
         Лекция 3: Физиология, барьеры и ЕАЭС (55 слайдов)
       </button>
     </div>
@@ -689,7 +689,7 @@
         </div>
       </div>
       <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
-        <a href="assets/presentations/Lecture_01_Microbiology.pptx" download class="cds--btn cds--btn--primary">
+        <a href="assets/presentations/Lecture_01_Microbiology.pptx" download="Lecture_01_Microbiology.pptx" type="application/vnd.openxmlformats-officedocument.presentationml.presentation" class="cds--btn cds--btn--primary">
           <span>Скачать презентацию (PPTX, 9.3 МБ)</span>
           <span>📥</span>
         </a>
@@ -712,7 +712,7 @@
         </div>
       </div>
       <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
-        <a href="assets/presentations/Lecture_02_Microbiology.pptx" download class="cds--btn cds--btn--primary">
+        <a href="assets/presentations/Lecture_02_Microbiology.pptx" download="Lecture_02_Microbiology.pptx" type="application/vnd.openxmlformats-officedocument.presentationml.presentation" class="cds--btn cds--btn--primary">
           <span>Скачать презентацию Лекции 2 (PPTX, 8.8 МБ)</span>
           <span>📥</span>
         </a>
@@ -735,7 +735,7 @@
         </div>
       </div>
       <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
-        <a href="assets/presentations/Lecture_03_Microbiology.pptx" download class="cds--btn cds--btn--primary">
+        <a href="assets/presentations/Lecture_03_Microbiology.pptx" download="Lecture_03_Microbiology.pptx" type="application/vnd.openxmlformats-officedocument.presentationml.presentation" class="cds--btn cds--btn--primary">
           <span>Скачать презентацию Лекции 3 (PPTX, 5.6 МБ)</span>
           <span>📥</span>
         </a>
@@ -10533,21 +10533,21 @@
   <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
 
-  <script src="js/config.js"></script>
-  <script src="js/lecture1-slides.js"></script>
-  <script src="js/lecture2-slides.js"></script>
-  <script src="js/lecture3-slides.js"></script>
-  <script src="js/slides-player.js"></script>
-  <script src="js/task-bank.js"></script>
-  <script src="js/task-bank-sem0.js"></script>
-  <script src="js/gdrive-sync.js"></script>
-  <script src="js/calculators.js"></script>
-  <script src="js/calculators-sem0.js"></script>
-  <script src="js/calculators-sem2.js"></script>
-  <script src="js/task-bank-sem2.js"></script>
-  <script src="js/calculators-sem3.js"></script>
-  <script src="js/task-bank-sem3.js"></script>
-  <script src="js/test-session.js"></script>
-  <script src="js/app.js"></script>
+  <script src="js/config.js?v=010b15aa"></script>
+  <script src="js/lecture1-slides.js?v=6a0917b5"></script>
+  <script src="js/lecture2-slides.js?v=f949d8fe"></script>
+  <script src="js/lecture3-slides.js?v=90a11e54"></script>
+  <script src="js/slides-player.js?v=cecc7103"></script>
+  <script src="js/task-bank.js?v=3dee862c"></script>
+  <script src="js/task-bank-sem0.js?v=56c5d1df"></script>
+  <script src="js/gdrive-sync.js?v=a36cff2c"></script>
+  <script src="js/calculators.js?v=eae5c246"></script>
+  <script src="js/calculators-sem0.js?v=5d027ae1"></script>
+  <script src="js/calculators-sem2.js?v=abd49b36"></script>
+  <script src="js/task-bank-sem2.js?v=f0b038b3"></script>
+  <script src="js/calculators-sem3.js?v=1e213696"></script>
+  <script src="js/task-bank-sem3.js?v=96ea6f0b"></script>
+  <script src="js/test-session.js?v=2c0f76cf"></script>
+  <script src="js/app.js?v=aff55740"></script>
 </body>
 </html>

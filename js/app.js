@@ -73,12 +73,15 @@ const App = {
         e.preventDefault();
         const targetView = navLink.getAttribute('data-nav');
         const lectureNum = navLink.getAttribute('data-lecture');
+        const nextHash = (targetView === 'lectures' && lectureNum) ? `lecture${lectureNum}` : targetView;
         this.closeAllSubmenus();
         this.switchView(targetView);
         if (targetView === 'lectures' && lectureNum && typeof SlidesPlayer !== 'undefined') {
           SlidesPlayer.switchLecture(parseInt(lectureNum, 10));
         }
-        window.location.hash = targetView;
+        if (window.location.hash !== `#${nextHash}`) {
+          window.location.hash = nextHash;
+        }
         return;
       }
 
@@ -110,12 +113,15 @@ const App = {
         const view = targetGoTo.getAttribute('data-go-to');
         const testTopic = targetGoTo.getAttribute('data-test-topic');
         const lectureNum = targetGoTo.getAttribute('data-lecture');
+        const nextHash = (view === 'lectures' && lectureNum) ? `lecture${lectureNum}` : view;
         this.closeAllSubmenus();
         this.switchView(view);
         if (view === 'lectures' && lectureNum && typeof SlidesPlayer !== 'undefined') {
           SlidesPlayer.switchLecture(parseInt(lectureNum, 10));
         }
-        window.location.hash = view;
+        if (window.location.hash !== `#${nextHash}`) {
+          window.location.hash = nextHash;
+        }
 
         if (view === 'test' && testTopic) {
           const select = document.getElementById('student-test-topic');
@@ -158,10 +164,11 @@ const App = {
       return;
     }
 
-    if (rawHash === 'lecture1' || rawHash === 'lecture2' || rawHash === 'lecture3') {
-      const lNum = parseInt(rawHash.replace('lecture', ''), 10);
+    const lectureMatch = rawHash.match(/^lecture([1-3])$/);
+    if (lectureMatch) {
+      const lNum = parseInt(lectureMatch[1], 10);
       this.switchView('lectures');
-      if (typeof SlidesPlayer !== 'undefined') {
+      if (typeof SlidesPlayer !== 'undefined' && SlidesPlayer.currentLecture !== lNum) {
         SlidesPlayer.switchLecture(lNum);
       }
       return;
@@ -290,6 +297,7 @@ const App = {
       tabs.forEach(tab => {
         tab.addEventListener('click', () => {
           const targetId = tab.getAttribute('data-tab-target');
+          if (!targetId) return;
           const parentView = tab.closest('main') || document;
           const panels = parentView.querySelectorAll('.cds--tab-panel');
 

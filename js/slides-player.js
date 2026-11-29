@@ -21,8 +21,14 @@ const SlidesPlayer = {
 
     this.initControls();
     this.initKeyboard();
-    this.populateModuleSelector();
-    this.renderSlide(this.currentIndex);
+
+    const hashMatch = window.location.hash.match(/^#lecture([1-3])$/);
+    if (hashMatch) {
+      this.switchLecture(parseInt(hashMatch[1], 10));
+    } else {
+      this.populateModuleSelector();
+      this.renderSlide(this.currentIndex);
+    }
   },
 
   switchLecture(lectureNum) {
@@ -43,13 +49,22 @@ const SlidesPlayer = {
     [1, 2, 3].forEach(n => {
       const btn = document.getElementById(`btn-select-lecture-${n}`);
       const hdr = document.getElementById(`lecture-header-${n}`);
-      if (btn) btn.classList.toggle('cds--tab--selected', this.currentLecture === n);
-      if (hdr) hdr.style.display = this.currentLecture === n ? 'flex' : 'none';
+      const isSelected = this.currentLecture === n;
+      if (btn) {
+        btn.classList.toggle('cds--tab--selected', isSelected);
+        btn.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+      }
+      if (hdr) hdr.style.display = isSelected ? 'flex' : 'none';
     });
 
     const guideSection = document.getElementById('lecture3-textbook-section');
     if (guideSection && this.currentLecture !== 3) {
       guideSection.style.display = 'none';
+    }
+
+    const lecturesView = document.getElementById('view-lectures');
+    if (lecturesView && lecturesView.style.display !== 'none' && typeof history !== 'undefined' && history.replaceState) {
+      history.replaceState(null, '', `#lecture${this.currentLecture}`);
     }
 
     this.populateModuleSelector();
