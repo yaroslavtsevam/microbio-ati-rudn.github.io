@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 412" width="100%" height="auto" style="background:transparent; font-family:'IBM Plex Sans', -apple-system, sans-serif;">
+  <text x="15" y="24" fill="#0f62fe" font-size="13" font-weight="700">ЭКОФИЗИОЛОГИЯ ПРОДУЦЕНТОВ, МОЛЕКУЛЯРНЫЕ МИШЕНИ И ТЕРМОСТАБИЛЬНОСТЬ МИКОТОКСИНОВ</text>
+
+  <!-- Card 1: Aflatoxins B1 / M1 -->
+  <g transform="translate(15, 42)">
+    <rect x="0" y="0" width="222" height="305" rx="6" fill="#262626" stroke="#ff8389" stroke-width="1.8"/>
+    <text x="14" y="24" fill="#ff8389" font-size="12" font-weight="700">1. АФЛАТОКСИНЫ B₁ / M₁</text>
+    <text x="14" y="42" fill="#f4f4f4" font-size="10.5" font-weight="600">Aspergillus flavus, A. parasiticus</text>
+    <text x="14" y="63" fill="#c6c6c6" font-size="9.8">• Экология: T = 25–37 °C; a_w ≥ 0,80</text>
+    <text x="14" y="78" fill="#c6c6c6" font-size="9.8">• Группа 1 МАИР (канцероген)</text>
+    <text x="14" y="96" fill="#f1c21b" font-size="9.8" font-weight="600">Механизм токсичности:</text>
+    <text x="14" y="112" fill="#c6c6c6" font-size="9.8">• CYP450 → AFB₁-8,9-эпоксид</text>
+    <text x="14" y="127" fill="#c6c6c6" font-size="9.8">• Аддукт к N7 гуанина ДНК</text>
+    <text x="14" y="142" fill="#c6c6c6" font-size="9.8">• Мутация TP53 (кодон 249)</text>
+    <text x="14" y="162" fill="#78a9ff" font-size="9.8" font-weight="600">Биотрансформация в молоко:</text>
+    <text x="14" y="177" fill="#c6c6c6" font-size="9.8">• 1–6% AFB₁ корма → AFM₁ (4-OH)</text>
+    <text x="14" y="192" fill="#c6c6c6" font-size="9.8">• Связан с казеином (+4× в сыре)</text>
+
+    <rect x="12" y="208" width="198" height="84" rx="4" fill="#161616" stroke="#fa4d56"/>
+    <text x="111" y="227" text-anchor="middle" fill="#ff8389" font-size="10.2" font-weight="700">ТЕРМОУСТОЙЧИВОСТЬ И ПДУ</text>
+    <text x="111" y="246" text-anchor="middle" fill="#f4f4f4" font-family="'IBM Plex Mono', monospace" font-size="10.5" font-weight="700">T_разл = +268...+306 °C</text>
+    <text x="111" y="264" text-anchor="middle" fill="#c6c6c6" font-size="9.3">Пастеризация +85°C / UHT = 0% потерь</text>
+    <text x="111" y="280" text-anchor="middle" fill="#f1c21b" font-size="9.2">AFM₁: 0,0005 ЕАЭС | 0,00005 ЕС мг/кг</text>
+  </g>
+
+  <!-- Card 2: Ochratoxin A -->
+  <g transform="translate(251, 42)">
+    <rect x="0" y="0" width="222" height="305" rx="6" fill="#262626" stroke="#be95ff" stroke-width="1.8"/>
+    <text x="14" y="24" fill="#be95ff" font-size="12" font-weight="700">2. ОХРАТОКСИН А (OTA)</text>
+    <text x="14" y="42" fill="#f4f4f4" font-size="10.5" font-weight="600">P. verrucosum, A. ochraceus</text>
+    <text x="14" y="63" fill="#c6c6c6" font-size="9.8">• Экология: хранение 12–28 °C</text>
+    <text x="14" y="78" fill="#c6c6c6" font-size="9.8">• Группа 2B МАИР (нефротоксин)</text>
+    <text x="14" y="96" fill="#f1c21b" font-size="9.8" font-weight="600">Механизм токсичности:</text>
+    <text x="14" y="112" fill="#c6c6c6" font-size="9.8">• Изокумарин + L-фенилаланин</text>
+    <text x="14" y="127" fill="#c6c6c6" font-size="9.8">• Ингибирует Phe-тРНК-синтетазу</text>
+    <text x="14" y="142" fill="#c6c6c6" font-size="9.8">• ПОЛ в канальцах почек</text>
+    <text x="14" y="162" fill="#78a9ff" font-size="9.8" font-weight="600">Токсикокинетика:</text>
+    <text x="14" y="177" fill="#c6c6c6" font-size="9.8">• Связь 99% с альбумином плазмы</text>
+    <text x="14" y="192" fill="#c6c6c6" font-size="9.8">• T₁/₂ у человека ~35 суток</text>
+
+    <rect x="12" y="208" width="198" height="84" rx="4" fill="#161616" stroke="#8a3ffc"/>
+    <text x="111" y="227" text-anchor="middle" fill="#be95ff" font-size="10.2" font-weight="700">ТЕРМОУСТОЙЧИВОСТЬ И ПДУ</text>
+    <text x="111" y="246" text-anchor="middle" fill="#f4f4f4" font-family="'IBM Plex Mono', monospace" font-size="10.5" font-weight="700">Выпечка, варка: стабилен</text>
+    <text x="111" y="264" text-anchor="middle" fill="#c6c6c6" font-size="9.3">Частичный распад &gt; +200 °C</text>
+    <text x="111" y="280" text-anchor="middle" fill="#f1c21b" font-size="9.2">Зерно/мука: 0,005 мг/кг (ЕАЭС/ЕС)</text>
+  </g>
+
+  <!-- Card 3: Fusarium Trichothecenes & ZEA -->
+  <g transform="translate(487, 42)">
+    <rect x="0" y="0" width="222" height="305" rx="6" fill="#262626" stroke="#f1c21b" stroke-width="1.8"/>
+    <text x="14" y="24" fill="#f1c21b" font-size="12" font-weight="700">3. ДОН, Т-2 И ЗЕАРАЛЕНОН</text>
+    <text x="14" y="42" fill="#f4f4f4" font-size="10.2" font-weight="600">Fusarium graminearum, F. sporo.</text>
+    <text x="14" y="63" fill="#c6c6c6" font-size="9.8">• «Полевые грибы» (на корню)</text>
+    <text x="14" y="78" fill="#c6c6c6" font-size="9.8">• Влажность a_w ≥ 0,90; дожди</text>
+    <text x="14" y="96" fill="#f1c21b" font-size="9.8" font-weight="600">Механизм токсичности:</text>
+    <text x="14" y="112" fill="#c6c6c6" font-size="9.6">• ДОН / Т-2 (12,13-эпоксицикл):</text>
+    <text x="14" y="127" fill="#c6c6c6" font-size="9.6">  блок 60S рибосом (трансляция)</text>
+    <text x="14" y="142" fill="#c6c6c6" font-size="9.6">• Т-2 в 10× токсичнее ДОН (АТА)</text>
+    <text x="14" y="162" fill="#78a9ff" font-size="9.8" font-weight="600">Зеараленон (ZEA) и маски:</text>
+    <text x="14" y="177" fill="#c6c6c6" font-size="9.8">• Микоэстроген (ERα / ERβ)</text>
+    <text x="14" y="192" fill="#c6c6c6" font-size="9.8">• ДОН-3-гликозид скрыт в тесте</text>
+
+    <rect x="12" y="208" width="198" height="84" rx="4" fill="#161616" stroke="#f1c21b"/>
+    <text x="111" y="227" text-anchor="middle" fill="#f1c21b" font-size="10.2" font-weight="700">ТЕРМОУСТОЙЧИВОСТЬ И ПДУ</text>
+    <text x="111" y="246" text-anchor="middle" fill="#f4f4f4" font-family="'IBM Plex Mono', monospace" font-size="10.5" font-weight="700">Помол: конц. в отрубях</text>
+    <text x="111" y="264" text-anchor="middle" fill="#c6c6c6" font-size="9.3">Выпечка +210 °C: ДОН стабилен</text>
+    <text x="111" y="280" text-anchor="middle" fill="#f1c21b" font-size="9.2">Пшеница: ДОН 0,7 | Т-2 0,1 | ZEA 1,0</text>
+  </g>
+
+  <!-- Card 4: Patulin -->
+  <g transform="translate(723, 42)">
+    <rect x="0" y="0" width="222" height="305" rx="6" fill="#262626" stroke="#42be65" stroke-width="1.8"/>
+    <text x="14" y="24" fill="#42be65" font-size="12" font-weight="700">4. ПАТУЛИН (PAT)</text>
+    <text x="14" y="42" fill="#f4f4f4" font-size="10.2" font-weight="600">Penicillium expansum (гниль)</text>
+    <text x="14" y="63" fill="#c6c6c6" font-size="9.8">• Психротроф: растет 0...+4 °C</text>
+    <text x="14" y="78" fill="#c6c6c6" font-size="9.8">• Холодильное хранение яблок</text>
+    <text x="14" y="96" fill="#f1c21b" font-size="9.8" font-weight="600">Механизм токсичности:</text>
+    <text x="14" y="112" fill="#c6c6c6" font-size="9.8">• Реакция Михаэля с -SH групп.</text>
+    <text x="14" y="127" fill="#c6c6c6" font-size="9.8">• Истощение глутатиона (GSH)</text>
+    <text x="14" y="142" fill="#c6c6c6" font-size="9.8">• Блок Na⁺/K⁺-АТФазы клеток</text>
+    <text x="14" y="162" fill="#78a9ff" font-size="9.8" font-weight="600">Закон рН и технологический сбой:</text>
+    <text x="14" y="177" fill="#c6c6c6" font-size="9.8">• При pH 3,3–3,8 сока +85 °C</text>
+    <text x="14" y="192" fill="#c6c6c6" font-size="9.8">  убивает плесень, НЕ патулин!</text>
+
+    <rect x="12" y="208" width="198" height="84" rx="4" fill="#161616" stroke="#42be65"/>
+    <text x="111" y="227" text-anchor="middle" fill="#42be65" font-size="10.2" font-weight="700">ТЕРМОУСТОЙЧИВОСТЬ И ПДУ</text>
+    <text x="111" y="246" text-anchor="middle" fill="#f4f4f4" font-family="'IBM Plex Mono', monospace" font-size="10.5" font-weight="700">Стабилен при pH &lt; 4,5</text>
+    <text x="111" y="264" text-anchor="middle" fill="#c6c6c6" font-size="9.3">Единств. барьер: инспекция/мойка</text>
+    <text x="111" y="280" text-anchor="middle" fill="#f1c21b" font-size="9.2">Соки: 0,05 | Детские: 0,02 (ЕС 0,01)</text>
+  </g>
+
+  <!-- Bottom rule bar -->
+  <rect x="15" y="358" width="930" height="42" rx="4" fill="#161616" stroke="#0f62fe"/>
+  <text x="480" y="375" text-anchor="middle" fill="#f4f4f4" font-size="10.2" font-weight="600">ПРАВИЛО ХАССП № 1: Пастеризация и варка (+72...+138 °C) убивают плесени, но не разрушают термостабильные</text>
+  <text x="480" y="391" text-anchor="middle" fill="#78a9ff" font-size="10.0" font-weight="600">микотоксины — барьер ставится ДО смешивания; разбавление загрязненного сырья запрещено ТР ТС 021/2011.</text>
+</svg>

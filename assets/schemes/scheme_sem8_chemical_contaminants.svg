@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 415" width="100%" height="auto" style="background:transparent; font-family:'IBM Plex Sans', -apple-system, sans-serif;">
+  <text x="15" y="24" fill="#0f62fe" font-size="13" font-weight="700">САНИТАРНО-ХИМИЧЕСКИЙ АУДИТ СЫРЬЯ: ЧЕТЫРЕ УЗЛА КОНТРОЛЯ БЕЗОПАСНОСТИ</text>
+
+  <!-- Box 1: Histamine -->
+  <g transform="translate(15, 42)">
+    <rect x="0" y="0" width="458" height="168" rx="6" fill="#262626" stroke="#ff8389" stroke-width="1.6"/>
+    <text x="14" y="23" fill="#ff8389" font-size="11" font-weight="700">1. БИОГЕННЫЕ АМИНЫ И «КРИО-ТЕРМОПАРАДОКС» ГИСТАМИНА</text>
+    <text x="14" y="42" fill="#f4f4f4" font-size="9.5">L-гистидин (тунец, скумбрия) —[Декарбоксилаза]→ Гистамин + CO₂</text>
+    <text x="14" y="59" fill="#c6c6c6" font-size="9.3">• Продуценты: Morganella morganii (мезофил &gt; +7 °C) и психрофил</text>
+    <text x="14" y="74" fill="#c6c6c6" font-size="9.3">  Photobacterium phosphoreum (рост в тунце при +2...+4 °C без гнили!)</text>
+    <rect x="12" y="88" width="434" height="66" rx="4" fill="#161616" stroke="#fa4d56"/>
+    <text x="22" y="106" fill="#f1c21b" font-size="9.4" font-weight="700">Парадокс стерилизации: автоклав +121 °C убивает клетки бактерий,</text>
+    <text x="22" y="121" fill="#f1c21b" font-size="9.4" font-weight="700">но сам гистамин термостабилен и выдерживает нагрев до +200 °C.</text>
+    <text x="22" y="141" fill="#c6c6c6" font-size="9.2">ПДУ ТР ТС 040/2016 и 021/2011: ≤ 100 мг/кг | Скомбротоксикоз: &gt; 200–500 мг/кг</text>
+  </g>
+
+  <!-- Box 2: Lipid Oxidation -->
+  <g transform="translate(487, 42)">
+    <rect x="0" y="0" width="458" height="168" rx="6" fill="#262626" stroke="#f1c21b" stroke-width="1.6"/>
+    <text x="14" y="23" fill="#f1c21b" font-size="11" font-weight="700">2. СТАДИЙНОСТЬ ПОРЧИ ЖИРОВ И ОТМЕНА ГОСТ Р 51487-99</text>
+    <text x="14" y="42" fill="#f4f4f4" font-size="9.5">R• + O₂ → Гидропероксиды (ПЧ) → Альдегиды, кетоны, МДА (АЧ, ТБЧ)</text>
+    <text x="14" y="59" fill="#c6c6c6" font-size="9.3">• Ловушка «низкого ПЧ»: при глубоком окислении ROOH распадаются и ПЧ</text>
+    <text x="14" y="74" fill="#c6c6c6" font-size="9.3">  падает, а p-АЧ и ТБЧ резко растут ⇒ контроль по TOTOX = 2·ПЧ + АЧ.</text>
+    <rect x="12" y="88" width="434" height="66" rx="4" fill="#161616" stroke="#f1c21b"/>
+    <text x="22" y="106" fill="#42be65" font-size="9.4" font-weight="700">Регуляторное обновление (с 01.09.2025): ГОСТ Р 51487-99 отменен!</text>
+    <text x="22" y="121" fill="#f4f4f4" font-size="9.3">Действующий арбитраж: ГОСТ 26593-85 (в мэкв активного О/кг).</text>
+    <text x="22" y="141" fill="#c6c6c6" font-size="9.2">Пересчет: 1 ммоль O₂/кг (ТР ТС 024/2011) = 2 мэкв О/кг (ПЧ ≤ 10 мэкв/кг)</text>
+  </g>
+
+  <!-- Box 3: Process Contaminants -->
+  <g transform="translate(15, 224)">
+    <rect x="0" y="0" width="458" height="176" rx="6" fill="#262626" stroke="#be95ff" stroke-width="1.6"/>
+    <text x="14" y="23" fill="#be95ff" font-size="11" font-weight="700">3. ТЕХНОЛОГИЧЕСКИЕ (ПРОЦЕССНЫЕ) КОНТАМИНАНТЫ</text>
+    <text x="14" y="43" fill="#f4f4f4" font-size="9.3">• <tspan font-weight="700" fill="#ff8389">N-нитрозамины:</tspan> NO₂⁻ + амины (&gt;130 °C); НДМА+НДЭА ≤ 0,002–0,004 мг/кг.</text>
+    <text x="14" y="61" fill="#f4f4f4" font-size="9.3">• <tspan font-weight="700" fill="#f1c21b">Бенз(а)пирен (ПАУ):</tspan> пиролиз при 400–800 °C; ПДУ копч. 0,001–0,005 мг/кг.</text>
+    <text x="14" y="79" fill="#f4f4f4" font-size="9.3">• <tspan font-weight="700" fill="#78a9ff">Акриламид (Майяр &gt;120 °C):</tspan> L-аспарагин + сахара (чипсы, кофе; ЕС 2017/2158).</text>
+    <text x="14" y="97" fill="#f4f4f4" font-size="9.3">• <tspan font-weight="700" fill="#42be65">3-МХПД и глицидиловые эфиры:</tspan> рафинация масел &gt; 230 °C; ГЭ ≤ 1,0 мг/кг.</text>
+    <rect x="12" y="114" width="434" height="48" rx="4" fill="#161616" stroke="#8a3ffc"/>
+    <text x="22" y="134" fill="#c6c6c6" font-size="9.3">Инженерные барьеры: холодное копчение (&lt; 30 °C), аскорбат/эриторбат Na,</text>
+    <text x="22" y="149" fill="#c6c6c6" font-size="9.3">снижение редуцирующих сахаров (вымачивание), вакуумная дезодорация.</text>
+  </g>
+
+  <!-- Box 4: Heavy Metals & Veterinary Antibiotics -->
+  <g transform="translate(487, 224)">
+    <rect x="0" y="0" width="458" height="176" rx="6" fill="#262626" stroke="#42be65" stroke-width="1.6"/>
+    <text x="14" y="23" fill="#42be65" font-size="11" font-weight="700">4. ТЯЖЕЛЫЕ МЕТАЛЛЫ И ВЕТЕРИНАРНЫЕ ПРЕПАРАТЫ</text>
+    <text x="14" y="43" fill="#f4f4f4" font-size="9.3">• <tspan font-weight="700">Тяжелые металлы (Прил. 3):</tspan> Pb (молоко 0,1 / мясо 0,5), Cd (почки 1,0),</text>
+    <text x="14" y="59" fill="#c6c6c6" font-size="9.3">  Hg (тунец 1,0 мг/кг), As (контроль неорг. As в рисе и водорослях).</text>
+    <text x="14" y="79" fill="#f4f4f4" font-size="9.3">• <tspan font-weight="700" fill="#ff8389">Антибиотики (Прил. 5¹ ТР ТС 021/2011 с 10.07.2024):</tspan> 75 ветпрепаратов.</text>
+    <text x="14" y="95" fill="#c6c6c6" font-size="9.3">  Пенициллин в молоке ≤ 0,004 мг/кг (4 мкг/кг); хлорамфеникол ЗАПРЕЩЕН.</text>
+    <rect x="12" y="114" width="434" height="48" rx="4" fill="#161616" stroke="#24a148"/>
+    <text x="22" y="134" fill="#f1c21b" font-size="9.3" font-weight="600">Технологический риск: β-лактамы (4 мкг/кг) подавляют стартерную МКБ,</text>
+    <text x="22" y="149" fill="#c6c6c6" font-size="9.3">останавливая сквашивание (риск роста S. aureus) и вызывая аллергию.</text>
+  </g>
+</svg>

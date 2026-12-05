@@ -31,6 +31,7 @@ VIEWS_ORDER = [
     'view-seminar5.html',
     'view-seminar6.html',
     'view-seminar7.html',
+    'view-seminar8.html',
     'view-colloquium1.html',
     'view-test.html',
     'shell_footer.html'

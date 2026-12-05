@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 350" width="100%" height="auto" style="background:transparent; font-family:'IBM Plex Sans', -apple-system, sans-serif;">
+  <text x="15" y="24" fill="#0f62fe" font-size="13" font-weight="700">МЕТРОЛОГИЯ ОТБОРА ПРОБ ПО УИТАКЕРУ И РЕГЛАМЕНТУ ЕС 2023/2782 (ПЯТНИСТОЕ ЗАГРЯЗНЕНИЕ 1 : 10 000)</text>
+
+  <!-- Step 1: Heterogeneous Lot -->
+  <g transform="translate(15, 44)">
+    <rect x="0" y="0" width="210" height="235" rx="6" fill="#262626" stroke="#ff8389" stroke-width="1.6"/>
+    <text x="105" y="24" text-anchor="middle" fill="#ff8389" font-size="11.5" font-weight="700">1. ПАРТИЯ СЫРЬЯ (100 т)</text>
+    <text x="105" y="42" text-anchor="middle" fill="#c6c6c6" font-size="9.8">Зерно / арахис / сухофрукты</text>
+    <rect x="20" y="56" width="170" height="82" rx="4" fill="#161616" stroke="#525252"/>
+    <circle cx="42" cy="75" r="3" fill="#6f6f6f"/><circle cx="65" cy="72" r="3" fill="#6f6f6f"/><circle cx="92" cy="80" r="3" fill="#6f6f6f"/>
+    <circle cx="118" cy="70" r="3" fill="#6f6f6f"/><circle cx="148" cy="76" r="3" fill="#6f6f6f"/><circle cx="170" cy="84" r="3" fill="#6f6f6f"/>
+    <circle cx="38" cy="98" r="3" fill="#6f6f6f"/><circle cx="72" cy="105" r="3" fill="#6f6f6f"/>
+    <circle cx="105" cy="96" r="6" fill="#fa4d56"/><circle cx="115" cy="103" r="5" fill="#ff8389"/>
+    <circle cx="138" cy="102" r="3" fill="#6f6f6f"/><circle cx="164" cy="112" r="3" fill="#6f6f6f"/>
+    <circle cx="48" cy="122" r="3" fill="#6f6f6f"/><circle cx="86" cy="124" r="3" fill="#6f6f6f"/><circle cx="145" cy="124" r="3" fill="#6f6f6f"/>
+    <text x="105" y="158" text-anchor="middle" fill="#f4f4f4" font-size="10" font-weight="600">Экстремальный кластер:</text>
+    <text x="105" y="174" text-anchor="middle" fill="#ff8389" font-size="9.8">1 очаг на 10 000 зерен</text>
+    <text x="105" y="190" text-anchor="middle" fill="#c6c6c6" font-size="9.8">(до 500 000 мкг/кг в очаге)</text>
+    <rect x="14" y="200" width="182" height="24" rx="3" fill="#161616" stroke="#fa4d56"/>
+    <text x="105" y="216" text-anchor="middle" fill="#ff8389" font-family="'IBM Plex Mono', monospace" font-size="10.5" font-weight="700">Дисперсия S²_отб = 88,1%</text>
+  </g>
+
+  <path d="M 229 160 L 249 160" stroke="#78a9ff" stroke-width="2" fill="none"/>
+  <polygon points="249,155 258,160 249,165" fill="#78a9ff"/>
+
+  <!-- Step 2: Incremental Sampling -->
+  <g transform="translate(260, 44)">
+    <rect x="0" y="0" width="215" height="235" rx="6" fill="#262626" stroke="#f1c21b" stroke-width="1.6"/>
+    <text x="107" y="24" text-anchor="middle" fill="#f1c21b" font-size="11.5" font-weight="700">2. ТОЧЕЧНЫЕ ПРОБЫ</text>
+    <text x="107" y="42" text-anchor="middle" fill="#c6c6c6" font-size="9.8">ГОСТ 31653 / ЕС 2023/2782</text>
+    <text x="14" y="68" fill="#f4f4f4" font-size="10">• 100 точечных выемок по ~100 г</text>
+    <text x="14" y="84" fill="#c6c6c6" font-size="10">  из всех слоев/потока</text>
+    <text x="14" y="104" fill="#f4f4f4" font-size="10">• Объединенная проба:</text>
+    <text x="14" y="120" fill="#42be65" font-family="'IBM Plex Mono', monospace" font-size="11" font-weight="700">  M_общ = 10–20 кг</text>
+    <text x="14" y="142" fill="#c6c6c6" font-size="9.8">• Запрет горсти с края мешка:</text>
+    <text x="14" y="157" fill="#ff8389" font-size="9.8">  ложноотрицательный риск &gt; 80%</text>
+    <rect x="14" y="200" width="187" height="24" rx="3" fill="#161616" stroke="#f1c21b"/>
+    <text x="107" y="216" text-anchor="middle" fill="#f1c21b" font-family="'IBM Plex Mono', monospace" font-size="10.2" font-weight="700">Ошибка отбора падает ~ в 5×</text>
+  </g>
+
+  <path d="M 479 160 L 499 160" stroke="#78a9ff" stroke-width="2" fill="none"/>
+  <polygon points="499,155 508,160 499,165" fill="#78a9ff"/>
+
+  <!-- Step 3: Wet Slurry Subsampling -->
+  <g transform="translate(510, 44)">
+    <rect x="0" y="0" width="215" height="235" rx="6" fill="#262626" stroke="#be95ff" stroke-width="1.6"/>
+    <text x="107" y="24" text-anchor="middle" fill="#be95ff" font-size="11.5" font-weight="700">3. ПРОБОПОДГОТОВКА</text>
+    <text x="107" y="42" text-anchor="middle" fill="#c6c6c6" font-size="9.8">Снижение дисперсии S²_подг</text>
+    <text x="14" y="68" fill="#f4f4f4" font-size="10">• Полный размол всех 10–20 кг</text>
+    <text x="14" y="84" fill="#c6c6c6" font-size="10">  (до прохода через сито &lt; 1 мм)</text>
+    <text x="14" y="104" fill="#f4f4f4" font-size="10">• <tspan font-weight="700" fill="#78a9ff">Мокрая гомогенизация</tspan></text>
+    <text x="14" y="120" fill="#c6c6c6" font-size="10">  (slurry-смешивание с водой):</text>
+    <text x="14" y="136" fill="#c6c6c6" font-size="10">  устраняет слипание и расслоение</text>
+    <text x="14" y="156" fill="#f4f4f4" font-size="10">• Отбор навески m = 25–50 г</text>
+    <rect x="14" y="200" width="187" height="24" rx="3" fill="#161616" stroke="#be95ff"/>
+    <text x="107" y="216" text-anchor="middle" fill="#be95ff" font-family="'IBM Plex Mono', monospace" font-size="10.5" font-weight="700">Дисперсия S²_подг = 10,6%</text>
+  </g>
+
+  <path d="M 729 160 L 749 160" stroke="#78a9ff" stroke-width="2" fill="none"/>
+  <polygon points="749,155 758,160 749,165" fill="#78a9ff"/>
+
+  <!-- Step 4: Analytical Precision -->
+  <g transform="translate(760, 44)">
+    <rect x="0" y="0" width="185" height="235" rx="6" fill="#262626" stroke="#42be65" stroke-width="1.6"/>
+    <text x="92" y="24" text-anchor="middle" fill="#42be65" font-size="11.5" font-weight="700">4. АНАЛИЗ В ЛАБ.</text>
+    <text x="92" y="42" text-anchor="middle" fill="#c6c6c6" font-size="9.8">Скрининг vs Арбитраж</text>
+    <text x="12" y="68" fill="#f4f4f4" font-size="9.8">• <tspan font-weight="700">Скрининг:</tspan> ИФА, ИХА-тест,</text>
+    <text x="12" y="83" fill="#c6c6c6" font-size="9.8">  Charm ROSA (перекрестные</text>
+    <text x="12" y="98" fill="#c6c6c6" font-size="9.8">  реакции с конъюгатами)</text>
+    <text x="12" y="120" fill="#f4f4f4" font-size="9.8">• <tspan font-weight="700" fill="#42be65">Арбитраж:</tspan> ИАК-очистка +</text>
+    <text x="12" y="135" fill="#c6c6c6" font-size="9.8">  ВЭЖХ-ФЛД / ЖХ-МС/МС</text>
+    <text x="12" y="151" fill="#c6c6c6" font-size="9.8">  (ГОСТ 30711, 34140)</text>
+    <rect x="12" y="200" width="161" height="24" rx="3" fill="#161616" stroke="#42be65"/>
+    <text x="92" y="216" text-anchor="middle" fill="#42be65" font-family="'IBM Plex Mono', monospace" font-size="10.2" font-weight="700">S²_анализ = 1,3%</text>
+  </g>
+
+  <rect x="15" y="295" width="930" height="40" rx="4" fill="#161616" stroke="#0f62fe"/>
+  <text x="480" y="319" text-anchor="middle" fill="#f4f4f4" font-family="'IBM Plex Mono', monospace" font-size="10.6" font-weight="600">S²_общ = S²_отб (88,1%) + S²_подг (10,6%) + S²_анализ (1,3%)  ⇒  Точность анализа бессильна при плохой пробе!</text>
+</svg>

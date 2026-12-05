@@ -152,7 +152,7 @@ const App = {
 
   handleRouteHash() {
     const rawHash = window.location.hash.replace('#', '');
-    const validViews = ['catalog', 'lectures', 'seminar0', 'seminar1', 'seminar2', 'seminar3', 'seminar4', 'seminar5', 'seminar6', 'seminar7', 'colloquium1', 'test'];
+    const validViews = ['catalog', 'lectures', 'seminar0', 'seminar1', 'seminar2', 'seminar3', 'seminar4', 'seminar5', 'seminar6', 'seminar7', 'seminar8', 'colloquium1', 'test'];
 
     if (!rawHash) {
       this.switchView('catalog');
@@ -174,9 +174,9 @@ const App = {
       return;
     }
 
-    // Если хеш является внутристраничным якорем для Семинара 4, 5, 6 или 7
-    if (rawHash.startsWith('sem4-') || rawHash.startsWith('sem5-') || rawHash.startsWith('sem6-') || rawHash.startsWith('sem7-')) {
-      const targetView = rawHash.startsWith('sem7-') ? 'seminar7' : (rawHash.startsWith('sem6-') ? 'seminar6' : (rawHash.startsWith('sem5-') ? 'seminar5' : 'seminar4'));
+    // Если хеш является внутристраничным якорем для Семинара 4, 5, 6, 7 или 8
+    if (rawHash.startsWith('sem4-') || rawHash.startsWith('sem5-') || rawHash.startsWith('sem6-') || rawHash.startsWith('sem7-') || rawHash.startsWith('sem8-')) {
+      const targetView = rawHash.startsWith('sem8-') ? 'seminar8' : (rawHash.startsWith('sem7-') ? 'seminar7' : (rawHash.startsWith('sem6-') ? 'seminar6' : (rawHash.startsWith('sem5-') ? 'seminar5' : 'seminar4')));
       if (this.currentView !== targetView) {
         this.switchView(targetView);
       }
@@ -241,7 +241,7 @@ const App = {
     });
 
     // 3. Подсветка родительского триггера подменю при активном дочернем роуте
-    const resourcesViews = ['lectures', 'seminar0', 'seminar1', 'seminar2', 'seminar3', 'seminar4', 'seminar5', 'seminar6', 'seminar7', 'colloquium1', 'test'];
+    const resourcesViews = ['lectures', 'seminar0', 'seminar1', 'seminar2', 'seminar3', 'seminar4', 'seminar5', 'seminar6', 'seminar7', 'seminar8', 'colloquium1', 'test'];
     const resourcesTrigger = document.querySelector('[data-submenu-trigger="resources"]');
 
     if (resourcesTrigger) {
@@ -264,6 +264,7 @@ const App = {
       seminar5: document.getElementById('view-seminar5'),
       seminar6: document.getElementById('view-seminar6'),
       seminar7: document.getElementById('view-seminar7'),
+      seminar8: document.getElementById('view-seminar8'),
       colloquium1: document.getElementById('view-colloquium1'),
       test: document.getElementById('view-test')
     };

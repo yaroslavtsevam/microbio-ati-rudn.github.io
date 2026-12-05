@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 412" width="100%" height="auto" style="background:transparent; font-family:'IBM Plex Sans', -apple-system, sans-serif;">
+  <text x="15" y="24" fill="#0f62fe" font-size="13" font-weight="700">АРХИТЕКТУРА СМБПП ПО ГОСТ Р ИСО 22000-2019 И ДВЕНАДЦАТЬ ШАГОВ ХАССП</text>
+
+  <!-- Left: Dual PDCA Model -->
+  <g transform="translate(15, 42)">
+    <rect x="0" y="0" width="445" height="314" rx="6" fill="#262626" stroke="#78a9ff" stroke-width="1.6"/>
+    <text x="222" y="24" text-anchor="middle" fill="#78a9ff" font-size="11.5" font-weight="700">ДВА ЦИКЛА PDCA (ГОСТ Р ИСО 22000-2019)</text>
+
+    <!-- Outer Organizational PDCA -->
+    <rect x="14" y="38" width="417" height="262" rx="6" fill="#161616" stroke="#4589ff" stroke-dasharray="5,3"/>
+    <text x="222" y="57" text-anchor="middle" fill="#78a9ff" font-size="10" font-weight="700">УРОВЕНЬ 1: ОРГАНИЗАЦИОННЫЙ PDCA (HLS разделы 4–7, 9, 10)</text>
+    <text x="222" y="73" text-anchor="middle" fill="#c6c6c6" font-size="9">Контекст, лидерство, культура безопасности (CXC 1-1969, 2022), улучшения</text>
+
+    <!-- Inner Operational PDCA -->
+    <rect x="28" y="88" width="389" height="198" rx="6" fill="#262626" stroke="#42be65" stroke-width="1.6"/>
+    <text x="222" y="108" text-anchor="middle" fill="#42be65" font-size="10" font-weight="700">УРОВЕНЬ 2: ОПЕРАЦИОННЫЙ PDCA (Раздел 8 • 12 шагов ХАССП)</text>
+
+    <rect x="40" y="122" width="174" height="70" rx="4" fill="#161616" stroke="#525252"/>
+    <text x="127" y="140" text-anchor="middle" fill="#f1c21b" font-size="10" font-weight="700">PLAN (Шаги 1–7)</text>
+    <text x="127" y="156" text-anchor="middle" fill="#c6c6c6" font-size="9">Группа, продукт, схема,</text>
+    <text x="127" y="170" text-anchor="middle" fill="#c6c6c6" font-size="9">анализ рисков 4×4,</text>
+    <text x="127" y="183" text-anchor="middle" fill="#c6c6c6" font-size="9">выбор PRP / OPRP / ККТ</text>
+
+    <rect x="230" y="122" width="174" height="70" rx="4" fill="#161616" stroke="#525252"/>
+    <text x="317" y="140" text-anchor="middle" fill="#42be65" font-size="10" font-weight="700">DO (Шаги 8–9)</text>
+    <text x="317" y="156" text-anchor="middle" fill="#c6c6c6" font-size="9">Валидация ДО (п. 8.5.3)</text>
+    <text x="317" y="170" text-anchor="middle" fill="#c6c6c6" font-size="9">и непрерывный мониторинг</text>
+    <text x="317" y="183" text-anchor="middle" fill="#c6c6c6" font-size="9">параметров (п. 8.5.4)</text>
+
+    <rect x="40" y="204" width="174" height="70" rx="4" fill="#161616" stroke="#525252"/>
+    <text x="127" y="222" text-anchor="middle" fill="#ff8389" font-size="10" font-weight="700">ACT (Шаг 10)</text>
+    <text x="127" y="238" text-anchor="middle" fill="#c6c6c6" font-size="9">Коррекция (блокировка</text>
+    <text x="127" y="252" text-anchor="middle" fill="#c6c6c6" font-size="9">бракованной партии) +</text>
+    <text x="127" y="265" text-anchor="middle" fill="#c6c6c6" font-size="9">устранение причины (КД)</text>
+
+    <rect x="230" y="204" width="174" height="70" rx="4" fill="#161616" stroke="#525252"/>
+    <text x="317" y="222" text-anchor="middle" fill="#be95ff" font-size="10" font-weight="700">CHECK (Шаги 11–12)</text>
+    <text x="317" y="238" text-anchor="middle" fill="#c6c6c6" font-size="9">Независимая верификация</text>
+    <text x="317" y="252" text-anchor="middle" fill="#c6c6c6" font-size="9">(п. 8.8.1), смывы ISO 18593</text>
+    <text x="317" y="265" text-anchor="middle" fill="#c6c6c6" font-size="9">и записи ХАССП</text>
+  </g>
+
+  <!-- Right: 3-Tier Hazard Control Hierarchy -->
+  <g transform="translate(474, 42)">
+    <rect x="0" y="0" width="471" height="314" rx="6" fill="#262626" stroke="#42be65" stroke-width="1.6"/>
+    <text x="235" y="24" text-anchor="middle" fill="#42be65" font-size="11.5" font-weight="700">ИЕРАРХИЯ МЕР УПРАВЛЕНИЯ: PRP — OPRP — ККТ</text>
+
+    <!-- Tier 1: CCP -->
+    <rect x="14" y="40" width="443" height="80" rx="4" fill="#161616" stroke="#fa4d56" stroke-width="1.6"/>
+    <text x="24" y="59" fill="#ff8389" font-size="10.5" font-weight="700">1. ККТ (Критическая контрольная точка, п. 8.5.4)</text>
+    <text x="24" y="75" fill="#f4f4f4" font-size="9.2">• Существенная опасность; строго ИЗМЕРИМЫЙ критический предел (T, t, тест).</text>
+    <text x="24" y="90" fill="#c6c6c6" font-size="9.2">• Своевременный мониторинг; при сбое — ПРЯМОЙ ЗАПРЕТ выпуска (п. 8.9.4.2).</text>
+    <text x="24" y="106" fill="#f1c21b" font-size="9.0">Примеры: рампа молока (Charm ROSA), приемка тунца (&lt; +4,4 °C), стерилизация.</text>
+
+    <!-- Tier 2: OPRP -->
+    <rect x="14" y="130" width="443" height="80" rx="4" fill="#161616" stroke="#f1c21b" stroke-width="1.6"/>
+    <text x="24" y="149" fill="#f1c21b" font-size="10.5" font-weight="700">2. ПОПМ / OPRP (Производственная ППМ, п. 8.5.4)</text>
+    <text x="24" y="165" fill="#f4f4f4" font-size="9.2">• Существенная опасность; критерий действия (измеримый или наблюдаемый).</text>
+    <text x="24" y="180" fill="#c6c6c6" font-size="9.2">• Сбой допускает оценку риска/доиспытание перед выпуском (п. 8.9.4.2 a–c).</text>
+    <text x="24" y="196" fill="#78a9ff" font-size="9.0">Примеры: инспекция яблок на ленте, магнитные уловители, санитарные смывы.</text>
+
+    <!-- Tier 3: PRP -->
+    <rect x="14" y="220" width="443" height="80" rx="4" fill="#161616" stroke="#42be65" stroke-width="1.6"/>
+    <text x="24" y="239" fill="#42be65" font-size="10.5" font-weight="700">3. ППМ / PRP (Программы предварительных условий, п. 8.2)</text>
+    <text x="24" y="255" fill="#f4f4f4" font-size="9.2">• Базовая среда гигиены (ISO/TS 22002-1, ст. 10–14): поточность, вода, пест-контроль.</text>
+    <text x="24" y="270" fill="#c6c6c6" font-size="9.2">• СИП-мойка, гигиена персонала, разделение потоков сырья и готовой продукции.</text>
+    <text x="24" y="286" fill="#c6c6c6" font-size="9.0">Основа ХАССП: без ППМ избыток «ложных» ККТ парализует управление заводом.</text>
+  </g>
+
+  <rect x="15" y="368" width="930" height="34" rx="4" fill="#161616" stroke="#0f62fe"/>
+  <text x="480" y="389" text-anchor="middle" fill="#f4f4f4" font-size="10.2" font-weight="600">Триада п. 8.5–8.8: Валидация = ДО запуска | Мониторинг = ВО ВРЕМЯ | Верификация = ПОСЛЕ независимым лицом (п. 8.8.1).</text>
+</svg>
