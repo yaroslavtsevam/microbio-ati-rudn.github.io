@@ -280,6 +280,21 @@ ol.cds--list--ordered[start] > li::before {
   display: none;
 }
 
+#colloquium1-tab-questions ol,
+#colloquium2-tab-questions ol,
+#theory-references ol,
+#colloquium2-references ol {
+  list-style: decimal;
+  padding-left: 1.75rem;
+  color: var(--cds-text-primary);
+}
+
+#colloquium1-tab-questions ol li,
+#colloquium2-tab-questions ol li {
+  margin-bottom: 0.625rem;
+  padding-left: 0.25rem;
+}
+
 code, pre, kbd, samp {
   font-family: 'IBM Plex Mono', 'Courier New', monospace;
   font-size: 0.875em;
