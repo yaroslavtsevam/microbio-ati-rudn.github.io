@@ -7,8 +7,10 @@ assets/pdf/*instructor*
 *.key.*
 *.secret*
 colloquium_01/
+colloquium_02/
 *colloquium*
 !src/views/view-colloquium1.html
+!src/views/view-colloquium2.html
 
 # Серверные скрипты и ключи оценивания
 *.gs

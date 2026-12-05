@@ -152,7 +152,7 @@ const App = {
 
   handleRouteHash() {
     const rawHash = window.location.hash.replace('#', '');
-    const validViews = ['catalog', 'lectures', 'seminar0', 'seminar1', 'seminar2', 'seminar3', 'seminar4', 'seminar5', 'seminar6', 'seminar7', 'seminar8', 'colloquium1', 'test'];
+    const validViews = ['catalog', 'lectures', 'seminar0', 'seminar1', 'seminar2', 'seminar3', 'seminar4', 'seminar5', 'seminar6', 'seminar7', 'seminar8', 'colloquium1', 'colloquium2', 'test'];
 
     if (!rawHash) {
       this.switchView('catalog');
@@ -179,6 +179,25 @@ const App = {
       const targetView = rawHash.startsWith('sem8-') ? 'seminar8' : (rawHash.startsWith('sem7-') ? 'seminar7' : (rawHash.startsWith('sem6-') ? 'seminar6' : (rawHash.startsWith('sem5-') ? 'seminar5' : 'seminar4')));
       if (this.currentView !== targetView) {
         this.switchView(targetView);
+      }
+      setTimeout(() => {
+        const targetEl = document.getElementById(rawHash);
+        if (targetEl) {
+          const parentPanel = targetEl.closest('.cds--tab-panel');
+          if (parentPanel && !parentPanel.classList.contains('cds--tab-panel--active')) {
+            const tabBtn = document.querySelector(`[data-tab-target="${parentPanel.id}"]`);
+            if (tabBtn) tabBtn.click();
+          }
+          targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }, 100);
+      return;
+    }
+
+    // Если хеш является внутристраничным якорем Коллоквиума 2 или Коллоквиума 1
+    if (rawHash.startsWith('colloquium2-')) {
+      if (this.currentView !== 'colloquium2') {
+        this.switchView('colloquium2');
       }
       setTimeout(() => {
         const targetEl = document.getElementById(rawHash);
@@ -241,7 +260,7 @@ const App = {
     });
 
     // 3. Подсветка родительского триггера подменю при активном дочернем роуте
-    const resourcesViews = ['lectures', 'seminar0', 'seminar1', 'seminar2', 'seminar3', 'seminar4', 'seminar5', 'seminar6', 'seminar7', 'seminar8', 'colloquium1', 'test'];
+    const resourcesViews = ['lectures', 'seminar0', 'seminar1', 'seminar2', 'seminar3', 'seminar4', 'seminar5', 'seminar6', 'seminar7', 'seminar8', 'colloquium1', 'colloquium2', 'test'];
     const resourcesTrigger = document.querySelector('[data-submenu-trigger="resources"]');
 
     if (resourcesTrigger) {
@@ -266,6 +285,7 @@ const App = {
       seminar7: document.getElementById('view-seminar7'),
       seminar8: document.getElementById('view-seminar8'),
       colloquium1: document.getElementById('view-colloquium1'),
+      colloquium2: document.getElementById('view-colloquium2'),
       test: document.getElementById('view-test')
     };
 
@@ -358,8 +378,8 @@ const App = {
         return;
       }
 
-      // 2. Ссылки быстрой навигации по темам (#colloquium-theme-*, [data-scroll-to])
-      const anchorLink = e.target.closest('a[href^="#colloquium-theme-"], [data-scroll-to]');
+      // 2. Ссылки быстрой навигации по темам (#colloquium-theme-*, #colloquium2-*, [data-scroll-to])
+      const anchorLink = e.target.closest('a[href^="#colloquium-theme-"], a[href^="#colloquium2-"], [data-scroll-to]');
       if (anchorLink) {
         e.preventDefault();
         const targetId = anchorLink.getAttribute('data-scroll-to') || anchorLink.getAttribute('href').replace('#', '');
@@ -382,7 +402,8 @@ const App = {
       const toggleAllCasesBtn = e.target.closest('[data-colloquium-toggle-cases]');
       if (toggleAllCasesBtn) {
         const action = toggleAllCasesBtn.getAttribute('data-colloquium-toggle-cases');
-        const detailsList = document.querySelectorAll('#colloquium-answers-accordion details');
+        const targetAccId = toggleAllCasesBtn.getAttribute('data-accordion-target') || 'colloquium-answers-accordion';
+        const detailsList = document.querySelectorAll(`#${targetAccId} details`);
         detailsList.forEach(d => {
           d.open = action === 'expand';
         });
